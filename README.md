@@ -53,9 +53,9 @@ The legacy prototype still works unchanged: `python3 legacy/fontmaker.py EII > e
 | `src/cjtype/proof.py` | SVG/PNG proofs from a binary, missing characters labelled U+XXXX |
 | `legacy/fontmaker.py` | Original monoline SVG prototype, kept for its sample commands |
 | `docs/` | Product plan and the auxiliary-form Unicode table |
-| `sources/ocj5/` | Fifth-generation Cangjie manual (`.TXT` UTF-8, `.htm` Big5) |
-| `sources/gif_cg/` | Historical character-shape generator design notes (`.txt` UTF-8, `.htm` Big5) |
-| `tools/convert_big5.py` | Lossless Big5/CP950 → UTF-8 conversion of the reference `.txt` files |
+| `sources/ocj5/` | Fifth-generation Cangjie manual (UTF-8) |
+| `sources/gif_cg/` | Historical character-shape generator design notes (UTF-8) |
+| `tools/convert_big5.py` | Lossless Big5/CP950 → UTF-8 conversion of the reference `.txt` and `.htm` files |
 | `sources/data_src/` | Background books: 組合語言之藝術, 中文電腦漫談, 漢字基因 (see `sources/README.md`) |
 
 ### Project format

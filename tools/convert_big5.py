@@ -1,4 +1,4 @@
-"""Convert the Big5/CP950 reference .txt files to UTF-8, losslessly.
+"""Convert the Big5/CP950 reference .txt and .htm files to UTF-8, losslessly.
 
 Big5 user-defined characters (EUDC, lead bytes 0x81–0xA0 and 0xFA–0xFE)
 are the manual's own glyphs with no standard encoding. They are mapped to the
@@ -7,7 +7,8 @@ the original bytes can be recovered. Every occurrence is listed in a report with
 the Cangjie code printed beside it in the manual, for later identification.
 
 Usage: python3 tools/convert_big5.py [--report docs/big5-eudc-report.md] [--cj5 DB] [--check]
-Line endings and everything else stay byte-for-byte equivalent.
+Line endings and everything else stay equivalent. In HTML the only other change is
+the <meta> charset declaration, big5 → utf-8. Files already in UTF-8 are skipped.
 """
 from __future__ import annotations
 
@@ -24,6 +25,11 @@ TRAILS = list(range(0x40, 0x7F)) + list(range(0xA1, 0xFF))  # 157 per row
 EUDC_AREAS = [(0xFA, 0xFE, 0xE000), (0x8E, 0xA0, 0xE311), (0x81, 0x8D, 0xEEB8)]  # C6A1–C8FE not handled
 KEY_NAMES = dict(zip("日月金木水火土斜點交叉縱橫鉤人心手口側並仰紐方重卜", "ABCDEFGHIJKLMNOPQRSTUVWXY"))
 KEY_NAMES.update(dict(zip("竹戈十大中一弓尸廿山女田難", "HIJKLMNSTUVWX")))
+SUFFIXES = {".txt", ".htm", ".html"}
+HTML_SUFFIXES = {".htm", ".html"}
+# The charset value inside a <meta ...> tag; group 1 is everything up to the value.
+META_BIG5 = re.compile(r"(<meta\b[^>]*?charset=[\"']?)big5(?=[\"';\s/>])", re.I)
+META_UTF8 = re.compile(r"(<meta\b[^>]*?charset=[\"']?)utf-8(?=[\"';\s/>])", re.I)
 NAME_RUN = re.compile(r"[\s│|]*([" + "".join(KEY_NAMES) + "]+)")
 
 
@@ -43,15 +49,6 @@ def pua_to_eudc(ch: str) -> bytes | None:
         if 0 <= index < (last - first + 1) * 157:
             return bytes([first + index // 157, TRAILS[index % 157]])
     return None
-
-
-def encode(text: str) -> bytes:
-    """Inverse of decode(): used to prove the conversion is lossless."""
-    out = bytearray()
-    for ch in text:
-        eudc = pua_to_eudc(ch) if 0xE000 <= ord(ch) <= 0xF8FF else None
-        out += eudc if eudc else ch.encode("cp950")
-    return bytes(out)
 
 
 def decode(data: bytes, path: Path):
@@ -75,10 +72,46 @@ def decode(data: bytes, path: Path):
     return "".join(out), occurrences
 
 
-def manual_code(text: str, pua: str) -> str:
-    idx = text.find(pua)
-    m = NAME_RUN.match(text, idx + 1) if idx >= 0 else None
+def check_lossless(text: str, data: bytes, path: Path) -> int:
+    """Prove the decoded text holds everything in the original bytes.
+
+    Re-encodes character by character and compares with the original. The only
+    difference allowed is a CP950 duplicate: two Big5 codes for one character
+    (e.g. F9F9 and A2A4 both mean ═ U+2550). Returns how many were found.
+    """
+    pos, duplicates = 0, 0
+    for ch in text:
+        eudc = pua_to_eudc(ch) if 0xE000 <= ord(ch) <= 0xF8FF else None
+        enc = eudc if eudc else ch.encode("cp950")
+        orig = data[pos:pos + len(enc)]
+        if orig != enc:
+            if len(orig) == 2 and orig.decode("cp950", errors="replace") == ch:
+                duplicates += 1
+            else:
+                raise ValueError(f"{path}: byte {pos} ({orig.hex()}) does not round-trip; nothing written")
+        pos += len(enc)
+    if pos != len(data):
+        raise ValueError(f"{path}: length mismatch after re-encoding; nothing written")
+    return duplicates
+
+
+TAG = re.compile(r"<[^>]*>|&nbsp;")
+
+
+def manual_code(text: str, index: int) -> str:
+    """Cangjie key names printed right after the glyph at text[index], as letters."""
+    after = TAG.sub(" ", text[index + 1:index + 400])
+    m = NAME_RUN.match(after)
     return "".join(KEY_NAMES[c] for c in m.group(1)) if m else ""
+
+
+def pua_rows(path: Path, text: str):
+    """One report row per Private Use Area glyph that came from Big5 EUDC."""
+    for index, ch in enumerate(text):
+        eudc = pua_to_eudc(ch) if 0xE000 <= ord(ch) <= 0xF8FF else None
+        if eudc:
+            line = text.count("\n", 0, index) + 1
+            yield (path, line, eudc.hex().upper(), ch, manual_code(text, index))
 
 
 def main(argv=None):
@@ -89,26 +122,33 @@ def main(argv=None):
     ap.add_argument("--check", action="store_true", help="only report, do not rewrite files")
     args = ap.parse_args(argv)
 
-    files = sorted(p for p in SOURCES.rglob("*") if p.is_file() and p.suffix.lower() == ".txt")
-    rows, converted, skipped = [], 0, 0
+    files = sorted(p for p in SOURCES.rglob("*") if p.is_file() and p.suffix.lower() in SUFFIXES)
+    rows, pending, skipped, duplicates = [], [], 0, 0
     for path in files:
         data = path.read_bytes()
         try:
-            data.decode("utf-8")
-            skipped += 1  # already UTF-8 (pure ASCII files are identical either way)
-            continue
+            text = data.decode("utf-8")
         except UnicodeDecodeError:
-            pass
-        text, occ = decode(data, path)
-        lines = text.split("\n")
-        for p, line, hexbytes, pua, _ in occ:
-            ln = lines[line - 1]
-            rows.append((p, line, hexbytes, pua, manual_code(ln, pua)))
-        if encode(text) != data:
-            raise ValueError(f"{path}: conversion is not lossless; nothing written")
-        if not args.check:
+            text = None
+        if text is not None:
+            # Already UTF-8: list Private Use Area glyphs a previous run produced.
+            skipped += 1
+            rows.extend(pua_rows(path, text))
+            continue
+        text, _ = decode(data, path)
+        rows.extend(pua_rows(path, text))
+        duplicates += check_lossless(text, data, path)
+        if path.suffix.lower() in HTML_SUFFIXES:
+            text, n = META_BIG5.subn(lambda m: m.group(1) + "utf-8", text)
+            if n == 0:
+                raise ValueError(f"{path}: no big5 <meta> charset declaration to update")
+        pending.append((path, text))
+
+    # Every file has passed its checks before any file is rewritten.
+    if not args.check:
+        for path, text in pending:
             path.write_bytes(text.encode("utf-8"))
-        converted += 1
+    converted = len(pending)
 
     db = None
     if Path(args.cj5).is_file():
@@ -124,7 +164,7 @@ def main(argv=None):
     report = [
         "# Big5 user-defined characters in the reference texts",
         "",
-        "Generated by `tools/convert_big5.py` when the `.txt` files under `sources/` were",
+        "Generated by `tools/convert_big5.py` when the `.txt` and `.htm` files under `sources/` were",
         "converted from Big5/CP950 to UTF-8. These byte pairs are user-defined (EUDC)",
         "glyphs of the original manual. They are stored as Private Use Area code points",
         "using the Microsoft CP950 EUDC layout, so the original bytes are recoverable.",
@@ -145,7 +185,8 @@ def main(argv=None):
     report.append("")
     if not args.check:
         Path(args.report).write_text("\n".join(report), "utf-8")
-    print(f"converted {converted}, already UTF-8 {skipped}, EUDC occurrences {len(rows)}")
+    print(f"converted {converted}, already UTF-8 {skipped}, EUDC occurrences {len(rows)}, "
+          f"duplicate Big5 codes normalised {duplicates}")
     if args.check:
         print("\n".join(report))
     return 0
