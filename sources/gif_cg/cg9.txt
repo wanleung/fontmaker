@@ -1,31 +1,31 @@
-  7.�{���B�z
-        ��{���Ȭ�������ƥΡA�G�A�Ѹ�Ƶ��c��A�Y�i�A�ѵ{�����ҧ@�Ҭ��C�b���A
-    �ڶȿ�ܼƬq�㦳�N���ʪ̡A���@�����p���G
+  7.程式處理
+        原程式僅為解釋資料用，故瞭解資料結構後，即可瞭解程式之所作所為。在此，
+    我僅選擇數段具有代表性者，略作說明如次：
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�D�y�{�A�{���J�f
+;	主流程，程式入口
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-CG	SEGMENT	PUBLIC		�F���p����K�A�G���@����ŧi
+CG	SEGMENT	PUBLIC		；為聯接方便，故為作任何宣告
         ASSUME	CS:CG,DS:CG
 
-SS_		DW	0	; ���w�İϥ����b���q��
-SP_		DW	0	; �P�W
+SS_		DW	0	; 此緩衝區必須在本段內
+SP_		DW	0	; 同上
 
 START:
         PUSH	CS
         POP	ES
-        MOV	CS:SS_,SS	�F���N�~�ɤ��q�Ȧs���O�@��
+        MOV	CS:SS_,SS	；先將外界之段暫存器保護之
         MOV	CS:SP_,SP
         CMP	BX,FUNC_CNT
-        JNC	ERROR      	�F����J�ѼƬO�_���~
+        JNC	ERROR      	；測輸入參數是否錯誤
         OR	BL,BL
-        JNZ	START1		�F�@�ѼƳB�z
+        JNZ	START1		；作參數處理
         MOV	DI,OFFSET BUFIN
         MOV	CX,5
-        REP	MOVSB		�F����J�X
-        JMP	BEGIN		�F�}�l�զr
+        REP	MOVSB		；取輸入碼
+        JMP	BEGIN		；開始組字
 START1:
-        SHL	BX,1		�F�Ǽƭ��G
+        SHL	BX,1		；序數乘二
         PUSH	DS
         PUSH	CS
         POP	DS
@@ -38,112 +38,112 @@ ERRORT:
         RET
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;      �ѼƳB�z�\��A���}���ު��C�]�H�ܾe�X�R�W�^
+;      參數處理功能，住址索引表。（以倉頡碼命名）
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-MKS 	DW	BEGIN	;BX=0  �r�βզX
-        DW	OCCG	;BX=1  �c��r�]�w
-        DW	HCCG	;BX=2  ²��r�]�w
-        DW	VFNHE	;BX=3  �r�šB�r��]�w
-        DW	JCM	;BX=4  �Ť���
-        DW	ODYJ	;BX=5  ����
-        DW	TOP 	;BX=6  �����
-        DW	JBMMF	;BX=7  ���[��
-        DW	JBMME	;BX=8  �����
-        DW	DTLCF 	;BX=9  ��[��
-        DW	DTLCE 	;BL=10 ����
-        DW	HVIF16	;BL=11 �t�λP�ƪ������M�ΡA�����I�}
-        DW	HVIF24	;BL=12 �t�λP�ƪ������M�ΡA�����I�}
-        DW	OHR  	;BL=13 �ѵ{���v�]�p�ΡA�r�w�J�f
-        DW	YAV  	;BL=14 �ѵ{���v�]�p�ΡA�Ϧr�w�h�X�t��
+MKS 	DW	BEGIN	;BX=0  字形組合
+        DW	OCCG	;BX=1  繁體字設定
+        DW	HCCG	;BX=2  簡體字設定
+        DW	VFNHE	;BX=3  字級、字體設定
+        DW	JCM	;BX=4  空心體
+        DW	ODYJ	;BX=5  斜體
+        DW	TOP 	;BX=6  填花體
+        DW	JBMMF	;BX=7  直加粗
+        DW	JBMME	;BX=8  直減細
+        DW	DTLCF 	;BX=9  橫加粗
+        DW	DTLCE 	;BL=10 橫減細
+        DW	HVIF16	;BL=11 系統與排版切換專用，１６點陣
+        DW	HVIF24	;BL=12 系統與排版切換專用，２４點陣
+        DW	OHR  	;BL=13 供程式師設計用，字庫入口
+        DW	YAV  	;BL=14 供程式師設計用，使字庫退出系統
 MKS_CNT	EQU	($-FUNC)/2
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�����ѼƳB�z�{��
+;	部份參數處理程式
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 DTLCF:
-        CMP	BUFMAD,8	�F��w�q
-        JAE	DTLCRET		�F�ثe�ҩw���i�j��K
+        CMP	BUFMAD,8	；橫之定義
+        JAE	DTLCRET		；目前所定不可大於八
         INC	BUFMAD
 DTLCRET:
         RET
 DTLCE:
         DEC	BUFMAD
         JA	DTLCRET
-        MOV	BUFMAD,1	�F���i�p��@
+        MOV	BUFMAD,1	；不可小於一
         RET
 JBMMF:
-        CMP	BUFDBM,8	�F�����w�q
-        JAE	DTLCRET		�F�ثe�ҩw���i�j��K
+        CMP	BUFDBM,8	；直之定義
+        JAE	DTLCRET		；目前所定不可大於八
         INC	BUFDBM
         RET
 JBMME
         DEC	BUFDBM
         JA	DTLCRET
-        MOV 	BUFDBM,1	�F���i�p��@
+        MOV 	BUFDBM,1	；不可小於一
         RET
 OCCG:
-        MOV	BUFOH,BH	�F�]�c��X��
+        MOV	BUFOH,BH	；設繁體旗號
         RET
 HCCG:
-        MOV	BUFOH,BL	�F�]²��X��
+        MOV	BUFOH,BL	；設簡體旗號
         RET
 JCM:
-        XOR	BUFJCM,BL	�F�]�Ť���X��
+        XOR	BUFJCM,BL	；設空心體旗號
         RET
 ODYJ:
-        XOR	BUFITL,BL	�F�]����X��
+        XOR	BUFITL,BL	；設斜體旗號
         RET
 TOP:
-        MOV	WORD PTR BUFTEN,DX	�F�s���
+        MOV	WORD PTR BUFTEN,DX	；存花色
         RET
 YAV:
-        MOV	AX,PSPM		�F���X��l�t�ΰѼ�
+        MOV	AX,PSPM		；取出原始系統參數
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�Ť���B�z�A��r�Φb SI ��
+;	空心體處理，原字形在 SI 中
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 OUTLINE:
-        CALL	XVALUE		�F�D�r�ح�
-        PUSH	SI		�F��r��
-        MOV	BX,OFFSET PATN2 �F�ĤG�սw�İ�
-        MOV	DI,OFFSET PATN1 �F�Ĥ@�սw�İ�
-        INC	CX		�F���׭�
+        CALL	XVALUE		；求字框值
+        PUSH	SI		；原字形
+        MOV	BX,OFFSET PATN2 ；第二組緩衝區
+        MOV	DI,OFFSET PATN1 ；第一組緩衝區
+        INC	CX		；高度值
         PUSH	CX
-        MOV	BP,18		�F���̤j�ȶV�ϥ�
+        MOV	BP,18		；防最大值越區用
 EMPTY_2:
         PUSH	BX
         PUSH	CX
         PUSH	SI
         PUSH	DI
-        MOV	CX,DX		�F�����@��
-        CLC			�F���M�X���A�H�K����
+        MOV	CX,DX		；先做一行
+        CLC			；先清旗號，以便移轉
 EMPTY_3:
-        LODSB			�F�����
-        STOSB			�F�O�s�b�Ĥ@��
-        RCR	AL,1		�F����
-        LAHF			�F�O�d����
-        XOR	AL,[SI-1]	�F�P��ȥ涰
-        OR	[BX],AL		�F�m�J�ĤG��
-        OR	[BX+18],AL	�F�m�J�ĤG�Ϥ��U�@��
+        LODSB			；取原形
+        STOSB			；保存在第一區
+        RCR	AL,1		；移位
+        LAHF			；保留溢位
+        XOR	AL,[SI-1]	；與原值交集
+        OR	[BX],AL		；置入第二區
+        OR	[BX+18],AL	；置入第二區之下一行
         INC	BX
-        SAHF			�F���X�����
+        SAHF			；取出溢位值
         LOOP	EMPTY_3
         MOV	AL,0
         RCR	AL,1
-        OR	[BX],AL		�F�ɥk���@�I
-        OR	[BX+18],AL	�F�ɤU��@�I
+        OR	[BX],AL		；補右側一點
+        OR	[BX+18],AL	；補下行一點
         POP	DI
         POP	SI
         POP	CX
         POP	BX
-        ADD	SI,16		�F����
-        ADD	DI,BP		�F����A�s�ϸ��j
-        ADD	BX,BP		�F����A�s�ϸ��j
-        LOOP	EMPTY_2		�F�ĤG�ϡA���k���Ťߧ�
+        ADD	SI,16		；換行
+        ADD	DI,BP		；換行，新區較大
+        ADD	BX,BP		；換行，新區較大
+        LOOP	EMPTY_2		；第二區，左右為空心形
         POP	CX
-        POP	DI		�F��r�ΡA�笰��X�r��
-        MOV	SI,OFFSET AUXI1	�F�Ĥ@�ϫO�d��r��
-        MOV	BX,OFFSET AUXI2	�F�ĤG�Ϭ����k�Ťߧ�
+        POP	DI		；原字形，亦為輸出字形
+        MOV	SI,OFFSET AUXI1	；第一區保留原字形
+        MOV	BX,OFFSET AUXI2	；第二區為左右空心形
         INC	CX
 EMPTY_4:
         PUSH	BX
@@ -151,11 +151,11 @@ EMPTY_4:
         PUSH	SI
         PUSH	DI
         MOV	CX,DX
-EMPTY_5:			�F�ĤG���A�ϤW�U���Ťߧ�
+EMPTY_5:			；第二次再使上下為空心形
         LODSB
-        XOR	AL,[DI]		�F�B�z����
-        OR	AL,[BX]		�F�P���k�Ť߬ۦX
-        STOSB			�F�s�J��X��
+        XOR	AL,[DI]		；處理本行
+        OR	AL,[BX]		；與左右空心相合
+        STOSB			；存入輸出區
         INC	BX
         LOOP	EMPTY_5
         POP	DI
@@ -165,17 +165,17 @@ EMPTY_5:			�F�ĤG���A�ϤW�U���Ťߧ�
         ADD	BX,BP
         ADD	SI,BP
         ADD	DI,16
-        LOOP	EMPTY_4		�F�U�氵��
+        LOOP	EMPTY_4		；各行做完
 EMPTY_RET:
         RET
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�����B�z
+;	填花體處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	��������
+;	花色種類表
 FAN	DW	FAN0,FAN1,FAN2,FAN3,FAN4
         DW      TOP,FAN5,FAN6,FAN7,FAN8 
-�F	������
+；	花色種類
 FAN0	DB	0FFH,0FFH,00FH,0F0H
 FAN1	DB	0CCH,0CCH,0CCH,0CCH,033H,033H,033H,033H,00FH,0F0H
 FAN2	DB	0AAH,0AAH,055H,055H,00FH,0F0H
@@ -196,19 +196,19 @@ FAN8	DB	07FH,07FH,041H,041H,05DH,05DH,051H,045H
         DB	07DH,05FH,045H,051H,055H,055H,05DH,05DH
         DB	041H,041H,07FH,07FH,000H,000H,0FH,0F0H
 
-�F	�B�z�{���A��r�γ]�b DI ��
+；	處理程式，原字形設在 DI 中
 TENTEN:
         INC	CX
         INC	CX
         SUB	BH,BH
-        MOV	BL,BYTE PTR BUFTEN+1	�F�����
+        MOV	BL,BYTE PTR BUFTEN+1	；取花色
         SHL	BX,1
         MOV	BX,TOP [BX]
         MOV	BP,BX
 FANCY:
         MOV	BX,BP
 TENS0:
-        CMP	WORD PTR [BX],0F00FH	�F�פ���O
+        CMP	WORD PTR [BX],0F00FH	；終止指令
         JE	FANCY
         PUSH	CX
         MOV	CL,8
@@ -218,19 +218,19 @@ TENS1:
         OR	[DI],AX
         INC	DI
         INC	DI
-        LOOP	TENS1			�F�����@��
+        LOOP	TENS1			；完成一行
         INC	SI
         INC	SI
 TENS2:
         POP	CX
         INC	BX
         INC	BX
-        LOOP	TENS0			�F��������
+        LOOP	TENS0			；全部完成
         RET
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	����B�z�A��r�Φb SI ��
-;	�Y�ݤ��P�׫סA�i�ѰѼƨM�w
+;	斜體處理，原字形在 SI 中
+;	若需不同斜度，可由參數決定
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ITALIC:
         MOV	BX,WORD PTR BUFY
@@ -241,7 +241,7 @@ ITALIC:
         SHR	BH,1
         SHR	BH,1
         SUB	AH,AH
-        DIV	BH			�F�׫׬����V������
+        DIV	BH			；斜度為直向１／８
         CALL	XVALUE
         INC	DX
         MOV	BL,BH
@@ -259,7 +259,7 @@ ITAL3:
         POP	SI
         DEC	BH
         JNZ	ITAL2
-        ADD	SI,10H			�F���k�̤j�ȳ]��128�I
+        ADD	SI,10H			；左右最大值設為128點
         DEC	AL
         JNZ	ITAL1
         MOV	AL,AH
@@ -271,32 +271,32 @@ ITAL3:
 
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�{���}�l�A�H�U�Ȭ��D�n���y�{
+;	程式開始，以下僅為主要之流程
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 BEGIN:
         MOV	DI,OFFSET BUFOUT
-        CALL	CLEBUF			�F�M��X�w�İ�
-        AND	DL,7			�F�I�}�����_�I���ĭ�
+        CALL	CLEBUF			；清輸出緩衝區
+        AND	DL,7			；點陣左側起點有效值
         MOV	BL,DL
-        MOV	BUFWR,DL		�F�s�J�w�ľ�
+        MOV	BUFWR,DL		；存入緩衝器
         MOV	BH,BL
-        MOV	AX,WORD PTR BFDX2	�F���J��
+        MOV	AX,WORD PTR BFDX2	；原輸入值
         ADD	AX,BX
-        MOV	WORD PTR BFTDX2,AX	�F�ާ@�Ϥ��d��
+        MOV	WORD PTR BFTDX2,AX	；操作區之範圍
         MOV	AL,BFDX8
         ADD	AL,BL
-        MOV	BFTDX8,AL		�F1/8X�����ĭ�
+        MOV	BFTDX8,AL		；1/8X之有效值
         ADD    	BX,WORD PTR BUFX
         MOV	DX,WORD PTR BUFY
         MOV	WORD PTR BUFHX1,BX
         MOV	WORD PTR BUFHY1,DX
-        MOV	SI,OFFSET BUFIN		�F��J�X  
+        MOV	SI,OFFSET BUFIN		；輸入碼  
         LODSW
         CMP	AL,20H
-        JA	ASC			�F�� ASCII
+        JA	ASC			；為 ASCII
         CMP	AX,1919H
-        JNE	NODHER			�F������
-        CMP	BYTE PTR[SI+1],0	�F���Ÿ��X
+        JNE	NODHER			；為中文
+        CMP	BYTE PTR[SI+1],0	；為符號碼
         JE	NODHER
         CMP	BYTE PTR [SI],18H	;YYX
         JB	NODHER
@@ -311,23 +311,23 @@ NODHER:
         MOV	BP,AX
         MOV	BH,AL
         LODSW
-        CALL	SHLAX			�F�D��ӽX
+        CALL	SHLAX			；求對照碼
         OR	AL,[SI]
         XCHG	BP,AX
         CMP	BUFOH,CH
         JE	NONHANA
-        JMP	SEARCHH			�F²��
+        JMP	SEARCHH			；簡體
 NONHANA:
         SHL	AX,1
         SUB	BH,BH
         MOV	BL,AL
-        MOV	DI,WORD PTR TAB54[BX]	�F25*26*2����
+        MOV	DI,WORD PTR TAB54[BX]	；25*26*2之值
         MOV	BL,AH
-        ADD	DI,BX			�F�����ު�����
-        ADD	DI,OFFSET CG2I1		�F���ު�
-        MOV	SI,[DI]			�F���ީұo����m
-        MOV	DX,OFFSET DG1ET21	�F��r���B�Ʀr�����ɭ�
-        CMP	SI,DX			�F��r���H�Ʀr��
+        ADD	DI,BX			；取索引表之值
+        ADD	DI,OFFSET CG2I1		；索引表
+        MOV	SI,[DI]			；索引所得之位置
+        MOV	DX,OFFSET DG1ET21	；單字首、複字首分界值
+        CMP	SI,DX			；單字首？複字首
         PUSHF
         JNC	BE04
 BE00:
@@ -341,16 +341,16 @@ BE01:
         MOV	DI,[DI]
 BE011:
         SUB	DX,DX
-        CALL	BINARY			�F�G���k��r
+        CALL	BINARY			；二分法找字
         JC	BE02
-        MOV	AX,DG2			�F���q
+        MOV	AX,DG2			；換段
         MOV	DS,AX
 BE012:
         SUB	CH,CH
         LODSW
-        TEST	AH,80H			�F���׫��O�A���׸��
-        JNZ	BEOK			�F�����
-        CALL	ANALY			�F�����O�A���R
+        TEST	AH,80H			；１＝指令，０＝資料
+        JNZ	BEOK			；找到資料
+        CALL	ANALY			；找到指令，分析
         JMP	SHORT DELETE
 BE04:
         CMP	DI,OFFSET CG2I2
@@ -406,7 +406,7 @@ BE07:
         POPF
         CALL	AUTO
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�r�γB�z
+;	字形處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 DELETE:
         CALL	DIVALL
@@ -452,7 +452,7 @@ BE03:
         POP	BP
         JMP	DELETE
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�۰ʲզr�B�z
+;	自動組字處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 AUTO:
         PUSHF
@@ -487,7 +487,7 @@ SINA2:
 ERROR1:
         JMP	ERROR
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�Ʀr��B�z
+;	複字單處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 MUTA:
         CMP	ES:BUFOH,BH
@@ -517,7 +517,7 @@ MUTIH0:
 BODYM1:
         MOV	SI,OFFSET BUFIN
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�r���B�z
+;	字身處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 BODY:
         LODSW
@@ -549,7 +549,7 @@ BODY1:
         MOV	BUFDEL,1
         JMP	SINA2
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�Ϧr���B�z
+;	反字首處理
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ANTAUT:
         CALL	ANALY0
@@ -573,7 +573,7 @@ AN04:
         POP	BP
         JMP	BE07
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	���r�θ�ƫᤧ�ˬd
+;	找到字形資料後之檢查
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 BOOK:
         MOV	BL,DL
@@ -590,7 +590,7 @@ ANALY0:
         MOV	DI,DG3
         MOV	DS,DI
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�s��Ƥ��e
+;	存資料內容
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 SAVEH:
         SHL	AX,1
@@ -625,7 +625,7 @@ SAVEH2:
         MOV	BLAG,BL
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	���R���c���O
+;	分析結構指令
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ANALY:
         PUSH	AX
@@ -892,7 +892,7 @@ ANY7E:
         CALL	CGDATA
         JMP	ANY7C0
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�G���k��r
+;	二分法找字
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 BINARY:
         MOV	AX,DG1
@@ -939,7 +939,7 @@ BINO:
 BINOK:
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�d�O�_�Ϧr��         ;
+;	查是否反字首         ;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 CKAN:
         MOV	CX,DG1
@@ -958,7 +958,7 @@ CHKANT0:
         INC	BX
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�M�w�İ�             ;
+;	清緩衝區             ;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 CLEBUF:
         CALL	XVALUE
@@ -980,7 +980,7 @@ CLEBUF1:
         JNS	CLEBUF1
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	  �B�z�r��
+;	  處理字首
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 MOVHH:
         MOV	DI,OFFSET BUFHH
@@ -1004,9 +1004,9 @@ MOVHH2:
         STOSB
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	  �ˬd�U�ئr�α���
+;	  檢查各種字形條件
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�d�O�_����
+;	查是否有斜
 CHKODJA:			;FOR FRA06
         XCHG	AX,DX
         DEC	BX
@@ -1057,7 +1057,7 @@ CHKODJ0:
         MOV	BUFF,BH
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�d�O�_�ݭn�U���H
+;	查是否需要下降？
 CHKDOWN0:			;FOR THOSE Y1,Y2 IN DX
         TEST	BFADJB [BX+3],80H
         JZ	CHKODJ0
@@ -1121,7 +1121,7 @@ DOWNRT:
 DOWNRET:
         RET
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�d�O�_�ݭn�W�ɡH
+;	查是否需要上升？
 CHKUP:
         CMP	BYTE PTR INSTB[BX+2],52H	;ANTIHEAD FRA52
         JNE	CHKUP0
@@ -1216,7 +1216,7 @@ CHK014:
 CHK013:
         JMP	CCGRE1
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�p��r�ξ�V�����
+;	計算字形橫直向之比例
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 DIVAX:
         XCHG	AH,AL
@@ -1270,7 +1270,7 @@ DIVAX4:
         MOV	CL,BUFF
         JMP	DIVAX2
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	���ճB�z
+;	分組處理
 DVTB	DW	DVTB00
         DW	DVTB02
         DW	DVTB04
@@ -1506,7 +1506,7 @@ DVTB080:
         POP	AX
         JMP	DVTB083
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-;	�p��U�r�Τ��ح�
+;	計算各字形之框值
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 FRAXB:
         CALL	XYNO

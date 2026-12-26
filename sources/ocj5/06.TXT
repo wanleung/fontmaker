@@ -1,208 +1,208 @@
 
-�ĤT��
+第三章
 
-�E�þ�X�t��
-  �P�ܾe��J�k
+聚珍整合系統
+  與倉頡輸入法
 
-�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w�w
+───────────────────────
 
-  ��  �����ASCII ���A�ഫ
-  ��  �d�ܾe�X
-  ��  ���y��J
-  ��  ���Ʀr�B�z
-  ��  �`�Τ�����I�ϧβŸ���
+  ■  中文／ASCII 狀態轉換
+  ■  查倉頡碼
+  ■  片語輸入
+  ■  重複字處理
+  ■  常用中文標點圖形符號表
 
-�@�B�����ASCII ���A�ഫ
+一、中文／ASCII 狀態轉換
 
-    ���E�þ�X�t�Ρ��HCtrl_A������ASCII ���A�����A�i�J�t�Ϋ�A���檬�A�楪����ܡ�ENGLISH���A����ASCII��J�A�C������A�Y��ܡ��ܾe���A���ɤw�i�J���媬�A�A�ϥΪ̨C���@�r����A���A��Y��ܻP���������ܾe�r���C�r�X��J�H���Ů�Ρ��]SPACE BAR)�����A�����A�ù���ЩҦb�B�A�Y�X�{�ҿ�J������r�C
+    “聚珍整合系統”以Ctrl_A做中／ASCII 狀態切換，進入系統後，底行狀態欄左側顯示“ENGLISH”，表為ASCII輸入態。切換後，即顯示“倉頡”，此時已進入中文狀態，使用者每按一字符鍵，狀態欄即顯示與之相應的倉頡字母。字碼輸入以“空格棒”（SPACE BAR)結束，按鍵後，螢幕游標所在處，即出現所輸入的中文字。
 
-�G�B�d�ܾe�X
+二、查倉頡碼
 
-    �b���E�þ�X�t�Ρ����A���צb�t�ΩΨ�L���A�U�]��ѡB�����B��Ʈw�Bø�ϡB�ƪ����^�A�u�n�b����A�U�A���i�H�U�C��ؤ覡�d�X�A���t�Ϊ��d�X�k���@�뭺���X��J�k���u�ʡC
-    1.���X�d�X
-      ơ�b���媬�A�U�A������J�Ĥ@�X�C
-      Ƣ���������H��? �� (�T���X�ƪ�) ��
-        ������( �����`�X�ƪ�) �N���C
-      ƣ��J�����A���Ů�ΡC
-      Ƥ�Z�ŦX���󪺦r�ΤΨ�ܾe�X�A�b������C�����        �@��C
-      ƥ���Ů�ΡA�~����ܡC
-      Ʀ�n�h�X�d�X�A�A�i�H
-        ����Esc�h�X�C
-        ��������J�ܾe�X�C
-      ���H�W�z��k�d�X�̡A������J�Ĥ@�X�A�_�h��? ���Ρ��������N������J��ơC
-      ���]���r�w�i�ͦ����U����r�A�G�d�X�ɡA�Z�w�������̦n���n�Ρ�? �����N�A�H�K�M��ɶ��L���C
+    在“聚珍整合系統”中，不論在系統或其他狀態下（文書、報表、資料庫、繪圖、排版等），只要在中文態下，都可以下列兩種方式查碼，本系統的查碼法較一般首尾碼輸入法更具彈性。
+    1.首碼查碼
+      ヾ在中文狀態下，首先輸入第一碼。
+      ゝ未知部份以“? ” (確知碼數者) 或
+        “＊”( 不知總碼數者) 代替。
+      ゞ輸入完畢，按空格棒。
+      々凡符合條件的字形及其倉頡碼，在提示欄每次顯示        一行。
+      ぁ按空格棒，繼續顯示。
+      あ要退出查碼態，可以
+        ◆按Esc退出。
+        ◆直接輸入倉頡碼。
+      ※以上述方法查碼者，必須輸入第一碼，否則“? ”或“＊”均將視做輸入資料。
+      ※因本字庫可生成六萬中文字，故查碼時，凡已知部份最好不要用“? ”取代，以免尋找時間過長。
 
-    2.�H�\���� Alt_F7  �d�X
-      ơ���楻�\���A��������ܡG
-        �u�d�X ?(*) �����G      �v
-      Ƣ�w�����X�ƮɡA�i������J�w���X�A�ΡH�N�������X�A�Y�����ݬd�r�X�ơA���������h�H *���N�C�Z�������X�̡A���Ů�ε����C�����A���A��Y��ܲŦX���󪺤���r�Ψ�ܾe�X�A���������ܡG
-        �u������J����ΪŮ���A��v
-        2-1 �Y�������L�һݦr�A���Ů���A�~�򩹤U��C
-        2-2 �Y���һݦr�A�i������J�r�X�A�����d�X�C
-        2-3 ��ܧ����A�p�ݦA�d�A�Э��ƨB�JƢ�C
+    2.以功能鍵 Alt_F7  查碼
+      ヾ執行本功能後，提示欄顯示：
+        「查碼 ?(*) 未知：      」
+      ゝ已知取碼數時，可直接輸入已知碼，用？代替未知碼，若不知待查字碼數，未知部份則以 *取代。凡不滿五碼者，按空格棒結束。按鍵後，狀態欄即顯示符合條件的中文字及其倉頡碼，提示欄並顯示：
+        「直接輸入中文或空格鍵再找」
+        2-1 若本頁中無所需字，按空格鍵，繼續往下找。
+        2-2 若找到所需字，可直接輸入字碼，結束查碼。
+        2-3 顯示完畢，如需再查，請重複步驟ゝ。
 
-�T�B���y��J
+三、片語輸入
 
-    ���E�þ�X�t�Ρ����ѨϥΪ̦ۦ�w�q���y�\��A�H������ƿ�J�Ĳv�A�ӥѨϥΪ̦ۦ�w�q�A��i�ŦX�ӤH�ߺD�P�ݨD�C
-    1.���y�ơG�@�ɳ̦h�i�w�q8,000 �Ӥ��y�A�Y�L EMS�]�m�̡A�s�{�ɤ��y�A�@���i��12 KB ���Ŷ��F�� EMS�̡A�@���i�e�� 64 KB�����y�C
-    2.���y���סG38�Ӥ���r�šC�]�۷��� 152�ӭ^��r��)
-    3.���y���ɡG
-      ơ�H���t�Τ�ѳB�z�A�Φb���t�ΡA��EDLIN ���ɡC
-      Ƣ�w�q�榡
-          Znnnn         ( �^�� )
-          ���y���e      ( �^�� )
-          �䤤Z=���y�ѧO�� 
-              n=�Ʀr�B�Ÿ��έ^��r���]�� Z�~�^
-          �p�U�ҩҥܡG
-          C:\ >TYPE LLML.DYL�]���y�ɡ^
-            Z1( Z1 �P Z0001 �D�P�@���y�W)
-            �����Ƭ�ުѥ��������q
+    “聚珍整合系統”提供使用者自行定義片語功能，以提高資料輸入效率，而由使用者自行定義，亦可符合個人習慣與需求。
+    1.片語數：一檔最多可定義8,000 個片語，若無 EMS設置者，連臨時片語，一次可有12 KB 的空間；有 EMS者，一次可容納 64 KB的片語。
+    2.片語長度：38個中文字符。（相當於 152個英文字符)
+    3.片語建檔：
+      ヾ以本系統文書處理，或在本系統，用EDLIN 建檔。
+      ゝ定義格式
+          Znnnn         ( 回鍵 )
+          片語內容      ( 回鍵 )
+          其中Z=片語識別符 
+              n=數字、符號或英文字母（除 Z外）
+          如下例所示：
+          C:\ >TYPE LLML.DYL（片語檔）
+            Z1( Z1 與 Z0001 非同一片語名)
+            兩儀文化科技股份有限公司
             ZABC
-            �E�þ�X�t��SM V1.0
+            聚珍整合系統SM V1.0
             Z8e%] 
-            �x�_���ذ�n���G�q67���G��
-      ƣ���ɧ����A�A�]�wSCONFIG.SYS �����y�ɡC
-      Ƥ�s�ؤ��y�A�������s�Ұʥ��t�ΡA�~��ϥΡC
-      ƥ���y�W���୫�ơA�Y�����{�H�o�͡A�t�ο�Φ��Ǧb�e�̡C
-    4.���y�ɦW�G�ϥΪ̦۩w�A�߻ݲŦX DOS�W�w�C
-    5.�{�ɤ��y�G�b�U�A�U�A��i�w�q�{�ɨϥΪ����y�A�u�n���h�X���t�ΡA�ҫؤ��y�A�U�A���i�ϥΡC�Y�n�O�d�A�h���N�Ӥ��y�[�J���y�ɤ��C
-    6.���y��J�G�b����A�U�A��J�Ӥ��y�N�X�Y�i�C
-�|�B���Ʀr�B�z
+            台北市建國南路二段67號二樓
+      ゞ建檔完畢，再設定SCONFIG.SYS 的片語檔。
+      々新建片語，必須重新啟動本系統，才能使用。
+      ぁ片語名不能重複，若有此現象發生，系統選用次序在前者。
+    4.片語檔名：使用者自定，唯需符合 DOS規定。
+    5.臨時片語：在各態下，亦可定義臨時使用的片語，只要不退出本系統，所建片語，各態都可使用。若要保留，則須將該片語加入片語檔中。
+    6.片語輸入：在中文態下，輸入該片語代碼即可。
+四、重複字處理
 
-    ���t�γB�z���X�r�覡���G�G
-    1.�Y�w���ݿ�J�r���@���Ʀr�A�i������J�Ӧr���ܾe�X�A�p�G��??��������J��XMRSQ ���C
+    本系統處理重碼字方式有二：
+    1.若已知待輸入字為一重複字，可直接輸入該字的倉頡碼，如：“??”直接輸入“XMRSQ ”。
 
-    2.��J����ɡA�Y�Ӧr�����Ʀr�աA�t�η|�o�Xĵ�n�A�]����J�L�Ħr�X�ɡA�ҵo�X��ĵ�n���u) ���ɿù��W��ܪ��r�A�Y�D�ϥΪ̩һݡA�i�� X��A�A�H�Ů��䵲���A�ù��W�������r���Y�������Ʀr���Ҩ��N�C�Y���D�һݦr�A�B�t�ΤS�A���o�Xĵ�n�A�i�̤W�z�覡�A�A���ܡC
-          �]�t�δ��ѤF�W�z�\��A�G���Ʀr��h�W�����S�O�[�H�I�w�C
-���B�`�Τ�����I�ϧβŸ���
+    2.輸入中文時，若該字有重複字組，系統會發出警聲，（較輸入無效字碼時，所發出的警聲為短) 此時螢幕上顯示的字，若非使用者所需，可按 X鍵，再以空格鍵結束，螢幕上的“本字”即為“重複字”所取代。若仍非所需字，且系統又再次發出警聲，可依上述方式，再行選擇。
+          因系統提供了上述功能，故重複字原則上不必特別加以背誦。
+五、常用中文標點圖形符號表
 
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x��      ���x��  �e  �X�x��      ���x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    �B    �x  XI      �x    �j    �x   YYYAN  �x
-�x    ??    �x  XXXXX   �x    ??    �x   YYYAO  �x
-�x    �u    �x  YYYAA   �x    ??    �x   YYYAP  �x
-�x    �v    �x  YYYAB   �x    ??    �x   YYYAQ  �x
-�x    �y    �x  YYYAC   �x    ??    �x   YYYAR  �x
-�x    �z    �x  YYYAD   �x    ��    �x   YYYAS  �x
-�x    �q    �x  YYYAE   �x    ��    �x   YYYAT  �x
-�x    �r    �x  YYYAF   �x    ��    �x   YYYAU  �x
-�x    �m    �x  YYYAG   �x    ��    �x   YYYAV  �x
-�x    �n    �x  YYYAH   �x    ��    �x   YYYAW  �x
-�x    ??    �x  YYYAI   �x    ��    �x   YYYAX  �x
-�x    ??    �x  YYYAJ   �x    ��    �x   YYYAY  �x
-�x    ??    �x  YYYAK   �x          �x          �x
-�x    ??    �x  YYYAL   �x          �x          �x
-�x    �i    �x  YYYAM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
+┌─────┬─────┬─────┬─────┐
+│符      號│倉  頡  碼│符      號│倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    、    │  XI      │    】    │   YYYAN  │
+│    ??    │  XXXXX   │    ??    │   YYYAO  │
+│    「    │  YYYAA   │    ??    │   YYYAP  │
+│    」    │  YYYAB   │    ??    │   YYYAQ  │
+│    『    │  YYYAC   │    ??    │   YYYAR  │
+│    』    │  YYYAD   │    →    │   YYYAS  │
+│    〈    │  YYYAE   │    ←    │   YYYAT  │
+│    〉    │  YYYAF   │    ↓    │   YYYAU  │
+│    《    │  YYYAG   │    ↗    │   YYYAV  │
+│    》    │  YYYAH   │    ↘    │   YYYAW  │
+│    ??    │  YYYAI   │    ↖    │   YYYAX  │
+│    ??    │  YYYAJ   │    ↙    │   YYYAY  │
+│    ??    │  YYYAK   │          │          │
+│    ??    │  YYYAL   │          │          │
+│    【    │  YYYAM   │          │          │
+└─────┴─────┴─────┴─────┘
 
 
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x��      ���x��  �e  �X�x��      ���x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    ��    �x  YYYBA   �x    ��    �x   YYYBN  �x
-�x    ��    �x  YYYBB   �x    ��    �x   YYYBO  �x
-�x    ��    �x  YYYBC   �x    ��    �x   YYYBP  �x
-�x    ��    �x  YYYBD   �x    ��    �x   YYYBQ  �x
-�x    ��    �x  YYYBE   �x    ��    �x   YYYBR  �x
-�x    ��    �x  YYYBF   �x    ��    �x   YYYBS  �x
-�x    ��    �x  YYYBG   �x    ��    �x   YYYBT  �x
-�x    ��    �x  YYYBH   �x    ��    �x   YYYBU  �x
-�x    ��    �x  YYYBI   �x    ��    �x   YYYBV  �x
-�x    ��    �x  YYYBJ   �x    ��    �x   YYYBW  �x
-�x    ��    �x  YYYBK   �x    �D    �x   YYYBX  �x
-�x    ��    �x  YYYBL   �x    ��    �x   YYYBY  �x
-�x    ��    �x  YYYBM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x��      ���x��  �e  �X�x��      ���x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    ��    �x  YYYCA   �x          �x          �x
-�x    ��    �x  YYYCB   �x          �x          �x
-�x    �F    �x  YYYCC   �x          �x          �x
-�x    �G    �x  YYYCD   �x          �x          �x
-�x    �J    �x  YYYCE   �x          �x          �x
-�x    �K    �x  YYYCF   �x          �x          �x
-�x    �X    �x  YYYCG   �x          �x          �x
-�x          �x          �x          �x          �x
-�x          �x          �x          �x          �x
-�x          �x          �x          �x          �x
-�x          �x          �x          �x          �x
-�x          �x          �x          �x          �x
-�x          �x          �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x��      ���x��  �e  �X�x��      ���x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    ��    �x  YYYDA   �x    ��    �x  YYYDN   �x
-�x    ��    �x  YYYDB   �x    ��    �x  YYYDO   �x
-�x    ��    �x  YYYDC   �x    ��    �x  YYYDP   �x
-�x    ��    �x  YYYDD   �x    ��    �x  YYYDQ   �x
-�x    ��    �x  YYYDE   �x    ��    �x  YYYDR   �x
-�x    ��    �x  YYYDF   �x    ��    �x  YYYDS   �x
-�x    ??    �x  YYYDG   �x    ??    �x  YYYDT   �x
-�x    ��    �x  YYYDH   �x          �x          �x
-�x    ��    �x  YYYDI   �x          �x          �x
-�x    ��    �x  YYYDJ   �x          �x          �x
-�x    ??    �x  YYYDK   �x          �x          �x
-�x    ��    �x  YYYDL   �x          �x          �x
-�x    ��    �x  YYYDM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x��      ���x��  �e  �X�x��      ���x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    ��    �x  YYYGA   �x    ��    �x  YYYGN   �x
-�x    ��    �x  YYYGB   �x          �x          �x
-�x    ��    �x  YYYGC   �x          �x          �x
-�x    ��    �x  YYYGD   �x          �x          �x
-�x    ��    �x  YYYGE   �x          �x          �x
-�x    ��    �x  YYYGF   �x          �x          �x
-�x    ��    �x  YYYGG   �x          �x          �x
-�x    ��    �x  YYYGH   �x          �x          �x
-�x    ��    �x  YYYGI   �x          �x          �x
-�x    ��    �x  YYYGJ   �x          �x          �x
-�x    ��    �x  YYYGK   �x          �x          �x
-�x    ��    �x  YYYGL   �x          �x          �x
-�x    ��    �x  YYYGM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x �`���Ÿ� �x��  �e  �X�x �`���Ÿ� �x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    �t    �x  YYYXA   �x    ��    �x   YYYXN  �x
-�x    �u    �x  YYYXB   �x    ��    �x   YYYXO  �x
-�x    �v    �x  YYYXC   �x    ��    �x   YYYXP  �x
-�x    �w    �x  YYYXD   �x    ��    �x   YYYXQ  �x
-�x    �x    �x  YYYXE   �x    ��    �x   YYYXR  �x
-�x    �y    �x  YYYXF   �x    ��    �x   YYYXS  �x
-�x    �z    �x  YYYXG   �x    ��    �x   YYYXT  �x
-�x    �{    �x  YYYXH   �x    ��    �x   YYYXU  �x
-�x    �|    �x  YYYXI   �x    ��    �x   YYYXV  �x
-�x    �}    �x  YYYXJ   �x    ��    �x   YYYXW  �x
-�x    �~    �x  YYYXK   �x    ��    �x   YYYXX  �x
-�x    ��    �x  YYYXL   �x    ��    �x   YYYXY  �x
-�x    ��    �x  YYYXM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
-�z�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�s�w�w�w�w�w�{
-�x �`���Ÿ� �x��  �e  �X�x �`���Ÿ� �x��  �e  �X�x
-�u�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�q�w�w�w�w�w�t
-�x    ��    �x  YYYYA   �x    ��    �x  YYYYN   �x
-�x    ��    �x  YYYYB   �x    ��    �x  YYYYO   �x
-�x    ��    �x  YYYYC   �x          �x          �x
-�x    ��    �x  YYYYD   �x          �x          �x
-�x    ��    �x  YYYYE   �x          �x          �x
-�x    ��    �x  YYYYF   �x          �x          �x
-�x    ��    �x  YYYYG   �x          �x          �x
-�x    ��    �x  YYYYH   �x          �x          �x
-�x    ��    �x  YYYYI   �x          �x          �x
-�x    ��    �x  YYYYJ   �x          �x          �x
-�x    ��    �x  YYYYK   �x          �x          �x
-�x    ��    �x  YYYYL   �x          �x          �x
-�x    ��    �x  YYYYM   �x          �x          �x
-�|�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�r�w�w�w�w�w�}
+┌─────┬─────┬─────┬─────┐
+│符      號│倉  頡  碼│符      號│倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    △    │  YYYBA   │    ◎    │   YYYBN  │
+│    ▲    │  YYYBB   │    ×    │   YYYBO  │
+│    ▽    │  YYYBC   │    ※    │   YYYBP  │
+│    ▼    │  YYYBD   │    ♂    │   YYYBQ  │
+│    ◇    │  YYYBE   │    ♀    │   YYYBR  │
+│    ◆    │  YYYBF   │    §    │   YYYBS  │
+│    □    │  YYYBG   │    ’    │   YYYBT  │
+│    ■    │  YYYBH   │    ‘    │   YYYBU  │
+│    ☆    │  YYYBI   │    ”    │   YYYBV  │
+│    ★    │  YYYBJ   │    “    │   YYYBW  │
+│    ○    │  YYYBK   │    ￥    │   YYYBX  │
+│    ●    │  YYYBL   │    ˙    │   YYYBY  │
+│    ⊙    │  YYYBM   │          │          │
+└─────┴─────┴─────┴─────┘
+┌─────┬─────┬─────┬─────┐
+│符      號│倉  頡  碼│符      號│倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    ⊕    │  YYYCA   │          │          │
+│    ℅    │  YYYCB   │          │          │
+│    ￠    │  YYYCC   │          │          │
+│    ￡    │  YYYCD   │          │          │
+│    ℃    │  YYYCE   │          │          │
+│    ℉    │  YYYCF   │          │          │
+│    °    │  YYYCG   │          │          │
+│          │          │          │          │
+│          │          │          │          │
+│          │          │          │          │
+│          │          │          │          │
+│          │          │          │          │
+│          │          │          │          │
+└─────┴─────┴─────┴─────┘
+┌─────┬─────┬─────┬─────┐
+│符      號│倉  頡  碼│符      號│倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    ÷    │  YYYDA   │    ∠    │  YYYDN   │
+│    ±    │  YYYDB   │    ⊿    │  YYYDO   │
+│    ≦    │  YYYDC   │    ∫    │  YYYDP   │
+│    ≧    │  YYYDD   │    ∮    │  YYYDQ   │
+│    ≠    │  YYYDE   │    ∵    │  YYYDR   │
+│    √    │  YYYDF   │    ∴    │  YYYDS   │
+│    ??    │  YYYDG   │    ??    │  YYYDT   │
+│    ∞    │  YYYDH   │          │          │
+│    ≒    │  YYYDI   │          │          │
+│    ≡    │  YYYDJ   │          │          │
+│    ??    │  YYYDK   │          │          │
+│    ∪    │  YYYDL   │          │          │
+│    ∩    │  YYYDM   │          │          │
+└─────┴─────┴─────┴─────┘
+┌─────┬─────┬─────┬─────┐
+│符      號│倉  頡  碼│符      號│倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    Ⅱ    │  YYYGA   │    〨    │  YYYGN   │
+│    Ⅲ    │  YYYGB   │          │          │
+│    Ⅳ    │  YYYGC   │          │          │
+│    Ⅵ    │  YYYGD   │          │          │
+│    Ⅶ    │  YYYGE   │          │          │
+│    Ⅷ    │  YYYGF   │          │          │
+│    Ⅸ    │  YYYGG   │          │          │
+│    〡    │  YYYGH   │          │          │
+│    〢    │  YYYGI   │          │          │
+│    〣    │  YYYGJ   │          │          │
+│    〥    │  YYYGK   │          │          │
+│    〦    │  YYYGL   │          │          │
+│    〧    │  YYYGM   │          │          │
+└─────┴─────┴─────┴─────┘
+┌─────┬─────┬─────┬─────┐
+│ 注音符號 │倉  頡  碼│ 注音符號 │倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    ㄅ    │  YYYXA   │    ㄒ    │   YYYXN  │
+│    ㄆ    │  YYYXB   │    ㄓ    │   YYYXO  │
+│    ㄇ    │  YYYXC   │    ㄔ    │   YYYXP  │
+│    ㄈ    │  YYYXD   │    ㄕ    │   YYYXQ  │
+│    ㄉ    │  YYYXE   │    ㄖ    │   YYYXR  │
+│    ㄊ    │  YYYXF   │    ㄗ    │   YYYXS  │
+│    ㄋ    │  YYYXG   │    ㄘ    │   YYYXT  │
+│    ㄌ    │  YYYXH   │    ㄙ    │   YYYXU  │
+│    ㄍ    │  YYYXI   │    ㄧ    │   YYYXV  │
+│    ㄎ    │  YYYXJ   │    ㄨ    │   YYYXW  │
+│    ㄏ    │  YYYXK   │    ㄩ    │   YYYXX  │
+│    ㄐ    │  YYYXL   │    ㄚ    │   YYYXY  │
+│    ㄑ    │  YYYXM   │          │          │
+└─────┴─────┴─────┴─────┘
+┌─────┬─────┬─────┬─────┐
+│ 注音符號 │倉  頡  碼│ 注音符號 │倉  頡  碼│
+├─────┼─────┼─────┼─────┤
+│    ㄛ    │  YYYYA   │    ˇ    │  YYYYN   │
+│    ㄜ    │  YYYYB   │    ˋ    │  YYYYO   │
+│    ㄝ    │  YYYYC   │          │          │
+│    ㄞ    │  YYYYD   │          │          │
+│    ㄟ    │  YYYYE   │          │          │
+│    ㄠ    │  YYYYF   │          │          │
+│    ㄡ    │  YYYYG   │          │          │
+│    ㄢ    │  YYYYH   │          │          │
+│    ㄣ    │  YYYYI   │          │          │
+│    ㄤ    │  YYYYJ   │          │          │
+│    ㄥ    │  YYYYK   │          │          │
+│    ㄦ    │  YYYYL   │          │          │
+│    ˊ    │  YYYYM   │          │          │
+└─────┴─────┴─────┴─────┘
 
-    1.�H�W�����E�þ�X�t�Ρ��b����A�U�Ҵ��Ѫ����I�B�ϧΩM�Ÿ��A��k���۹������ܾe�X�C
-    2.���� YYYAA�� YYYAY����V��ܩΦC�L�Ϊ��A���V��ܩΦC�L�ɡA�t�Φ۰ʽվ��V�C
-    3.�Y�n��J�R�`���A�b�^��A�U�A�s���J��ӡ�. ���Y�i�A�C�L���G����..���C
-    4.�������Цb����A�U��JShift_6�C
-    5.�`���Ÿ��������n�A���ܾe�X��YYYBY���C
+    1.以上為“聚珍整合系統”在中文態下所提供的標點、圖形和符號，其右為相對應的倉頡碼。
+    2.表中 YYYAA到 YYYAY為橫向顯示或列印形狀，直向顯示或列印時，系統自動調整方向。
+    3.若要輸入刪節號，在英文態下，連續輸入兩個“. ”即可，列印結果為“..”。
+    4.“↑”請在中文態下輸入Shift_6。
+    5.注音符號中的輕聲，為倉頡碼“YYYBY”。
 

@@ -1,9 +1,15 @@
 # Reference sources
 
-Local copies of the reference material behind the project. Most files are
-Big5/CP950: decode explicitly (for example `iconv -f cp950 -t utf-8`). Record
-damaged entries separately when ingesting them. These are third-party works:
-check their usage terms before redistributing them outside this repository.
+Local copies of the reference material behind the project. The `.txt`/`.TXT`
+files are UTF-8, converted from Big5/CP950 by `tools/convert_big5.py` with line
+endings and line numbers unchanged. The manual's own user-defined glyphs (Big5
+EUDC) have no standard encoding; they are Private Use Area code points (U+E000…),
+listed with their Cangjie codes in [../docs/big5-eudc-report.md](../docs/big5-eudc-report.md).
+Cells shown as `??` were already damaged in the originals. The `.htm` pages are
+still Big5 and declare it in their `<meta charset>`.
+
+These are third-party works: check their usage terms before redistributing them
+outside this repository.
 
 | Folder | Contents | Origin |
 |---|---|---|

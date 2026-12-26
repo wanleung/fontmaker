@@ -1,382 +1,382 @@
 
-������
+附錄五
 
-�`�ξ���r�r�X��
-    �����C�X�`�ξ���r�Ψ�r�X�A�ܾe��J�k�W�w����r�� 1--4 �X�C�Z�r��������r�̡A�]�u�ݨ��@�X�A�G���C�J�����C�`�N�������������r�A�b���r���Φr���ɡA�L�ݥ[�������X�C
+常用整體字字碼表
+    本表列出常用整體字及其字碼，倉頡輸入法規定整體字取 1--4 碼。凡字母為整體字者，因只需取一碼，故不列入表中。注意本附錄中重部字，在做字首或字身時，無需加“重〞碼。
 
 
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@���@�x���@   (��Q�@   AJ   ) �x�@���@�x��߱ױ� (����???? APHH ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�T�@�x��߯äH (����??�H APVO ) �x�@�ڡ@�x����@   (????�@   AU   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x��á@   (��??�@   AV   ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�U�@�x����@ (���ä@�@ BBM  ) �x�@�B�@�x���@   (??�@�@   BM   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x����@ (�ä@�@�@ BMM  ) �x�@��@�x����� (??�@�@�K BMMC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Ρ@�x���@   (��??�@   BQ   ) �x�@�ϡ@�x�����@ (��????�@ BQU  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Y�@�x�밼���@ (??�C??�@ BSS  ) �x�@�ס@�x��á@   (????�@   BT   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ء@�x����@   (??�B�@   BU   ) �x�@���@�x������@ (??�B�K�@ BUC  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x����ץ� (??�B???? BUHU ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�̡@�x���_�a�� (??�}???? CNLH ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@���@�x���@   (���á@   DB   ) �x�@�~�@�x��ס@   (��??�@   DH   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�֡@�x��פ��@ (????�S�@ DHE  ) �x�@�o�@�x���I�@   (??�B�@   DI   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���@   (��Q�@   DJ   ) �x�@�[�@�x��e�@   (??�j�@   DK   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���a�@   (�줤�@   DL   ) �x�@���@�x���@   (��@�@   DM   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ӡ@�x��H�H�@ (��H�H�@ DOO  ) �x�@�F�@�x���@   (��С@   DW   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Z�@�x�����@ (���I??�@ DWF  ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�v�@�x����@   (??��@   FB   ) �x�@??�@�x������� (????�B�K FBUC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�̡@�x����@   (??��@   FD   ) �x�@�֡@�x���ס@   (????�@   FH   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x������@ (??????�@ FMU  ) �x�@���@�x���H�g�@ (????�g�@ FOG  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�b�@�x����@   (????�@   FQ   ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�g �x�@�T�@�x�g��@   (�g�á@   GB   ) �x�@�h�@�x�g�I�@   (�g�ɡ@   GI   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�g�a�_�� (�g�����K GLNC ) �x�@���@�x�g�å�@ (�g??�Q�@ GTJ  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�g�R�H�@ (�g??�H�@ GYO  ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�ա@�x�פ�@   (??��@   HA   ) �x�@??�@�x�פ�ץ� (??��???? HAHU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�פ�R�� (??��???? HAYF ) �x�@���@�x�פ�R�� (??��??�� HAYD ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�͡@�x�פ�R�� (??��???? HAYV ) �x�@��@�x�פ�á@ (??????�@ HBT  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ۡ@�x�פ���@ (????�B�@ HBU  ) �x�@��@�x�פ�R�I (??���¡B HBYI ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ݡ@�x�פ�@   (??��@   HD   ) �x�@���@�x�פ��@ (??���@ HDA  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�á@�x�פ��a�@ (??��??�@ HDL  ) �x�@���@�x�פ��a�� (??��??�P HDLP ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�G�@�x�פ���@ (??????�@ HFD  ) �x�@�С@�x�פg�@   (??�h�@   HG   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�פg�ץ� (??�g???? HGHU ) �x�@??�@�x�ױׯá@ (??????�@ HHV  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�F�@�x���I�_�H (??�B???? HINO ) �x�@�d�@�x�פQ�@   (??�Q�@   HJ   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x�ץ��� (??�Q??�K HJBC ) �x�@�ޡ@�x�ץ��� (??�Q??�B HJBU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�ץ��@ (??�Q��@ HJD  ) �x�@�h�@�x�ץ���� (??�Q??�� HJHX ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ġ@�x�ץ��a�� (??�Q??�P HJLP ) �x�@�ޡ@�x�ץ�f�@ (??�Q�f�@ HJR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�ץ�þ� (??�Q??�@ HJTM ) �x�@���@�x�ץ��g (??�Q�Фg HJWG ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ԡ@�x�פe�@   (??�j�@   HK   ) �x�@��@�x���a���I (??���áB HLBI ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���a�H�@ (??????�@ HLO  ) �x�@��@�x�׾��a�@ (??�@??�@ HML  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Z�@�x�׾�f�@ (??�@�f�@ HMR  ) �x�@���@�x�׾�R�@ (??�@�R�@ HMY  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�L�@�x�׹_�@   (????�@   HN   ) �x�@�Z�@�x�׹_�I�@ (????�B�@ HNI  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�G�@�x�פߡ@   (??�C�@   HP   ) �x�@���@�x�פ�@   (????�@   HQ   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ڡ@�x�פ��I�@ (????��@ HQI  ) �x�@�͡@�x�פ��@ (????�@�@ HQM  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�פ�H�@ (??????�@ HQO  ) �x�@��@�x�פ���@ (??????�@ HQU  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x�פf�a�f (??�f??�f HRLR ) �x�@�Q�@�x�פf�R�� (??�f???? HRYF ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ʡ@�x�ׯ��I�H (????�B?? HVIO ) �x�@��@�x�ׯäߡ@ (??????�@ HVP  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�פ�ץ� (??��??�Q HWHJ ) �x�@���@�x������� (??���äK HXBC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�����ס@ (??��??�@ HXH  ) �x�@��@�x�����ץ� (??��???? HXHU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�֡@�x������� (??���Q�K HXJC ) �x�@��@�x�����a�� (??��??�S HXLE ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ء@�x�����H�@ (??���H�@ HXO  ) �x�@�P�@�x�����R�� (??��??�K HXYC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�W�@�x�����R�� (??��???? HXYF ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�I �x�@�}�@�x�I��á@ (�B��??�@ IAV  ) �x�@ɨ�@�x�I��@   (���á@   IB   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�I���I�@ (��??�B�@ IHI  ) �x�@���@�x�I�װ��@ (��????�@ IHS  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�j�@�x�I���@ (��Q��@ IJB  ) �x�@���@�x�I����@ (�B�Q??�@ IJC  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�D�@�x�I����@ (�B�Q??�@ IJE  ) �x�@���@�x�I�e�@   (�B�j�@   IK   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@ɥ�@�x�I�e�e�@ (�B??�@�@ IKK  ) �x�@���@�x�I�e�_�� (�B?????? IKNF ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ס@�x�I�e���@ (�B????�@ IKU  ) �x�@�e�@�x�I�a��@ (��??��@ ILB  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�d�@�x�I�a���@ (��????�@ ILE  ) �x�@��@�x�I�a�f�@ (��??�f�@ ILR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�á@�x�I�_���@ (�B??���@ INE  ) �x�@���@�x�I�_�H�@ (�B????�@ INO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�|�@�x�I�ߡ@   (�B??�@   IP   ) �x�@�|�@�x�I�á@   (��??�@   IV   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�y�@�x�I�����@ (�����S�@ IXE  ) �x�@�^�@�x�I�����@ (����??�@ IXF  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�I���ߡ@ (�����P�@ IXP  ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�]�@�x���@   (�Q�á@   JB   ) �x�@�u�@�x����� (�Q??�@�K JBMC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x����� (�Q??�@�@ JBMM ) �x�@���@�x���@   (�Q��@   JD   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x����@   (�Q�S�@   JE   ) �x�@�̡@�x��e��@ (�Q??��@ JKA  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ѡ@�x��e�ߡ@ (�Q??�P�@ JKP  ) �x�@�s�@�x���a�R�H (�Q????�H JLYO ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�j�@�x��f�@   (�Q�f�@   JR   ) �x�@���@�x��Х�@ (�Q�ФQ�@ JWJ  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�e �x�@���@�x�e��@   (??��@   KB   ) �x�@�ӡ@�x�e�I�@   (�j�B�@   KI   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�n�@�x�e�e�e�e (�j�@�@�@ KKKK ) �x�@�]�@�x�e���� (�j??��� KMAA ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�E�@�x�e�_�@   (????�@   KN   ) �x�@�Y�@�x�e�_�I�@ (????�B�@ KNI  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�e�H�H�@ (�j�H�H�@ KOO  ) �x�@�O�@�x�e���@   (????�@   KS   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�a �x�@�y�@�x�a��@   (??�á@   LB   ) �x�@���@�x�a��e�@ (????�j�@ LBK  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�U�@�x�a����@ (����??�@ LBU  ) �x�@�ס@�x�a���@   (????�@   LE   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�v�@�x�a�e�@   (���@�@   LK   ) �x�@���@�x�a�a�_�@ (��??�}�@ LLN  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x�a��e�@ (���@�B�@ LMI  ) �x�@�֡@�x�a��@   (????�@   LQ   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ѡ@�x�a��@   (??�С@   LW   ) �x�@�ӡ@�x�a���a�@ (??��??�@ LWL  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�¡@�x�a���@   (??���@   LX   ) �x�@??�@�x�a���ס@ (??��??�@ LXH  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x�a���a�@ (����??�@ LXL  ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�ʡ@�x���@   (??��@   MA   ) �x�@�ӡ@�x����a�a (??��???? MBLL ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x������ (????�B�K MBUC ) �x�@��@�x�����@ (�@??�I�@ MCW  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x������ (�@??�I�@ MCWM ) �x�@�_�@�x���@   (�@??�@   MD   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x����@ (�@??�@�@ MDM  ) �x�@���@�x����@   (�@??�@   MF   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�����e (�@??���@ MFBK ) �x�@���@�x�����@ (�@??�Q�@ MFJ  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�A�@�x�����@ (�@??�@�@ MFM  ) �x�@�_�@�x����f�@ (�@??�f�@ MFR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��g�@   (�@�g�@   MG   ) �x�@�A�@�x��g��@ (�@�g�á@ MGB  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ɡ@�x��g�I�@ (�@�g�B�@ MGI  ) �x�@���@�x��g�f�f (�@�g�f�f MGRR ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x��פ�� (�D??��p MHAF ) �x�@�ܡ@�x���I�g�@ (�@�ɤg�@ MIG  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�z�@�x��Q�@   (�@�Q�@   MJ   ) �x�@??�@�x��氼�@ (�@�Q??�@ MJS  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ѡ@�x��j�@   (�@�j�@   MK   ) �x�@�F�@�x���a�@   (????�@   ML   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x���a��H (�@??�äJ MLBO ) �x�@�B�@�x���a��R (�@??��?? MLBY ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ȡ@�x���a�a�� (�@????�@ MLLM ) �x�@�M�@�x���a�ð� (�@?????? MLVS ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x���a��e (�@??���@ MLWK ) �x�@�B�@�x��_�@   (�@���@   MN   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x��_�I�@ (????�B�@ MNI  ) �x�@�i�@�x��_�f�@ (�@���f�@ MNR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��H��@ (�@�H�á@ MOB  ) �x�@�š@�x��H�H�@ (�u�H�H�@ MOO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��f�_�f (�u�f���f MRNR ) �x�@���@�x��פH (???????? MSHO ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ˡ@�x��e�H (????�@?? MSKO ) �x�@�ۡ@�x��f�@   (??�f�@   MR   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x��á@   (�@??�@   MT   ) �x�@�a�@�x����@   (????�@   MU   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��ä�� (�@?????? MVDH ) �x�@�^�@�x��äe�� (�@?????? MVKU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ˡ@�x��ù_�I (�@????�B MVNI ) �x�@??�@�x��ð��@ (�@????�@ MVS  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��谼�a (??�I???? MWSL ) �x�@�j�@�x��R�a�� (�@?????? MYLF ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��R�a�� (�@????�@ MYLM ) �x�@���@�x��R�ð� (�@?????? MYVS ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�_ �x�@�ߡ@�x�_����I (??????�B NAHI ) �x�@�K�@�x�_��ץ� (???????? NAHU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�H�@�x�_��ߤH (????��?? NAPO ) �x�@��@�x�_����@ (??????�@ NAU  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�_��g�@ (??�äg�@ NBG  ) �x�@�t�@�x�_����� (????�B�K NBUC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�l�@�x�_��@   (????�@   ND   ) �x�@���@�x�_�g�@   (??�g�@   NG   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Ρ@�x�_�פ��@ (????�S�@ NHE  ) �x�@�D�@�x�_�װ��@ (??????�@ NHS  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�i�@�x�_�I�@   (??�B�@   NI   ) �x�@�١@�x�_�I�_�� (??�B???? NINH ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�_�I�_�_ (??�B??�� NINN ) �x�@??�@�x�_�I��� (??�B�I�Q NIWJ ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x�_��@   (??�Q�@   NJ   ) �x�@�ϡ@�x�_�_�e�@ (????�@�@ NNK  ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^�^��@�r�@�X�@    �x����r�x�@�� (�^�^��@�r�@�X�@    �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�m�@�x�_�_��@ (??��??�@ NNM  ) �x�@�n�@�x�_�_�H�@ (??��??�@ NNO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�t�@�x�_�����@ (??��??�@ NXU  ) �x�@�ԡ@�x�c�R�H�@ (????�H�@ NYO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�H �x�@���@�x�H��@   (�J�á@   OB   ) �x�@??�@�x�H��g�@ (??�Ĥg�@ OBG  ) �x
-   ??�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w??
-   �x�@�ס@�x�H��H�@ (�H�äH�@ OBO  ) �x�@�Ρ@�x�H����@ (??�Q�B�@ OJU  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ڡ@�x�H�e�@   (??�j�@   OK   ) �x�@�C�@�x�H��@   (??�u�@   OM   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�L�@�x�H����@ (??�@�K�@ OMC  ) �x�@��@�x�H��ס@ (??�u??�@ OMH  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x�H���I�@ (??�u�B�@ OMI  ) �x�@���@�x�H�H�g�@ (�H�H�g�@ OOG  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�~�@�x�H��@   (????�@   OQ   ) �x�@�E�@�x�H���@   (????�@   OS   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�]�@�x�ߤ�@   (�C??�@   PD   ) �x�@���@�x�߱ס@   (��??�@   PH   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�š@�x�߱ױס@ (��????�@ PHH  ) �x�@�^�@�x�ߤe�e�@ (���@�@�@ PKK  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�]�@�x�ߤf���@ (�Ƥf??�@ PRU  ) �x�@�@�@�x�ߨá@   (�C�ܡ@   PT   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�ԡ@�x���@   (??��@   QD   ) �x�@���@�x���@   (??�Q�@   QJ   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���á@ (??????�@ QMV  ) �x�@�ҡ@�x��H�@   (????�@   QO   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�f �x�@�f�@�x�f�פf�@ (�f??�f�@ RHR  ) �x�@�S�@�x�f�ץ��@ (�f????�@ RHU  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�Q�@�x�f�a��@ (�f??�á@ RLB  ) �x�@??�@�x�f�a�f�@ (�f??�f�@ RLR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�x�@�x�f���@   (�f??�@   RU   ) �x�@���@�x�f�äߡ@ (�f????�@ RVP  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x�f�����@ (�f��??�@ RXU  ) �x�@���@�x�f�R�H�@ (�f??�H�@ RYO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�M�@�x���ס@   (????�@   SH   ) �x�@�b�@�x�����I�@ (????�B�@ SHI  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ա@�x����@   (??�Q�@   SJ   ) �x�@���@�x���e�@   (????�@   SK   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x
-�@ �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ȡ@�x���a�@   (????�@   SL   ) �x�@??�@�x���a�f�a (�C??�f?? SLRL ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ڡ@�x���a���a (�C?????? SLSL ) �x�@���@�x����á@ (??�@??�@ SMV  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���ⰼ�� (�C?????? SQSF ) �x�@���@�x�����@   (�C??�@   SS   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�W�@�x�������@ (�C??�B�@ SSU  ) �x�@���@�x�����f�@ (�r??�f�@ SSR  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�v�@�x�����@   (????�@   SU   ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@��@�x�ä���@ (????�K�@ TBC  ) �x�@�@�@�x�ê��@   (??�K�@   TC   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@ܰ�@�x�ê����� (??????�� TCFB ) �x�@�~�@�x�ê��ä� (??????�� TCTD ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�O�@�x�ê��ä� (??????�S TCTE ) �x�@??�@�x�ê��äH (???????? TCTO ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�ê���� (????�I�@ TCWM ) �x�@�ʡ@�x�äg�ץ� (??�g???? TGHU ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���a��H (��??�äH TLBO ) �x�@���@�x���a��@ (�ܤ��Q�@ TLJ  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�~�@�x���a��H (�ܤ�???? TLQO ) �x�@���@�x���a��� (????�ФK TLWC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�̡@�x�þ�@   (�ܤ@�@   TM   ) �x�@��@�x�þ��� (??�@�@�K TMMC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ơ@�x�þ��� (??�@�@?? TMMV ) �x�@���@�x�ä߱פH (??��???? TPHO ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ϡ@�x�ä�@   (????�@   TQ   ) �x�@���@�x�èá@   (�{??�@   TT   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x�èäg�� (�{??�g�� TTGB ) �x�@�á@�x�èê��@ (??????�@ TTC  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�á@�x�èþ�@ (????�@�@ TTM  ) �x�@??�@�x�å��@   (????�@   TU   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ݡ@�x�������@ (??���K�@ TXC  ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@���@�x���e�ץ� (�B�@???? UKHU ) �x�@�E�@�x�����a�I (??�@���B UMLI ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�X�@�x�����@   (�s�s�@   UU   ) �x�@�ա@�x�����I�I (�s??���� UVII ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x
- �@�u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�͡@�x���I���@ (??��??�@ VIF  ) �x�@�t�@�x�ù_��� (????�@?? VNME ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@ν�@�x�ù_��H (???????? VNMO ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@�G�@�x���@   (�Ф�@   WD   ) �x�@���@�x��g�@   (�Фg�@   WG   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�`�@�x���@   (??�Q�@   WJ   ) �x�@��@�x����   (??�Q??   WJH  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ҡ@�x���a�@�@ (��??�@�@ WL�@ ) �x�@��@�x���a���I (��??�áB WLBI ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x��å�@ (��??�Q�@ WTJ  ) �x�@��  �x��R�I�@ (??�¡B�@ WYI  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�� �x�@??�@�x����á@ (����??�@ XBT  ) �x�@??�@�x���g�I�@ (���g�B�@ XGI  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x���פ��I (��??��B XHDI ) �x�@�ʡ@�x���פ��@ (��??�S�@ XHE  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���פ��� (��????�� XHFD ) �x�@??�@�x���I��@ (���B��@ XID  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�i�@�x���e�_�@ (���j�}�@ XKN  ) �x�@ɧ�@�x����g�I (���@�g�B XMGI ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x����e�� (���@??�S XMKE ) �x�@ɡ�@�x���_���@ (��??���@ XNE  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ݡ@�x���_�a�@ (���}??�@ XNL  ) �x�@�[�@�x���_�H�@ (��????�@ XNO  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�A�@�x���H�g�@ (��??�g�@ XOG  ) �x�@�ȡ@�x���H��@ (��??�Q�@ XOJ  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�w�@�x�������@ (��????�@ XSU  ) �x�@�}�@�x���èá@ (��????�@ XTT  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x���ä�@ (���{�I�@ XTW  ) �x�@??�@�x�����פ� (����??�S XXHE ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@??�@�x�����_�a (����???? XXNL ) �x�@    �x�@                        �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-�R �x�@���@�x�R���@ (??��Q�@ YAJ  ) �x�@�s�@�x�R����� (????�B�K YBUC ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ӡ@�x�R����f (��??�äf YCBR ) �x�@��@�x�R���e�@ (�¤K�@�@ YCK  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�ҡ@�x�R���@   (??�S�@   YE   ) �x�@�D�@�x�R�g�@   (�¤g�@   YG   ) �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
-   �z�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�s�w�w�w�s�w�w�w�w�w�w�w�w�w�w�w�w�w�{
-   �x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x����r�x�@�� (�^) ��@�r�@�X�@�@�@�x
- �@�u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@��@�x�R�װ��@ (��????�@ YHS  ) �x�@��@�x�R�ׯá@ (��????�@ YHV  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�R�@�x�R�I�ץ� (����???? YIHU ) �x�@��@�x�R�e�@   (���@�@   YK   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�R�a��@ (��??�á@ YLB  ) �x�@��@�x�R�a��@ (????�@�@ YLM  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�B�@�x�R�a��� (????�@?? YLMH ) �x�@�d�@�x�R��R�@ (??�@�R�@ YMY  ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�e�@�x�R�f�@   (??�f�@   YR   ) �x�@�ߡ@�x�R�á@   (��??�@   YT   ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@���@�x�R�å�@ (��??�Q�@ YTJ  ) �x�@�á@�x�R���e�� (���B�@�� YUKB ) �x
-   �u�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�q�w�w�w�q�w�w�w�w�w�w�w�w�w�w�w�w�w�t
-   �x�@�`�@�x�R�á@   (��??�@   YV   ) �x�@    �x�@                        �x
-   �|�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�r�w�w�w�r�w�w�w�w�w�w�w�w�w�w�w�w�w�}
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+日 │　早　│日交　   (日十　   AJ   ) │　易　│日心斜斜 (日ぢ???? APHH ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　曷　│日心紐人 (日ぢ??人 APVO ) │　巴　│日仰　   (????　   AU   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　艮　│日紐　   (日??　   AV   ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+月 │　冊　│月月橫　 (たた一　 BBM  ) │　且　│月橫　   (??一　   BM   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│月橫橫　 (た一一　 BMM  ) │　具　│月橫橫金 (??一一八 BMMC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　用　│月手　   (た??　   BQ   ) │　甩　│月手仰　 (た????　 BQU  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　凸　│月側側　 (??匚??　 BSS  ) │　皿　│月並　   (????　   BT   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　目　│月仰　   (??凵　   BU   ) │　貝　│月仰金　 (??凵八　 BUC  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　見　│月仰斜仰 (??凵???? BUHU ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+金 │　弟　│金鉤縱斜 (??弓???? CNLH ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+木 │　朿　│木月　   (木た　   DB   ) │　才　│木斜　   (木??　   DH   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　皮　│木斜水　 (????又　 DHE  ) │　寸　│木點　   (??、　   DI   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　末　│木交　   (木十　   DJ   ) │　夬　│木叉　   (??大　   DK   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+   │　束　│木縱　   (木中　   DL   ) │　本　│木橫　   (木一　   DM   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　來　│木人人　 (木人人　 DOO  ) │　東　│木方　   (木田　   DW   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　柬　│木方火　 (木囗??　 DWF  ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+火 │　肖　│火月　   (??月　   FB   ) │　??　│火月仰金 (????凵八 FBUC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　米　│火木　   (??木　   FD   ) │　少　│火斜　   (????　   FH   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　光　│火橫仰　 (??????　 FMU  ) │　雀　│火人土　 (????土　 FOG  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　半　│火手　   (????　   FQ   ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+土 │　冉　│土月　   (土た　   GB   ) │　去　│土點　   (土づ　   GI   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　赤　│土縱鉤金 (土ぜそ八 GLNC ) │　幸　│土並交　 (土??十　 GTJ  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　走　│土卜人　 (土??人　 GYO  ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+斜 │　白　│斜日　   (??日　   HA   ) │　??　│斜日斜仰 (??日???? HAHU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　鳥　│斜日卜火 (??日???? HAYF ) │　梟　│斜日卜木 (??日??木 HAYD ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　裊　│斜日卜紐 (??日???? HAYV ) │　血　│斜月並　 (??????　 HBT  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　自　│斜月仰　 (????凵　 HBU  ) │　舟　│斜月卜點 (??たぞ、 HBYI ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　禾　│斜木　   (??木　   HD   ) │　香　│斜木日　 (??木日　 HDA  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　秉　│斜木縱　 (??木??　 HDL  ) │　乘　│斜木縱心 (??木??匕 HDLP ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　乎　│斜火木　 (??????　 HFD  ) │　壬　│斜土　   (??士　   HG   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　先　│斜土斜仰 (??土???? HGHU ) │　??　│斜斜紐　 (??????　 HHV  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　乏　│斜點鉤人 (??、???? HINO ) │　千　│斜十　   (??十　   HJ   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│斜交月金 (??十??八 HJBC ) │　盾　│斜交月仰 (??十??凵 HJBU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　朱　│斜交木　 (??十木　 HJD  ) │　臿　│斜交斜難 (??十??難 HJHX ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　乖　│斜交縱心 (??十??匕 HJLP ) │　舌　│斜交口　 (??十口　 HJR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　垂　│斜交並橫 (??十??一 HJTM ) │　重　│斜交方土 (??十田土 HJWG ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　夭　│斜叉　   (??大　   HK   ) │　禹　│斜縱月點 (??中た、 HLBI ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　爪　│斜縱人　 (??????　 HLO  ) │　斤　│斜橫縱　 (??一??　 HML  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　后　│斜橫口　 (??一口　 HMR  ) │　斥　│斜橫卜　 (??一卜　 HMY  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　几　│斜鉤　   (????　   HN   ) │　凡　│斜鉤點　 (????、　 HNI  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　乇　│斜心　   (??七　   HP   ) │　牛　│斜手　   (????　   HQ   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　我　│斜手點　 (????戈　 HQI  ) │　生　│斜手橫　 (????一　 HQM  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　失　│斜手人　 (??????　 HQO  ) │　毛　│斜手仰　 (??????　 HQU  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│斜口縱口 (??口??口 HRLR ) │　烏　│斜口卜火 (??口???? HRYF ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　瓜　│斜紐點人 (????、?? HVIO ) │　氏　│斜紐心　 (??????　 HVP  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　卑　│斜方斜交 (??田??十 HWHJ ) │　興　│斜難月金 (??難た八 HXBC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　身　│斜難斜　 (??難??　 HXH  ) │　兒　│斜難斜仰 (??難???? HXHU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　輿　│斜難交金 (??難十八 HXJC ) │　叟　│斜難縱水 (??難??又 HXLE ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　臾　│斜難人　 (??難人　 HXO  ) │　與　│斜難卜金 (??難??八 HXYC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　舄　│斜難卜火 (??難???? HXYF ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+點 │　良　│點日紐　 (、日??　 IAV  ) │　禸　│點月　   (づた　   IB   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+   │　戍　│點斜點　 (戈??、　 IHI  ) │　成　│點斜側　 (戈????　 IHS  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　甫　│點交月　 (戈十月　 IJB  ) │　朮　│點交金　 (、十??　 IJC  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　求　│點交水　 (、十??　 IJE  ) │　犬　│點叉　   (、大　   IK   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　犮　│點叉叉　 (、??乂　 IKK  ) │　為　│點叉鉤火 (、?????? IKNF ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　尤　│點叉仰　 (、????　 IKU  ) │　庸　│點縱月　 (な??月　 ILB  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　康　│點縱水　 (な????　 ILE  ) │　唐　│點縱口　 (な??口　 ILR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　永　│點鉤水　 (、??水　 INE  ) │　之　│點鉤人　 (、????　 INO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　弋　│點心　   (、??　   IP   ) │　戉　│點紐　   (戈??　   IV   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　慶　│點難水　 (な難又　 IXE  ) │　廌　│點難火　 (な難??　 IXF  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　鹿　│點難心　 (な難匕　 IXP  ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+交 │　巿　│交月　   (十た　   JB   ) │　真　│交月橫金 (十??一八 JBMC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　直　│交月橫橫 (十??一一 JBMM ) │　未　│交木　   (十木　   JD   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　支　│交水　   (十又　   JE   ) │　者　│交叉日　 (十??日　 JKA  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　老　│交叉心　 (十??匕　 JKP  ) │　疌　│交縱卜人 (十????人 JLYO ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　古　│交口　   (十口　   JR   ) │　車　│交田交　 (十田十　 JWJ  ) │
+   ├───┼─────────────┼───┼─────────────┤
+叉 │　有　│叉月　   (??月　   KB   ) │　太　│叉點　   (大、　   KI   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　爽　│叉叉叉叉 (大乂乂乂 KKKK ) │　奭　│叉橫日日 (大??日日 KMAA ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　九　│叉鉤　   (????　   KN   ) │　丸　│叉鉤點　 (????、　 KNI  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　夾　│叉人人　 (大人人　 KOO  ) │　力　│叉側　   (????　   KS   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+縱 │　巾　│縱月　   (??た　   LB   ) │　央　│縱月叉　 (????大　 LBK  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　冘　│縱月仰　 (ぜだ??　 LBU  ) │　び　│縱水　   (????　   LE   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　史　│縱叉　   (中乂　   LK   ) │　弗　│縱縱鉤　 (ぜ??弓　 LLN  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　虫　│縱橫叉　 (中一、　 LMI  ) │　聿　│縱手　   (????　   LQ   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　由　│縱方　   (??田　   LW   ) │　申　│縱田縱　 (??田??　 LWL  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　肅　│縱難　   (??難　   LX   ) │　??　│縱難斜　 (??難??　 LXH  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│縱難縱　 (ぜ難??　 LXL  ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+橫 │　百　│橫日　   (??日　   MA   ) │　而　│橫月縱縱 (??た???? MBLL ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　頁　│橫月仰金 (????凵八 MBUC ) │　西　│橫金方　 (一??囗　 MCW  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　酉　│橫金方橫 (一??囗一 MCWM ) │　于　│橫木　   (一??　   MD   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　五　│橫木橫　 (一??一　 MDM  ) │　不　│橫火　   (一??　   MF   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　爾　│橫火月叉 (一??た乂 MFBK ) │　平　│橫火交　 (一??十　 MFJ  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　丕　│橫火橫　 (一??一　 MFM  ) │　否　│橫火口　 (一??口　 MFR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　王　│橫土　   (一土　   MG   ) │　再　│橫土月　 (一土た　 MGB  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　玉　│橫土點　 (一土、　 MGI  ) │　噩　│橫土口口 (一土口口 MGRR ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　原　│橫斜日火 (厂??日小 MHAF ) │　至　│橫點土　 (一づ土　 MIG  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　干　│橫十　   (一十　   MJ   ) │　??　│橫交側　 (一十??　 MJS  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　天　│橫大　   (一大　   MK   ) │　丌　│橫縱　   (????　   ML   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　兩　│橫縱月人 (一??た入 MLBO ) │　雨　│橫縱月卜 (一??た?? MLBY ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+   │　亞　│橫縱縱橫 (一????一 MLLM ) │　丏　│橫縱紐側 (一?????? MLVS ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　更　│橫縱方叉 (一??田乂 MLWK ) │　丁　│橫鉤　   (一そ　   MN   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　歹　│橫鉤點　 (????、　 MNI  ) │　可　│橫鉤口　 (一そ口　 MNR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　丙　│橫人月　 (一人た　 MOB  ) │　巫　│橫人人　 (工人人　 MOO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　哥　│橫口鉤口 (工口そ口 MRNR ) │　豕　│橫側斜人 (???????? MSHO ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　豖　│橫側叉人 (????乂?? MSKO ) │　石　│橫口　   (??口　   MR   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│橫並　   (一??　   MT   ) │　兀　│橫仰　   (????　   MU   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　牙　│橫紐木斜 (一?????? MVDH ) │　旡　│橫紐叉仰 (一?????? MVKU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　瓦　│橫紐鉤點 (一????、 MVNI ) │　??　│橫紐側　 (一????　 MVS  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　面　│橫方側縱 (??囗???? MWSL ) │　焉　│橫卜縱火 (一?????? MYLF ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　正　│橫卜縱橫 (一????一 MYLM ) │　丐　│橫卜紐側 (一?????? MYVS ) │
+   ├───┼─────────────┼───┼─────────────┤
+鉤 │　兔　│鉤日斜點 (??????、 NAHI ) │　免　│鉤日斜仰 (???????? NAHU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　象　│鉤日心人 (????ぢ?? NAPO ) │　色　│鉤日仰　 (??????　 NAU  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　角　│鉤月土　 (??た土　 NBG  ) │　負　│鉤月仰金 (????凵八 NBUC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　子　│鉤木　   (????　   ND   ) │　丑　│鉤土　   (??土　   NG   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　及　│鉤斜水　 (????又　 NHE  ) │　乃　│鉤斜側　 (??????　 NHS  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　夕　│鉤點　   (??、　   NI   ) │　矛　│鉤點鉤斜 (??、???? NINH ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　予　│鉤點鉤鉤 (??、??そ NINN ) │　??　│鉤點方交 (??、囗十 NIWJ ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│鉤交　   (??十　   NJ   ) │　に　│鉤鉤叉　 (????乂　 NNK  ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英）文　字　碼　    │整體字│　中 (英）文　字　碼　    │
+   ├───┼─────────────┼───┼─────────────┤
+   │　孑　│鉤鉤橫　 (??そ??　 NNM  ) │　孓　│鉤鉤人　 (??そ??　 NNO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　龜　│鉤難仰　 (??難??　 NXU  ) │　疋　│勺卜人　 (????人　 NYO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+人 │　內　│人月　   (入た　   OB   ) │　??　│人月土　 (??だ土　 OBG  ) │
+   ??───┼─────────────┼───┼─────────────??
+   │　肉　│人月人　 (人た人　 OBO  ) │　缶　│人交仰　 (??十凵　 OJU  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　矢　│人叉　   (??大　   OK   ) │　丘　│人橫　   (??工　   OM   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　兵　│人橫金　 (??一八　 OMC  ) │　乒　│人橫斜　 (??工??　 OMH  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　乓　│人橫點　 (??工、　 OMI  ) │　坐　│人人土　 (人人土　 OOG  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　年　│人手　   (????　   OQ   ) │　乍　│人側　   (????　   OS   ) │
+   ├───┼─────────────┼───┼─────────────┤
+心 │　也　│心木　   (七??　   PD   ) │　必　│心斜　   (心??　   PH   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　勿　│心斜斜　 (ぢ????　 PHH  ) │　匆　│心叉叉　 (ぢ乂乂　 PKK  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　包　│心口仰　 (ぢ口??　 PRU  ) │　世　│心並　   (七廿　   PT   ) │
+   ├───┼─────────────┼───┼─────────────┤
+手 │　耒　│手木　   (??木　   QD   ) │　丰　│手交　   (??十　   QJ   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　表　│手橫紐　 (??????　 QMV  ) │　夫　│手人　   (????　   QO   ) │
+   ├───┼─────────────┼───┼─────────────┤
+口 │　呂　│口斜口　 (口??口　 RHR  ) │　兄　│口斜仰　 (口????　 RHU  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　吊　│口縱月　 (口??た　 RLB  ) │　??　│口縱口　 (口??口　 RLR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　巳　│口仰　   (口??　   RU   ) │　民　│口紐心　 (口????　 RVP  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　黽　│口難仰　 (口難??　 RXU  ) │　足　│口卜人　 (口??人　 RYO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+側 │　刀　│側斜　   (????　   SH   ) │　刃　│側斜點　 (????、　 SHI  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　耳　│側交　   (??十　   SJ   ) │　尹　│側叉　   (????　   SK   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英) 文　字　碼　　　│整體字│　中 (英) 文　字　碼　　　│
+　 ├───┼─────────────┼───┼─────────────┤
+   │　つ　│側縱　   (????　   SL   ) │　??　│側縱口縱 (匚??口?? SLRL ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　臣　│側縱側縱 (匚?????? SLSL ) │　長　│側橫紐　 (??一??　 SMV  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　馬　│側手側火 (匚?????? SQSF ) │　巨　│側側　   (匚??　   SS   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　凹　│側側仰　 (匚??凵　 SSU  ) │　局　│側側口　 (尸??口　 SSR  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　己　│側仰　   (????　   SU   ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+並 │　典　│並月金　 (????八　 TBC  ) │　共　│並金　   (??八　   TC   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　黹　│並金火月 (??????た TCFB ) │　業　│並金並木 (??????木 TCTD ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　叢　│並金並水 (??????又 TCTE ) │　??　│並金並人 (???????? TCTO ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　酋　│並金方橫 (????囗一 TCWM ) │　羌　│並土斜仰 (??土???? TGHU ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　滿　│並縱月人 (廿??た人 TLBO ) │　革　│並縱交　 (廿中十　 TLJ  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　漢　│並縱手人 (廿中???? TLQO ) │　黃　│並縱方金 (????田八 TLWC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　甘　│並橫　   (廿一　   TM   ) │　其　│並橫橫金 (??一一八 TMMC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　甚　│並橫橫紐 (??一一?? TMMV ) │　隊　│並心斜人 (??ぢ???? TPHO ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　羊　│並手　   (????　   TQ   ) │　井　│並並　   (廾??　   TT   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　冓　│並並土月 (廾??土た TTGB ) │　並　│並並金　 (??????　 TTC  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　並　│並並橫　 (????一　 TTM  ) │　??　│並仰　   (????　   TU   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　兼　│並難金　 (??難八　 TXC  ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+仰 │　兇　│仰叉斜仰 (凵乂???? UKHU ) │　蚩　│仰橫縱點 (??一中、 UMLI ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　出　│仰仰　   (山山　   UU   ) │　幽　│仰紐點點 (山??づづ UVII ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英) 文　字　碼　　　│整體字│　中 (英) 文　字　碼　　　│
+ 　├───┼─────────────┼───┼─────────────┤
+紐 │　糸　│紐點火　 (??づ??　 VIF  ) │　彔　│紐鉤橫水 (????一?? VNME ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　彖　│紐鉤橫人 (???????? VNMO ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+方 │　果　│方木　   (田木　   WD   ) │　里　│方土　   (田土　   WG   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　毌　│方交　   (??十　   WJ   ) │　毋　│方交斜   (??十??   WJH  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　甲　│方縱　　 (田??　　 WL　 ) │　禺　│方縱月點 (田??た、 WLBI ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　畢　│方並交　 (田??十　 WTJ  ) │　母  │方卜點　 (??ぞ、　 WYI  ) │
+   ├───┼─────────────┼───┼─────────────┤
+重 │　??　│重月並　 (重た??　 XBT  ) │　??　│重土點　 (重土、　 XGI  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│重斜木點 (重??木、 XHDI ) │　て　│重斜水　 (重??又　 XHE  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　釆　│重斜火木 (重????木 XHFD ) │　??　│重點木　 (重、木　 XID  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　夷　│重叉鉤　 (重大弓　 XKN  ) │　玊　│重橫土點 (重一土、 XMGI ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│重橫叉水 (重一??又 XMKE ) │　氶　│重鉤水　 (重??水　 XNE  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　弔　│重鉤縱　 (重弓??　 XNL  ) │　久　│重鉤人　 (重????　 XNO  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　隹　│重人土　 (重??土　 XOG  ) │　午　│重人交　 (重??十　 XOJ  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　已　│重側仰　 (重????　 XSU  ) │　并　│重並並　 (重????　 XTT  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　曲　│重並方　 (重廾囗　 XTW  ) │　??　│重重斜水 (重重??又 XXHE ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　??　│重重鉤縱 (重重???? XXNL ) │　    │　                        │
+   ├───┼─────────────┼───┼─────────────┤
+卜 │　卓　│卜日交　 (??日十　 YAJ  ) │　貞　│卜月仰金 (????凵八 YBUC ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　商　│卜金月口 (ぞ??た口 YCBR ) │　交　│卜金叉　 (ぞ八乂　 YCK  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　の　│卜水　   (??又　   YE   ) │　主　│卜土　   (ぞ土　   YG   ) │
+   └───┴─────────────┴───┴─────────────┘
+   ┌───┬─────────────┬───┬─────────────┐
+   │整體字│　中 (英) 文　字　碼　　　│整體字│　中 (英) 文　字　碼　　　│
+ 　├───┼─────────────┼───┼─────────────┤
+   │　方　│卜斜側　 (ぞ????　 YHS  ) │　衣　│卜斜紐　 (ぞ????　 YHV  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　充　│卜點斜仰 (ぞづ???? YIHU ) │　文　│卜叉　   (ぞ乂　   YK   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　市　│卜縱月　 (ぞ??た　 YLB  ) │　止　│卜縱橫　 (????一　 YLM  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　步　│卜縱橫斜 (????一?? YLMH ) │　卡　│卜橫卜　 (??一卜　 YMY  ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　占　│卜口　   (??口　   YR   ) │　立　│卜並　   (ぞ??　   YT   ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　辛　│卜並交　 (ぞ??十　 YTJ  ) │　离　│卜仰叉月 (ぞ凵乂た YUKB ) │
+   ├───┼─────────────┼───┼─────────────┤
+   │　亡　│卜紐　   (ぞ??　   YV   ) │　    │　                        │
+   └───┴─────────────┴───┴─────────────┘
 
