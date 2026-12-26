@@ -1,0 +1,84 @@
+方 (田) 部
+
+┌───────────┬───────────┬───────────┐
+│田  方          W     │黕  方火縱月仰  WFLBU │野  方土鉤點鉤  WGNIN │
+│胃  方月        WB    │黖  方火橫紐仰  WFMVU │園  方土口紐    WGRV  │
+│顒  方月橫月金  WBMBC │黫  方火橫方土  WFMWG │圉  方土並交    WGTJ  │
+│愚  方月心      WBP   │黵  方火鉤金口  WFNCR │囷  方斜木      WHD   │
+│四  方金        WC    │黟  方火鉤點鉤  WFNIN │畈  方斜水      WHE   │
+│囧  方金月      WCB   │黔  方火人點鉤  WFOIN │略  方斜水口    WHER  │
+│鷶  方金斜日火  WCHAF │黭  方火人口並  WFORT │畽  方斜交土    WHJG  │
+│畟  方金斜水    WCHE  │畔  方火手      WFQ   │畯  方點金水    WICE  │
+│??  方金叉      WCK   │圈  方火手仰    WFQU  │鸀  方點斜日火  WIHAF │
+│??  方金卜側    WCYS  │黚  方火並橫    WFTM  │圃  方點交月    WIJB  │
+│果  方木        WD    │黮  方火並橫紐  WFTMV │畎  方點叉      WIK   │
+│??  方木斜      WDH   │黜  方火仰仰    WFUU  │歜  方點鉤人    WINO  │
+│褁  方木斜紐    WDHV  │黝  方火紐點側  WFVIS │??  方點口      WIR   │
+│顆  方木橫月金  WDMBC │點  方火卜口    WFYR  │國  方點口橫    WIRM  │
+│圍  方木橫手    WDMQ  │黥  方火卜口火  WFYRF │斀  方點卜水    WIYE  │
+│夥  方木鉤點鉤  WDNIN │黯  方火卜並日  WFYTA │毌  方交        WJ    │
+│敤  方木卜水    WDYE  │里  方土        WG    │貫  方交月仰金  WJBUC │
+│畷  方水水水    WEEE  │??  方土月      WGB   │??  方交金鉤    WJCN  │
+│疄  方火木手    WFDQ  │??  方土金土    WGCG  │??  方交木      WJD   │
+│黠  方火土口    WFGR  │畤  方土木點    WGDI  │毋  方交斜      WJH   │
+│黷  方火土方金  WFGWC │黑  方土火      WGF   │鸅  方交斜日火  WJHAF │
+│黲  方火點點斜  WFIIH │??  方土火月並  WGFBT │團  方交點點    WJII  │
+│默  方火點叉    WFIK  │墨  方土火土    WGFG  │??  方交鉤人    WJNO  │
+│黓  方火點心    WFIP  │畦  方土土      WGG   │畹  方交鉤仰    WJNU  │
+│黰  方火交月金  WFJBC │??  方土土土    WGGG  │斁  方交人叉    WJOK  │
+│黦  方火交鉤仰  WFJNU │圔  方土點並    WGIT  │固  方交口      WJR   │
+│黤  方火叉縱仰  WFKLU │疇  方土鉤點    WGNI  │因  方叉        WK    │
+└───────────┴───────────┴───────────┘
+┌───────────┬───────────┬───────────┐
+│囿  方叉月      WKB   │羆  方縱點心火  WLIPF │??  方縱紐點火  WLVIF │
+│??  方叉月並    WKBT  │罭  方縱點口橫  WLIRM │罺  方縱紐紐木  WLVVD │
+│??  方叉橫      WKM   │??  方縱點難心  WLIXP │??  方縱方      WLW   │
+│畸  方叉橫口    WKMR  │置  方縱交月橫  WLJBM │??  方縱方交口  WLWJR │
+│欭  方叉鉤人    WKNO  │署  方縱交叉日  WLJKA │罳  方縱方心    WLWP  │
+│恩  方叉心      WKP   │罟  方縱交口    WLJR  │罼  方縱方並交  WLWTJ │
+│男  方叉側      WKS   │罨  方縱叉縱仰  WLKLU │奰  方縱方方叉  WLWWK │
+│甲  方縱        WL    │目  方縱縱      WLL   │罩  方縱卜日交  WLYAJ │
+│??  方縱月      WLB   │甽  方縱縱縱    WLLL  │??  方縱卜月土  WLYBG │
+│禺  方縱月點    WLBI  │罪  方縱縱橫卜  WLLMY │罜  方縱卜土    WLYG  │
+│罝  方縱月橫    WLBM  │圚  方縱橫金    WLMC  │詈  方縱卜橫口  WLYMR │
+│罦  方縱月鉤木  WLBND │罘  方縱橫火    WLMF  │罰  方縱卜口點  WLYRI │
+│買  方縱月仰金  WLBUC │罽  方縱橫火鉤  WLMFN │罰  方縱卜口鉤  WLYRN │
+│??  方縱金鉤斜  WLCNH │??  方縱橫斜橫  WLMHM │??  方縱卜口卜  WLYRY │
+│罾  方縱金方日  WLCWA │??  方縱橫交    WLMJ  │罿  方縱卜並土  WLYTG │
+│罧  方縱木木    WLDD  │��  方縱橫口紐  WLMRV │畀  方橫縱      WML   │
+│??  方縱木縱人  WLDLO │罡  方縱橫卜橫  WLMYM │圄  方橫橫口    WMMR  │
+│罬  方縱水水水  WLEEE │??  方縱鉤木人  WLNDO │??  方橫橫紐    WMMV  │
+│??  方縱土日    WLGA  │罞  方縱鉤點斜  WLNIH │町  方橫鉤      WMN   │
+│罣  方縱土土    WLGG  │眾  方縱人人人  WLOOO │圂  方橫側人    WMSO  │
+│??  方縱土土點  WLGGI │蜀  方縱心縱點  WLPLI │畏  方橫紐      WMV   │
+│罫  方縱土土卜  WLGGY │罹  方縱心人土  WLPOG │??  方橫卜橫    WMYM  │
+│瞏  方縱土口紐  WLGRV │??  方縱手叉日  WLQKA │囝  方鉤木      WND   │
+│睪  方縱土並交  WLGTJ │罥  方縱口月    WLRB  │墅  方鉤土      WNG   │
+│鴨  方縱斜日火  WLHAF │罠  方縱口紐心  WLRVP │囚  方人        WO    │
+│罶  方縱斜斜方  WLHHW │罻  方縱側火點  WLSFI │畛  方人斜斜    WOHH  │
+│罛  方縱斜紐人  WLHVO │罵  方縱側手火  WLSQF │囹  方人點點    WOII  │
+│??  方縱點日紐  WLIAV │羃  方縱並日月  WLTAB │畋  方人叉      WOK   │
+│??  方縱點月    WLIB  │羈  方縱並交火  WLTJF │界  方人縱縱    WOLL  │
+│罷  方縱點月心  WLIBP │羇  方縱並交口  WLTJR │圇  方人橫月    WOMB  │
+│??  方縱點斜點  WLIHI │羉  方縱紐火火  WLVFF │??  方人橫金    WOMC  │
+│??  方縱點斜側  WLIHS │羅  方縱紐火土  WLVFG │慁  方人心      WOP   │
+└───────────┴───────────┴───────────┘
+┌───────────┬───────────┬───────────┐
+│??  方人方卜    WOWY  │??  方並        WT    │纍  方方方火    WWWF  │
+│思  方心        WP    │異  方並金      WTC   │壘  方方方土    WWWG  │
+│??  方心木      WPD   │畢  方並交      WTJ   │??  方方方叉    WWWK  │
+│囫  方心斜斜    WPHH  │??  方並並      WTT   │疊  方方方橫    WWWM  │
+│??  方心點橫    WPIM  │圌  方仰橫月    WUMB  │礨  方方方口    WWWR  │
+│腮  方心橫月金  WPMBC │囡  方紐        WV    │罍  方方方仰    WWWU  │
+│畇  方心橫橫    WPMM  │圞  方紐火木    WVFD  │壨  方方方方土  WWWWG │
+│毗  方心心      WPP   │??  方紐火火    WVFF  │囥  方卜斜鉤    WYHN  │
+│囤  方心仰      WPU   │累  方紐點火    WVIF  │母  方卜點      WYI   │
+│圊  方手橫月    WQMB  │翾  方紐側橫橫  WVSMM │圁  方卜橫口    WYMR  │
+│回  方口        WR    │??  方方        WW    │??  方卜鉤木    WYND  │
+│圓  方口月金    WRBC  │鸓  方方斜日火  WWHAF │??  方卜並土    WYTG  │
+│圖  方口交方    WRJW  │圛  方方縱交    WWLJ  │甿  方卜紐      WYV   │
+│??  方口側水    WRSE  │圜  方方縱紐    WWLV  │??  方卜紐人    WYVO  │
+│圖  方口卜方    WRYW  │畾  方方方      WWW   │                      │
+│嬲  方側紐方側  WSVWS │櫐  方方方木    WWWD  │                      │
+└───────────┴───────────┴───────────┘
+

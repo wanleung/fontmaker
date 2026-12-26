@@ -1,0 +1,117 @@
+仰 (山) 部
+
+┌───────────┬───────────┬───────────┐
+│山  仰          U     │嶒  仰金方日    UCWA  │崚  仰土金水    UGCE  │
+│??  仰日斜縱    UAHL  │??  仰木日      UDA   │峙  仰土木點    UGDI  │
+│嵋  仰日斜仰    UAHU  │崧  仰木金點    UDCI  │崶  仰土土點    UGGI  │
+│崵  仰日橫斜    UAMH  │??  仰木木      UDD   │嶢  仰土土仰    UGGU  │
+│崼  仰日橫人    UAMO  │??  仰木土      UDG   │??  仰土鉤點    UGNI  │
+│崑  仰日心心    UAPP  │??  仰木土土    UDGG  │崁  仰土鉤人    UGNO  │
+│嵑  仰日心紐    UAPV  │岥  仰木斜水    UDHE  │匕  仰斜        UH    │
+│峎  仰日紐      UAV   │??  仰木斜縱    UDHL  │岶  仰斜日      UHA   │
+│??  仰月        UB    │??  仰木點點    UDII  │??  仰斜日火    UHAF  │
+│崩  仰月月      UBB   │??  仰木橫      UDM   │崲  仰斜日土    UHAG  │
+│崱  仰月金鉤    UBCN  │崍  仰木人人    UDOO  │??  仰斜日仰    UHAU  │
+│??  仰月金紐    UBCV  │糶  仰木側橫土  UDSMG │嵙  仰斜木交    UHDJ  │
+│??  仰月交交    UBJJ  │崠  仰木方      UDW   │嵊  仰斜木心    UHDP  │
+│剬  仰月縱鉤    UBLN  │嵀  仰木卜土    UDYG  │崣  仰斜木紐    UHDV  │
+│岨  仰月橫      UBM   │??  仰水        UE    │嶓  仰斜木方    UHDW  │
+│顓  仰月橫月金  UBMBC │??  仰水土      UEG   │??  仰斜水      UHE   │
+│峒  仰月橫口    UBMR  │顄  仰水橫月金  UEMBC │峰  仰斜水交    UHEJ  │
+│酅  仰月鉤縱    UBNL  │峭  仰火月      UFB   │??  仰斜水手    UHEQ  │
+│歂  仰月鉤人    UBNO  │嶙  仰火木手    UFDQ  │峉  仰斜水口    UHER  │
+│崢  仰月側木    UBSD  │嶸  仰火火木    UFFD  │??  仰斜斜水    UHHE  │
+│崗  仰月並仰    UBTU  │巆  仰火火口    UFFR  │嵧  仰斜斜方    UHHW  │
+│峴  仰月仰仰    UBUU  │嶗  仰火火側    UFFS  │岆  仰斜叉      UHK   │
+│崟  仰金        UC    │巀  仰火土點    UFGI  │嶠  仰斜叉月    UHKB  │
+│??  仰金斜月    UCHB  │??  仰火斜      UFH   │巋  仰斜橫月    UHMB  │
+│嶔  仰金鉤人    UCNO  │??  仰火人土    UFOG  │岓  仰斜橫縱    UHML  │
+│峪  仰金人口    UCOR  │??  仰火側仰    UFSU  │嵐  仰斜鉤點    UHNI  │
+│??  仰金側斜    UCSH  │??  仰土        UG    │??  仰斜人點    UHOI  │
+└───────────┴───────────┴───────────┘
+┌───────────┬───────────┬───────────┐
+│??  仰斜人叉    UHOK  │櫱  仰交木      UJD   │岪  仰縱縱鉤    ULLN  │
+│嵷  仰斜人人    UHOO  │岐  仰交水      UJE   │嶁  仰縱縱紐    ULLV  │
+│嵂  仰斜人手    UHOQ  │糱  仰交火木    UJFD  │岫  仰縱方      ULW   │
+│崏  仰斜心日    UHPA  │??  仰交點土    UJIG  │峘  仰橫日橫    UMAM  │
+│峨  仰斜手點    UHQI  │嶄  仰交交縱    UJJL  │崸  仰橫月金    UMBC  │
+│嵨  仰斜口火    UHRF  │??  仰交叉點    UJKI  │耑  仰橫月縱    UMBL  │
+│嶭  仰斜口交    UHRJ  │峔  仰交叉心    UJKP  │嶀  仰橫月側    UMBS  │
+│巑  仰斜仰金    UHUC  │蠥  仰交縱橫點  UJLMI │炭  仰橫火      UMF   │
+│嵲  仰斜仰木    UHUD  │崨  仰交縱人    UJLO  │岯  仰橫火橫    UMFM  │
+│嵬  仰斜仰點    UHUI  │崇  仰交橫火    UJMF  │崖  仰橫土土    UMGG  │
+│巍  仰斜紐點    UHVI  │豐  仰交橫口並  UJMRT │??  仰橫土點    UMGI  │
+│崥  仰斜方交    UHWJ  │孽  仰交鉤木    UJND  │??  仰橫斜縱    UMHL  │
+│嶼  仰斜難金    UHXC  │岮  仰交心      UJP   │峌  仰橫點土    UMIG  │
+│崀  仰點日紐    UIAV  │岵  仰交口      UJR   │??  仰橫點鉤    UMIN  │
+│峻  仰點金水    UICE  │??  仰交紐      UJV   │??  仰橫交交    UMJJ  │
+│??  仰點斜斜    UIHH  │凶  仰叉        UK    │蚩  仰橫縱點    UMLI  │
+│嵅  仰點斜口    UIHR  │峟  仰叉月      UKB   │??  仰橫橫金    UMMC  │
+│??  仰點斜側    UIHS  │??  仰叉金火    UKCF  │岸  仰橫橫交    UMMJ  │
+│崴  仰點斜紐    UIHV  │峚  仰叉土      UKG   │峿  仰橫橫口    UMMR  │
+│嵾  仰點點斜    UIIH  │嶽  仰叉斜叉    UKHK  │??  仰橫橫側    UMMS  │
+│峬  仰點交月    UIJB  │兇  仰叉斜仰    UKHU  │岏  仰橫橫仰    UMMU  │
+│??  仰點叉叉    UIKK  │輋  仰叉交交    UKJJ  │??  仰橫橫紐    UMMV  │
+│??  仰點縱水    UILE  │崤  仰叉叉月    UKKB  │嵿  仰橫鉤金    UMNC  │
+│嵣  仰點縱口    UILR  │崦  仰叉縱仰    UKLU  │峛  仰橫鉤鉤    UMNN  │
+│??  仰點橫點    UIMI  │崎  仰叉橫口    UKMR  │岢  仰橫鉤口    UMNR  │
+│??  仰點橫人    UIMO  │峓  仰叉鉤      UKN   │??  仰橫人土    UMOG  │
+│鬯  仰點心      UIP   │峽  仰叉人人    UKOO  │??  仰橫人點    UMOI  │
+│??  仰交月金    UJBC  │嵽  仰叉心月    UKPB  │豳  仰橫人人    UMOO  │
+│岤  仰交金      UJC   │??  仰叉口      UKR   │岩  仰橫口      UMR   │
+│巔  仰交金金    UJCC  │屴  仰叉側      UKS   │豈  仰橫口並    UMRT  │
+│崆  仰交金橫    UJCM  │屮  仰縱        UL    │岍  仰橫並      UMT   │
+│嵱  仰交金口    UJCR  │岟  仰縱月叉    ULBK  │崋  仰橫並交    UMTJ  │
+└───────────┴───────────┴───────────┘
+┌───────────┬───────────┬───────────┐
+│嶡  仰橫並人    UMTO  │崙  仰人橫月    UOMB  │嵺  仰側橫斜    USMH  │
+│屼  仰橫仰      UMU   │??  仰人橫土    UOMG  │??  仰側橫點    USMI  │
+│嶜  仰橫仰日    UMUA  │崳  仰人橫鉤    UOMN  │嶇  仰側口口    USRR  │
+│岈  仰橫紐斜    UMVH  │嶮  仰人橫人    UOMO  │岠  仰側側      USS   │
+│??  仰鉤日人    UNAO  │峇  仰人橫口    UOMR  │屺  仰側仰      USU   │
+│嶰  仰鉤月手    UNBQ  │??  仰人橫紐    UOMV  │崛  仰側仰仰    USUU  │
+│??  仰鉤木火    UNDF  │屹  仰人鉤      UON   │嶱  仰並日紐    UTAV  │
+│函  仰鉤水      UNE   │??  仰人口橫    UORM  │??  仰並月金    UTBC  │
+│??  仰鉤斜日火  UNHAF │岝  仰人側      UOS   │覬  仰並月仰仰  UTBUU │
+│岌  仰鉤斜水    UNHE  │??  仰人卜橫    UOYM  │??  仰並金月    UTCB  │
+│??  仰鉤斜側    UNHS  │峋  仰心日      UPA   │嶪  仰並金木    UTCD  │
+│??  仰鉤點      UNI   │岉  仰心斜斜    UPHH  │??  仰並金斜    UTCH  │
+│嵹  仰鉤點點    UNII  │嶷  仰心叉人    UPKO  │??  仰並金鉤斜  UTCNH │
+│??  仰鉤點口    UNIR  │岣  仰心口      UPR   │崷  仰並金方    UTCW  │
+│??  仰鉤縱      UNL   │??  仰手叉點    UQKI  │嶬  仰並土點    UTGI  │
+│??  仰鉤縱鉤    UNLN  │崝  仰手橫月    UQMB  │豔  仰並土點並  UTGIT │
+│峗  仰鉤橫仰    UNMU  │嶊  仰手人土    UQOG  │??  仰並土叉    UTGK  │
+│嶝  仰鉤人並    UNOT  │嶯  仰口交點    URJI  │??  仰並斜交    UTHJ  │
+│嵥  仰鉤手木    UNQD  │嶉  仰口人土    UROG  │凱  仰並斜鉤    UTHN  │
+│??  仰鉤口水    UNRE  │??  仰口口木    URRD  │颽  仰並斜鉤點  UTHNI │
+│巉  仰鉤口點    UNRI  │巖  仰口口叉    URRK  │巕  仰並斜紐    UTHV  │
+│??  仰鉤口鉤    UNRN  │??  仰口口口    URRR  │獃  仰並點叉    UTIK  │
+│??  仰鉤卜人    UNYO  │崿  仰口口側    URRS  │??  仰並交木    UTJD  │
+│崔  仰人土      UOG   │屺  仰口仰      URU   │剴  仰並縱鉤    UTLN  │
+│巂  仰人土月    UOGB  │岷  仰口紐心    URVP  │顗  仰並橫月金  UTMBC │
+│嶕  仰人土火    UOGF  │??  仰口卜並交  URYTJ │嵌  仰並橫人    UTMO  │
+│嶲  仰人土側    UOGS  │??  仰側火點    USFI  │嵁  仰並橫紐    UTMV  │
+│嶺  仰人點金    UOIC  │屻  仰側斜點    USHI  │艷  仰並鉤日仰  UTNAU │
+│??  仰人點點    UOII  │岧  仰側斜口    USHR  │酆  仰並鉤縱    UTNL  │
+│岑  仰人點鉤    UOIN  │崌  仰側交口    USJR  │敳  仰並人叉    UTOK  │
+│嵢  仰人點口    UOIR  │峮  仰側叉口    USKR  │嵯  仰並手橫    UTQM  │
+│岕  仰人縱縱    UOLL  │嶍  仰側橫日    USMA  │巏  仰並口土    UTRG  │
+└───────────┴───────────┴───────────┘
+┌───────────┬───────────┬───────────┐
+│嵫  仰並紐點    UTVI  │岰  仰紐點側    UVIS  │嵃  仰卜叉斜    UYKH  │
+│嶆  仰並方日    UTWA  │嶈  仰紐橫點    UVMI  │嵼  仰卜叉橫    UYKM  │
+│嶟  仰並方點    UTWI  │崰  仰紐紐方    UVVW  │??  仰卜橫卜    UYMY  │
+│??  仰並方並    UTWT  │崮  仰方交口    UWJR  │崒  仰卜人交    UYOJ  │
+│嶩  仰並方紐    UTWV  │岬  仰方縱      UWL   │嵩  仰卜口月    UYRB  │
+│出  仰仰        UU    │嵎  仰方縱月    UWLB  │崞  仰卜口木    UYRD  │
+│嵕  仰仰金水    UUCE  │嶧  仰方縱交    UWLJ  │嵉  仰卜口鉤    UYRN  │
+│??  仰仰斜交    UUHJ  │嶵  仰方縱卜    UWLY  │崺  仰卜側木    UYSD  │
+│??  仰仰橫交    UUMJ  │崽  仰方心      UWP   │??  仰卜側人    UYSO  │
+│祟  仰仰橫橫火  UUMMF │崹  仰卜月月    UYBB  │岦  仰卜並      UYT   │
+│??  仰仰橫並    UUMT  │??  仰卜月土    UYBG  │巇  仰卜並點    UYTI  │
+│芔  仰仰仰      UUU   │巘  仰卜月叉    UYBK  │嶂  仰卜並交    UYTJ  │
+│茻  仰仰仰仰    UUUU  │巃  仰卜月心    UYBP  │峐  仰卜紐人    UYVO  │
+│??  仰紐斜土    UVHG  │嵃  仰卜斜斜    UYHH  │                      │
+│幽  仰紐點點    UVII  │嵼  仰卜斜橫    UYHM  │                      │
+└───────────┴───────────┴───────────┘
+
