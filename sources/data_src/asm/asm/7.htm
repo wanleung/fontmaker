@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>開放文學--組合語言之藝術--　　</title>
+<meta content="text/html; charset=big5" http-equiv=Content-Type>
+<style>
+a:link {text-decoration: none;}
+a:hover {text-decoration: underline;}
+a:visited {text-decoration: none;}
+ </style>
+</head>
+<body bgcolor="#FFFFFF" text="#000000">
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" align=left><font color="#000066">返回 >><a href="index.htm">
+      組合語言之藝術 </a>>> </font></td>
+     <td width="60%" align=right><a href=6.htm>上一篇</a> &nbsp;&nbsp;&nbsp;&nbsp; <a href=8.htm>下一篇</a> &nbsp;&nbsp;&nbsp;&nbsp;本書來源：<a href=http://www.open-lit.com target=_blank>開放文學網站 </a> </td> 
+  </tr>
+</table>
+<hr>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" valign="top" align="right" class=index3 ><b>　　</b>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td width="60%" valign="top" align="left" class=index3><b>第三節　分類定義</b></td>
+  </tr>
+</table>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td><br><font size="3"><p style='line-height:150%'> <br>一、段名（Segment Name）定義<br><br>　　對段名多於一個的程式，最好先有一個定義段的程式，以DRAW為例，假定程式為兩段，一為控制程式段，一為繪圖程式段。資料分為三段，一為應用資料，一為參考資料，以及製作資料。此外還有一資料索引段，合計有六個段。<br>　　茲建議，在通用的基礎上，簡化段名，將段分類如下：<br>　　程式段 (CODE SEGMENT) 定名為 CG<br>　　資料段 (DATA SEGMENT) 定名為 DG<br>　　索引段 (INDEX SEGMENT)定名為 IG<br>　　記憶段 (MEMORY SEGMENT) 名為 MG<br>　　特設段 (EXTRA SEGMENT)定名為 EG<br>　　堆棧段 (STACK SEGMENT)定名為 SG<br><br>　　當各段超過一組時，則再加數字以區分之。<br>　　如在 DR-SEG.ASM 中，可設為：<br><pre><br>　　1: TITLE　 SEGMENT DEFINITION OF PROGRAM ‘DRAW’<br>　　2: CG1　　 SEGMENT PUBLIC<br>　　3: CG1　　 ENDS<br>　　4: CG2　　 SEGMENT PUBLIC<br>　　5: CG2　　 ENDS<br>　　6: DG1　　 SEGMENT PUBLIC<br>　　7: DG1　　 ENDS<br>　　8: DG2　　 SEGMENT PUBLIC<br>　　9: DG2　　 ENDS<br>　 10: DG3　　 SEGMENT PUBLIC<br>　 11: DG3　　 ENDS<br>　 12: IG　　　SEGMENT PUBLIC<br>　 13: IG　　　ENDS<br>　 14:　　　　 END<br></pre><br>　　在 SEGMENT PUBLIC 之後，有多種表示方式：<br>　　SEGMENT PUBLIC XXXX<br>　　　　XXXX=CODE 表示為程式段，在聯接時，屬程式的段與段前後啣接。兩段程式之間，以 000H 填充至「節」( 每十六個字元為一「節」 )之首位。<br>　　　　XXXX=DATA 表示資料段，在聯接時同上。<br>　　　　如果程式師為了某種原因，必須嚴格控制程式之位置及長度時，不宜使用上述兩<br>　　　種方式。<br>　　　　最簡單之陳述方式，即在 SEGMENT PUBLIC之後，保持空白。<br>　　　　XXXX=BYTE 表示程式聯接後，各程式之間緊密接合，不留空位。這種方法，有利<br>　　　於程式精簡。<br>　　　　XXXX=WORD 表示程式聯接後，各程式之間緊密接合，但在後面的程式必然由雙數<br>　　　位起。<br><br>　　又如在 XXXX 前後加以引號如：<br>　　SEGMENT PUBLIC 'XXXX'<br>　　此一宣告，用以通知匯編程式各段的順序及定義。因此在編寫程式時，只要使用的段名及定義與本檔相符，不管將各段安排在程式任一位置，都不致發生錯誤。<br>　　‘XXXX’與本段程式的排列順序有關，在聯接時，先將引號中的字串排序妥當，各程式即依此順序排列之。<br>　　也就是說，凡是使用了引號，則程式聯接的順序，即以在引號中字串，於聯接時出現先後為順序。<br>　　單一程式檔的錯誤不難測知，但若各段之間發生錯誤，對經驗不足的程式師，將有無從下手之虞，不得不慎！<br>　　一般說來，在聯接時，最令人頭痛的錯誤訊息為：<br>　　'Fixup overflow at nnnn..'<br>　　不論其錯誤提示內容如何，此種錯誤的發生，多半是因為段與段之間的標題、緩衝器或是暫存器的使用發生了混淆，聯接程式得不到正確的信息所致。<br>　　解決方法是在第一個錯誤訊息出現時，立刻以‘Ctrl_C’停止匯編，記下第一個訊息，再在原程式中，找到該位置，（多半為一標題位置）在此標題之前，一定會發現與「段」有關的錯誤。<br><br>二、原始檔（Source File）檔名定義<br><br>　　在共同設計大型模組時，程式師間的默契，全賴事先相互約定。否則程式越大，所面臨的困難將越多，經常耗時費事，甚至最後功敗垂成。<br>　　因此，在設計之初，必須妥善規劃，將一應有關的檔案、名稱、功能等，皆明確地加以定義。參與設計的程式師，更必須嚴格遵守，方能得心應手。<br>　　原始檔名的定義，其目的有三：<br>　1,代表程式設計者：當製作的程式甚多時，一見檔名，就應能分辨出各個程式的設計人。再如某程式師所編程式在一　　個以上，則應在其本人代碼之後，加一數字編號。這樣，遇有任何問題，立即可以找到來處，進行追蹤。<br><br>　2,代表程式功能：每當聯結後發生問題時，應能由檔名查知問題所在，故每種功能宜給予適當的名稱。<br><br>　3,代表聯結的關係：除了功能外，有時尚須表示各程式之間的聯結關係。如某一程式必須安排在另一程式之前或後，亦應在檔名最後，以數字表示順序。<br>　　若參與的程式師不超過廿人，則以一字元為限，各人事先選定一個字母，作為檔案名稱的第一字元。第二字元則視該程式師是否編寫一個以上的程式而定，是則取一數字代表之，若無則免。<br>　　功能以三到六字元為宜，能統一長度將更為方便，餘下一字元留供數序用。<br>　　例：程式師代號為‘Ｃ’，本程式之編號為3，功能為‘DRAWS’，此外並無聯結關係，則其名應為：<br>　　　　CDRAWS3.ASM<br><br>三、標題定義<br><br>　　程式在整理或測試時，最大的困擾，是尋找某一個標題的出處或功能。如果在同一檔中，尚可利用CREF.EXE，列印出一份對照表來；如果不知道出自哪一個檔案，在眾多的程式中，就只有望洋興歎了。<br>　　至於功能，如名稱定得太長，不僅輸入、修改不便，而且會使得程式看來雜亂無章，令人眼花撩亂。如果定得太簡單，或各人任意定名，則難以理解。<br>　　所以，標題定名之重要性，不下於程式之寫作。尤其是在參與人數眾多時，標題不僅要統一，而且要能代表所有必備的訊息。<br>　　標題所代表的訊息有：<br><pre><br>　　　　　A x x x x x x x x<br>　　　　　│└┬┘└┬┘└── 分支代號<br>　　　　　│　│　　└──── 延伸定義<br>　　　　　│　└─────── 功能名稱<br>　　　　　└───────── 程式出處<br></pre><br>　　1,程式出處：如果很多人同時參加一個計劃，而某程式師僅寫了一個程式，此定義即<br>　　　　為該程式師之代碼。否則尚要附加編號，以便隨時可查到。即使只有一個人寫作<br>　　　程式，程式可能不斷擴大，為了製作的方便，或為了模組的分割，常有必要將程式<br>　　　分到其他檔中。因此，一段程式究竟出自於哪一個檔案，全賴標題表明，以便能迅<br>　　　速地找到。 <br>　　　　程式出處一般用一個字母即可，如前述第一個字母Ａ代表此段程式來自編號為Ａ<br>　　　的原始檔；或屬於以Ａ為代號程式師的程式。<br><br>　2,功能名稱：除若干已知會用到的功能可以事先定義外，其餘的多半是在發展過程中，<br>　　　針對需要而產生。對功能定義千萬不要掉以輕心，一個程式的再利用價值，常與其<br>　　　功能定義息息相關，明確的定義，可以令人對其功能及應用方式一目瞭然。<br>　　　　功能名稱長度以三個字母為宜，太長則輸入費時，尤其是國人不見得個個英文了<br>　　　得，與其寫錯，不如藏拙。<br>　　　　如：DSP 表示螢幕顯示功能<br>　　　　　　PRN 表示列印功能<br>　　　　　　KIN 表示鍵盤輸入功能<br><br>　3,延伸定義：若功能相同的程式過多，2,中的定義方式難以分辨，則可再加一延伸定義。<br>　　　　如：DSPDOT表示顯示點陣<br>　　　　　　PRNCHI表示列印中文<br>　　　　　　KINASC表示輸入 ASCII 字符<br><br>　4,分支代號：在程式中常有分支，分支代號最理想是由小而大，依序安排。但由於寫作<br>　　　時常難以預知後情，故宜先留空號，以便擴充。<br>　　　　如：DSPDOT10<br>　　　　　　PRNCHI06<br>　　　　　　KINASC24<br><br>四、緩衝器定義<br><pre><br>　　　　　B x x x x x x x <br>　　　　　││└┬┘└┬┘<br>　　　　　││　│　　└─── 延伸定義<br>　　　　　││　└────── 功能名稱<br>　　　　　│└──────── 類型<br>　　　　　└───────── 緩衝器保留字<br><br>　　　　第一個字母規定用‘Ｂ’，為緩衝器保留字。<br>　　　　第二個字母定義其類型:<br>　　　　Q=QWORD　　 如:BQxxxx 緩衝器長度為８字元。<br>　　　　D=DWORD　　 如:BDxxxx 長度為４字元。<br>　　　　W=WORD　　　如:BWxxxx 長度為２字元。<br>　　　　B=BYTE　　　如:BBxxxx 長度為１字元。<br>　　　　S=STRING　　如:BSxxxx 不限長度，但限BYTE型。<br>　　　　O=ORIGINAL　如:BOxxxx 表不可破壞的原始資料。<br>　　　　F=FLAG　　　如:BFxxxx 用作旗號。<br></pre><br>　　　　第二字母以後所採用功能或延伸定義，與三、2，3相同。此外，所有緩衝器皆應<br>　　　統一設在緩衝器專用程式中，若係臨時使用，或尚未正式聯接，亦應設在各程式之首，以便於查閱、修改。<br></font></td>
+  </tr>
+  <tr>
+    <td>
+      <hr>
+    </td>
+  </tr>
+</table>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" align=left><font  color="#000066">返回 >><a href="index.htm">
+      組合語言之藝術 </a>>> </font></td>
+     <td width="60%" align=right><a href=6.htm>上一篇</a> &nbsp;&nbsp;&nbsp;&nbsp; <a href=8.htm>下一篇</a> &nbsp;&nbsp;&nbsp;&nbsp;本書來源：<a href=http://www.open-lit.com target=_blank>開放文學網站 </a> </td>
+  </tr>
+</table>

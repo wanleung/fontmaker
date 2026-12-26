@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>開放文學--組合語言之藝術--</title>
+<meta content="text/html; charset=big5" http-equiv=Content-Type>
+<style>
+a:link {text-decoration: none;}
+a:hover {text-decoration: underline;}
+a:visited {text-decoration: none;}
+ </style>
+</head>
+<body bgcolor="#FFFFFF" text="#000000">
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" align=left><font color="#000066">返回 >><a href="index.htm">
+      組合語言之藝術 </a>>> </font></td>
+     <td width="60%" align=right><a href=7.htm>上一篇</a> &nbsp;&nbsp;&nbsp;&nbsp; <a href=9.htm>下一篇</a> &nbsp;&nbsp;&nbsp;&nbsp;本書來源：<a href=http://www.open-lit.com target=_blank>開放文學網站 </a> </td> 
+  </tr>
+</table>
+<hr>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" valign="top" align="right" class=index3 ><b></b>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td width="60%" valign="top" align="left" class=index3><b>第四節　統一格式</b></td>
+  </tr>
+</table>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td><br><font size="3"><p style='line-height:150%'> 一、格式統一之優點<br><br>　　不論採用何種程式語言，凡是共同工作、須相互研討，或者在同一部門中，分擔成敗責任者，應該有統一的程式寫作方式。這樣不僅便於溝通，提高程式的品質，且可避免因某一程式師之離職或出缺所造成的後遺症。<br>　　良好的程式，應如一篇美妙的文學作品，其中有技巧，有意境。其功能不僅表現在執行的效率上，也可以作為同行間學習、欣賞的媒介，這些都必須透過統一的格式達成。<br>　　尤其是把組合程式寫作當作一種藝術創作，就必須經常相互觀摩，如果沒有共通的格式規定，則這樣的程式和「天書」可以說沒有多大的分別。不論註釋寫得再好，一般程式師自己都怕看自己的程式，更何況參閱他人的? 但若有統一的格式，養成習慣後，不僅易看易懂，而且尋找、修改方便，寫作也輕鬆省事。<br><br>二、規格<br><br>　1,統一用大寫字母，以利於閱讀。<br>　2,空格處應採用 TAB，齊頭等距，一目瞭然。<br>　3,標題之後立即改行輸入，以便閱讀。<br>　4,每行不得超過70個字母，以免長度不等，畫面紊亂。<br>　5,註記位於指令後，在第五個 TAB的起點，空間不足時，可換行，但位置齊一。<br>　6,所有緩衝器統一定義在程式之前，不可夾雜在程式中間。<br>　7,除了需要作超過程式段的FAR CALL使用‘PROC FAR’外，切勿使用‘PROC NEAR ’形式，因這種寫法毫無意義。 <br>　8,程式開始時，應有註記說明使用要點。<br><pre><br>　　以下舉例說明統一格式：<br>　　1: PAGE　60,132<br>　　2: TITLE [程式名],[程式師代號],[編號],[功能說明]<br>　　3: <br>　　4: DG　　　 SEGMENT PUBLIC <br>　　5:　　　　　EXTRN　 BWSCA1:WORD,..<br>　　6: DG　　　 ENDS<br>　　7:<br>　　8: ..<br>　　9: ..<br>　 10: ..<br>　 11:<br>　 12: CG　　　 SEGMENT PUBLIC <br>　 13:　　　　　EXTRN　 MMMM:NEAR,..<br>　 14:　　　　　..<br>　 15:　　　　　PUBLIC　XXXX,YYYY,..<br>　 16:　　　　　ASSUME　CS:CG,DS:DG,ES:DG<br>　 17: ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;<br>　 18: ;　 REM …………　　　　　　　　　　　 ;<br>　 19: ;　　　 ………………….　　　　　　 ;<br>　 20: ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;<br>　 21: START:<br>　 22:　　　　　CLD<br>　 23:　　　　　MOV　　 AX,DG<br>　 24:　　　　　MOV　　 DS,AX<br>　 25:　　　　　..<br>　 26:　　　　　..<br>　 27:　　　　　..<br>　 28:<br>　 29:CG　　　　ENDS<br>　 30:　　　　END　　 START<br></pre><br>　　第一條的 PAGE 是供列印用的「保留指令」，表示每頁所印的行數及列數。其後之 60,132 即為60行， 132個字符。<br>　　第二條的 TITLE　為供查閱之「保留指令」。<br>　　前述REM 註記欄中，應說明該段程式的功能、應用條件，以便其他程式師共同使用。<br><br>三、註記<br><br>　　註記的目的在於日後自己或他人能很容易地做程式修改、維護。因此所做描述當力求詳盡。不幸的是，不論多麼精彩的文句，總有不足之處。因此，註記時需把握重點，大體說來，程式需加以說明的，不外：<br><br>　1,功能：做什麼工作，需要何種先決條件。<br>　2,參數：設些什麼數據，以供本段程式處理。<br>　3,緩衝器：用什麼緩衝器，其工作特性如何。<br>　4,結果：執行後所產生的結果。<br>　5,子程式調用：在本段程式中，所需調用的子程式名。<br>　6,重要聲明：如暫存器是否被破壞，或其他注意的事項。<br>　　如：<br>　　【功能】：讀鍵盤緩衝區輸入碼，依性質返回ASCII＋掃<br>　　　　　　　瞄碼或中文內碼<br>　　【參數】: AH = 00H<br>　　【返回】: 11AL< 80H，AH = 掃瞄碼，AL = ASCII<br>　　　　　　　12AL≧80H，AL = 四字元中文內碼之一<br>　　【破壞暫存器】：AX<br>　　【備註】：以本功能取中文內碼，須連取４次，依序得<br>　　　　　　　到一中文４字元內碼。<br>　　當然，如果時間充足，最好能有程式的全部說明，以及製作、修改的細部記錄。<br>　　問題在於任何程式發展之初，一定乏善可陳。再加上不斷的修改、增補，其間變化複雜無比。程式師又要全神貫注，解決問題，又要考慮如何註記，一心兩用，必然談不到效率。<br>　　那麼怎樣做才對呢？我建議先讓程式師自由發揮，在初期有無註記無關緊要。待程式完成了，大致上沒有錯誤，這時，就應該停下來，從頭到尾，將程式徹底整理一番。 <br>　　這樣不僅加註記容易，而且程式師有機會重新「欣賞」自己的心血結晶，該改的改，該合併的合併，該刪的刪。最後，程式師經過反思，研究，技術將會大幅度進步，程式更精簡，註記也正確無誤，工作也達到最高效率。<br><br>　</font></td>
+  </tr>
+  <tr>
+    <td>
+      <hr>
+    </td>
+  </tr>
+</table>
+<table width="75%" border="0" align=center>
+  <tr>
+    <td width="40%" align=left><font  color="#000066">返回 >><a href="index.htm">
+      組合語言之藝術 </a>>> </font></td>
+     <td width="60%" align=right><a href=7.htm>上一篇</a> &nbsp;&nbsp;&nbsp;&nbsp; <a href=9.htm>下一篇</a> &nbsp;&nbsp;&nbsp;&nbsp;本書來源：<a href=http://www.open-lit.com target=_blank>開放文學網站 </a> </td>
+  </tr>
+</table>

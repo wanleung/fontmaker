@@ -55,7 +55,7 @@ The legacy prototype still works unchanged: `python3 legacy/fontmaker.py EII > e
 | `docs/` | Product plan and the auxiliary-form Unicode table |
 | `sources/ocj5/` | Fifth-generation Cangjie manual (Big5/CP950) |
 | `sources/gif_cg/` | Historical character-shape generator design notes (Big5) |
-| `sources/data_src/` | Background books, kept locally and not tracked in git |
+| `sources/data_src/` | Background books: 組合語言之藝術, 中文電腦漫談, 漢字基因 (see `sources/README.md`) |
 
 ### Project format
 
