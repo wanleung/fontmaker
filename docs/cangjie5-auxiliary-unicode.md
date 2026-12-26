@@ -7,7 +7,7 @@
 
 「圖例」連至相關字形組的 Commons 圖檔，供放大及查看授權；同組內有筆形差異，以原書影印本為準。E03 在全字庫「犀」的 IDS 中也以氺代寫，詳見表後說明。
 
-[手冊原表](../ocj5/02.htm) · [手冊影印版](https://www.pascal-man.com/5cjbook/index.shtml) · [字根 Unicode 討論](https://www.chinesecj.com/forum/forum.php?mod=viewthread&tid=195414) · [五代字根候選](https://www.chinesecj.com/forum/forum.php?mod=viewthread&tid=195539) · [Unicode 筆畫表](https://www.unicode.org/charts/PDF/U31C0.pdf)
+[手冊原表](../sources/ocj5/02.htm) · [手冊影印版](https://www.pascal-man.com/5cjbook/index.shtml) · [字根 Unicode 討論](https://www.chinesecj.com/forum/forum.php?mod=viewthread&tid=195414) · [五代字根候選](https://www.chinesecj.com/forum/forum.php?mod=viewthread&tid=195539) · [Unicode 筆畫表](https://www.unicode.org/charts/PDF/U31C0.pdf)
 
 | ID | 手冊字例 | 字形 | Unicode | 狀態 | 圖例 |
 |---|---|---|---|---|---|

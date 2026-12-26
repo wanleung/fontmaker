@@ -15,8 +15,8 @@ DESCENDER = -120
 DEFAULT_ADVANCE = 1000
 FACE = [50.0, -70.0, 950.0, 830.0]
 
-REF_TABLE = "ref/cangjie5-auxiliary-unicode.md"
-MANUAL = "ocj5/02.htm"
+REF_TABLE = "docs/cangjie5-auxiliary-unicode.md"
+MANUAL = "sources/ocj5/02.htm"
 
 
 def _strokes_drawer(strokes):
@@ -91,7 +91,7 @@ RECIPES = [
                {"ref": "I00", "slot": [150, 400, 880, 830]},
                {"ref": "I00", "slot": [50, -70, 950, 420]},
            ]},
-           provenance="Project recipe: 戔 = ⿱戈戈; code II per ocj5/I.TXT line 95"),
+           provenance="Project recipe: 戔 = ⿱戈戈; code II per sources/ocj5/I.TXT line 95"),
     Recipe(id="r.6DFA.EII", kind="character", glyph="uni6DFA", target="U+6DFA", codes=["EII"],
            layout={"op": "⿰", "share": 0.3, "overlap": 0.02, "children": [
                {"ref": "E01"}, {"ref": "cmp.6214"}]},
@@ -103,6 +103,6 @@ RECIPES = [
 ]
 
 LOOKUP = {
-    "EII": [Candidate("淺", "U+6DFA", "r.6DFA.EII", "ocj5/E.TXT line 104")],
-    "ED": [Candidate("沐", "U+6C90", "r.6C90.ED", "ocj5/E.TXT line 55")],
+    "EII": [Candidate("淺", "U+6DFA", "r.6DFA.EII", "sources/ocj5/E.TXT line 104")],
+    "ED": [Candidate("沐", "U+6C90", "r.6C90.ED", "sources/ocj5/E.TXT line 55")],
 }

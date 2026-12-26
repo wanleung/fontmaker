@@ -10,11 +10,11 @@ The first deliverable is an editable project and a real font containing **淺 (U
 
 | Relative path | Purpose |
 |---|---|
-| `fontmaker.py` | Working Python CLI that renders sample Cangjie codes or explicit layout expressions to SVG. It has six drawing tokens and twelve sample recipes. Its paths include open strokes, its coordinate system is 100 units square, and placement rules live in the renderer. Keep its sample commands usable while migrating them to the new model. |
-| `ocj5/02.htm` and `ocj5/02.TXT` | Fifth-generation manual covering the 24 letters and 90 auxiliary forms (輔助字形). The local legacy text has damaged shape cells. |
-| `ocj5/03.TXT` through `05.TXT`, appendices 13–16, letter tables | Rules for taking codes, exceptions, heads, bodies, and lookup candidates. Read the local text as Big5/CP950. Record damaged entries separately when ingesting it. |
-| `gif_cg/cg5.txt`, `cg6.txt`, `cg7.txt` | Historical generator design covering indexing, composition instructions, proportions, and exception records. Use these to inform the design. |
-| `ref/cangjie5-auxiliary-unicode.md` | Inventory of 90 manual rows with project IDs, examples, Unicode mapping status, and illustration links. Some mappings are candidates, substitutes, or unresolved. |
+| `legacy/fontmaker.py` | Working Python CLI that renders sample Cangjie codes or explicit layout expressions to SVG. It has six drawing tokens and twelve sample recipes. Its paths include open strokes, its coordinate system is 100 units square, and placement rules live in the renderer. Keep its sample commands usable while migrating them to the new model. |
+| `sources/ocj5/02.htm` and `sources/ocj5/02.TXT` | Fifth-generation manual covering the 24 letters and 90 auxiliary forms (輔助字形). The local legacy text has damaged shape cells. |
+| `sources/ocj5/03.TXT` through `05.TXT`, appendices 13–16, letter tables | Rules for taking codes, exceptions, heads, bodies, and lookup candidates. Read the local text as Big5/CP950. Record damaged entries separately when ingesting it. |
+| `sources/gif_cg/cg5.txt`, `cg6.txt`, `cg7.txt` | Historical generator design covering indexing, composition instructions, proportions, and exception records. Use these to inform the design. |
+| `docs/cangjie5-auxiliary-unicode.md` | Inventory of 90 manual rows with project IDs, examples, Unicode mapping status, and illustration links. Some mappings are candidates, substitutes, or unresolved. |
 
 Use the printed examples to identify a component. Keep provenance and the usage terms of reference illustrations, imported fonts, and distributed outlines. A typeface may supply its own original artwork for every component. [Illustrated manual, section 4](https://www.pascal-man.com/5cjbook/03-4.shtml)
 
@@ -52,7 +52,7 @@ Start with horizontal ⿰ and vertical ⿱ splits. Add enclosure, partial enclos
 
 ### Worked example — 的 (HAPI, U+7684)
 
-The fifth-generation manual records 的 as HAPI and 白 as HA. Its P table also lists 勾 under PI. Once the designer selects 的, load its explicit recipe ⿰白勺. Looking up HA and PI independently could select 勾 for the right side. [Manual H table](ocj5/H.htm) · [Manual P table](ocj5/P.htm)
+The fifth-generation manual records 的 as HAPI and 白 as HA. Its P table also lists 勾 under PI. Once the designer selects 的, load its explicit recipe ⿰白勺. Looking up HA and PI independently could select 勾 for the right side. [Manual H table](../sources/ocj5/H.htm) · [Manual P table](../sources/ocj5/P.htm)
 
 | Component | Vector forms | Placement |
 |---|---|---|
@@ -63,7 +63,7 @@ The fifth-generation manual records 的 as HAPI and 白 as HA. Its P table also 
 
 ### Shared-code example — 釣 and 鈎 (CPI)
 
-Index both project candidates under CPI (金心戈). Selecting 釣 (U+91E3) loads ⿰金勺 and can reuse the 勺 from 的. Selecting 鈎 (U+920E) loads ⿰金勾. Both right sides use 勹, with 丶 inside 勺 and 厶 inside 勾. Store each recipe against its target scalar. The local C table explicitly lists 釣 at CPI; the shared lookup for 鈎 is user-specified. Preserve source-specific input codes separately from this project lookup. [Manual C table](ocj5/C.htm)
+Index both project candidates under CPI (金心戈). Selecting 釣 (U+91E3) loads ⿰金勺 and can reuse the 勺 from 的. Selecting 鈎 (U+920E) loads ⿰金勾. Both right sides use 勹, with 丶 inside 勺 and 厶 inside 勾. Store each recipe against its target scalar. The local C table explicitly lists 釣 at CPI; the shared lookup for 鈎 is user-specified. Preserve source-specific input codes separately from this project lookup. [Manual C table](../sources/ocj5/C.htm)
 
 **Acceptance test.** Enter CPI, select each candidate in turn, and save both glyphs in one font. Reopen the export and render 釣鈎 side by side. Verify that each scalar retains its selected inner shape.
 

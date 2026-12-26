@@ -1,7 +1,7 @@
 # fontmaker / cjtype — Reverse Cangjie typeface creator
 
 Compose Chinese glyphs from reusable vector forms selected by Cangjie code, refine them,
-and export a real font. The product plan is in [CREATOR-PLAN.md](CREATOR-PLAN.md); this
+and export a real font. The product plan is in [docs/CREATOR-PLAN.md](docs/CREATOR-PLAN.md); this
 repository currently implements **stage 1, the real-font vertical slice**.
 
 ## Setup
@@ -37,7 +37,7 @@ cjtype export build/p -o build/Qian.ttf        # TTF, reopened and reported as J
 cjtype render build/Qian.ttf 淺沐淡 -o build/proof.png   # from this binary; 淡 reported missing
 ```
 
-The legacy prototype still works unchanged: `python3 fontmaker.py EII > eii.svg`.
+The legacy prototype still works unchanged: `python3 legacy/fontmaker.py EII > eii.svg`.
 
 ## Layout
 
@@ -51,7 +51,11 @@ The legacy prototype still works unchanged: `python3 fontmaker.py EII > eii.svg`
 | `src/cjtype/library.py` | Starter forms, 戔 compound, seed recipes and lookup entries |
 | `src/cjtype/export.py` | TTF compilation (cu2qu, overlap removal) and independent re-inspection |
 | `src/cjtype/proof.py` | SVG/PNG proofs from a binary, missing characters labelled U+XXXX |
-| `fontmaker.py` | Original monoline SVG prototype, kept for its sample commands |
+| `legacy/fontmaker.py` | Original monoline SVG prototype, kept for its sample commands |
+| `docs/` | Product plan and the auxiliary-form Unicode table |
+| `sources/ocj5/` | Fifth-generation Cangjie manual (Big5/CP950) |
+| `sources/gif_cg/` | Historical character-shape generator design notes (Big5) |
+| `sources/data_src/` | Background books, kept locally and not tracked in git |
 
 ### Project format
 
@@ -72,7 +76,7 @@ The last 5 revisions are kept.
 ## Stage 1 status
 
 Works and tested: project create/save/reopen, nested 戔 shared compound, EII and ED
-lookup (codes checked against `ocj5/E.TXT` lines 104 and 55, `ocj5/I.TXT` line 95),
+lookup (codes checked against `sources/ocj5/E.TXT` lines 104 and 55, `sources/ocj5/I.TXT` line 95),
 manual prefix expressions, numeric placement edits that persist, validation of
 missing references, duplicate instance IDs, cycles and Unicode collisions, TTF export
 with `.notdef`, format 4 and format 12 cmaps (supplementary plane), counters (口),

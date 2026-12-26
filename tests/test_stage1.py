@@ -36,7 +36,7 @@ def composed(project, *codes):
 @pytest.mark.parametrize("code", ["AB", "AA", "DD", "DDD", "AAA", "RRR", "RAA", "DA", "DBB",
                                   "II", "EII", "ED", "a", "氵", "⿰ab"])
 def test_legacy_fontmaker_samples_still_run(code):
-    out = subprocess.run([sys.executable, str(ROOT / "fontmaker.py"), code],
+    out = subprocess.run([sys.executable, str(ROOT / "legacy" / "fontmaker.py"), code],
                          capture_output=True, text=True, check=True).stdout
     assert ET.fromstring(out).tag.endswith("svg")
 
