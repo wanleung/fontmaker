@@ -23,7 +23,7 @@ import ufoLib2
 from fontTools.misc.transform import Transform
 from ufoLib2.objects import Component
 
-from . import engine, library
+from . import catalog, engine, library
 from .geometry import Rect, fit_transform, split, transform_to_list
 from .model import (
     ROLES,
@@ -84,14 +84,32 @@ class Project:
         project.save()
         return project
 
-    def _install_starter(self):
-        for form, drawer, box in library.FORMS:
+    def install_forms(self, ids=None) -> list[str]:
+        """Add catalog forms (all 114 by default) that the project does not have yet."""
+        wanted = list(ids) if ids is not None else catalog.ids()
+        unknown = set(wanted) - set(catalog.ids())
+        if unknown:
+            raise ProjectError(f"Not in the form catalog: {', '.join(sorted(unknown))}")
+        added = []
+        for entry in catalog.entries():
+            fid = entry["id"]
+            if fid not in wanted or fid in self.manifest.forms:
+                continue
+            if fid in self.font or fid in self.manifest.glyphs:
+                raise ProjectError(f"Glyph {fid} already exists; cannot install form {fid}")
+            drawer, box = catalog.artwork_for(fid)
+            form = catalog.form(entry)
             glyph = self.font.newGlyph(form.glyph)
             glyph.width = self.manifest.default_advance
             drawer(glyph.getPen())
-            self.manifest.forms[form.id] = form
+            self.manifest.forms[fid] = form
             self.manifest.glyphs[form.glyph] = GlyphRecord(
                 id=form.glyph, name=form.glyph, origin="drawn", char=form.char, box=list(box))
+            added.append(fid)
+        return added
+
+    def _install_starter(self):
+        self.install_forms()
         record = library.JIAN
         self.manifest.glyphs[record.id] = GlyphRecord(**vars(record))
         for recipe in library.RECIPES:
@@ -212,9 +230,12 @@ class Project:
             return m.forms[token].glyph
         if token in m.glyphs:
             return token
-        for form in m.forms.values():
-            if form.char == token:
-                return form.glyph
+        matches = [form for form in m.forms.values() if form.char == token]
+        if len(matches) > 1:
+            raise ProjectError(f"{token!r} names several forms ({', '.join(f.id for f in matches)}); "
+                               "use the form ID")
+        if matches:
+            return matches[0].glyph
         for rec in m.glyphs.values():
             if rec.char == token and rec.box is not None:
                 return rec.id

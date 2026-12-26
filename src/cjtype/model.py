@@ -56,6 +56,11 @@ class Form:
     unicode_ref: UnicodeRef | None = None
     hints: dict[str, float] = field(default_factory=dict)  # e.g. {"left_share": 0.3}
     provenance: str = ""
+    name: str = ""  # letter name for roots, e.g. 斜 for H
+    definition: str = ""  # the manual's definition text
+    evidence: dict[str, Any] = field(default_factory=dict)  # manual row, notes, illustration link
+    review: str = "pending"  # pending | reviewed | needs-redraw
+    review_note: str = ""
 
 
 @dataclass

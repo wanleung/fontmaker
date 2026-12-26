@@ -23,7 +23,9 @@ def cmd_new(a):
     p = Project.create(a.project, family=a.family, style=a.style, upm=a.upm,
                        ascender=a.ascender, descender=a.descender,
                        default_advance=a.advance, starter=not a.empty)
-    print(f"Created {a.project} ({p.revision}) with forms: {', '.join(p.manifest.forms) or 'none'}")
+    roots = sum(1 for f in p.manifest.forms.values() if f.role == "root")
+    print(f"Created {a.project} ({p.revision}) with {len(p.manifest.forms)} forms "
+          f"({roots} roots, {len(p.manifest.forms) - roots} auxiliary)")
 
 
 def cmd_lookup(a):
@@ -184,6 +186,66 @@ def cmd_form_import(a):
         return edits.replace_outline(p, tx, root, path, recording, a.scope)
     p, _, _, name, rev = _run_edit(a, "import SVG", fn, outline=True)
     print(f"imported {a.svg} into {name}: {len(p.font[name].contours)} contours  (saved {rev})")
+
+
+def cmd_forms(a):
+    from .contact import status_counts
+    p = Project.open(a.project)
+    q = (a.query or "").lower()
+    for form in p.manifest.forms.values():
+        ref = form.unicode_ref
+        keys = " ".join([form.id, form.key, form.char, form.name, *form.examples]).lower()
+        if q and q not in keys:
+            continue
+        if a.review and form.review != a.review:
+            continue
+        print(f"{form.id:4} {form.char or '—':2} key {form.key} {form.role:9} "
+              f"{(ref.scalar if ref and ref.scalar else '-'):9} {(ref.confidence if ref else 'unresolved'):14} "
+              f"review={form.review:12} e.g. {'、'.join(form.examples)}")
+    counts = status_counts(p)
+    print("catalogued {catalogued} · drawn {drawn} · visually reviewed {reviewed} · needs redraw {needs_redraw}"
+          " · Unicode match {unicode_match}, candidate {unicode_candidate}, IDS substitute "
+          "{unicode_ids_substitute}, unresolved {unicode_unresolved}".format(**counts))
+
+
+def cmd_library(a):
+    from . import catalog
+    p = Project.open(a.project)
+    missing = [i for i in catalog.ids() if i not in p.manifest.forms]
+    if not a.install:
+        print(f"{len(p.manifest.forms)} of {len(catalog.ids())} catalog forms installed; "
+              f"missing: {', '.join(missing) or 'none'}")
+        return
+    added = p.install_forms(a.ids or None)
+    print(f"installed {len(added)} forms: {', '.join(added) or 'none'}  (saved {p.save()})")
+
+
+def cmd_contact_sheet(a):
+    from . import contact
+    p = Project.open(a.project)
+    ids = a.ids or None
+    svg = contact.contact_sheet_svg(p, ids)
+    out = Path(a.output)
+    if out.suffix.lower() == ".png":
+        contact.write_png(svg, out, scale=a.scale)
+    else:
+        out.write_text(svg, "utf-8")
+    n = len(ids) if ids else len(p.manifest.forms)
+    print(f"wrote {out}: {n} forms")
+
+
+def cmd_review(a):
+    from .catalog import REVIEW_STATES
+    p = Project.open(a.project)
+    if a.form not in p.manifest.forms:
+        raise ProjectError(f"No form {a.form}")
+    if a.status not in REVIEW_STATES:
+        raise ProjectError(f"Status must be one of {', '.join(REVIEW_STATES)}")
+    form = p.manifest.forms[a.form]
+    form.review = a.status
+    if a.note is not None:
+        form.review_note = a.note
+    print(f"{form.id}: review={form.review}  {form.review_note}  (saved {p.save()})")
 
 
 def cmd_edit(a):
@@ -347,6 +409,32 @@ def build_parser():
     s.add_argument("--ignore-strokes", action="store_true", help="keep fills, drop strokes")
     scoped(s, default=edits.SHARED)
     s.set_defaults(func=cmd_form_import)
+
+    s = sub.add_parser("forms", help="list the form library with Unicode and review status")
+    s.add_argument("project")
+    s.add_argument("query", nargs="?", help="filter by ID, key, character, letter name or example")
+    s.add_argument("--review", choices=("pending", "reviewed", "needs-redraw"))
+    s.set_defaults(func=cmd_forms)
+
+    s = sub.add_parser("library", help="show or install missing catalog forms (all 114)")
+    s.add_argument("project")
+    s.add_argument("--install", action="store_true")
+    s.add_argument("--ids", nargs="+", help="only these form IDs")
+    s.set_defaults(func=cmd_library)
+
+    s = sub.add_parser("contact-sheet", help="labelled sheet of every form (.svg, or .png with the gui extra)")
+    s.add_argument("project")
+    s.add_argument("-o", "--output", required=True)
+    s.add_argument("--scale", type=float, default=1.0, help="PNG scale factor")
+    s.add_argument("--ids", nargs="+", help="only these form IDs")
+    s.set_defaults(func=cmd_contact_sheet)
+
+    s = sub.add_parser("review", help="record a visual review of a form against the manual")
+    s.add_argument("project")
+    s.add_argument("form")
+    s.add_argument("status", help="pending, reviewed or needs-redraw")
+    s.add_argument("--note")
+    s.set_defaults(func=cmd_review)
 
     s = sub.add_parser("edit", help="open the interactive editor (needs PySide6)")
     s.add_argument("project")

@@ -2,7 +2,8 @@
 
 Compose Chinese glyphs from reusable vector forms selected by Cangjie code, refine them,
 and export a real font. The product plan is in [docs/CREATOR-PLAN.md](docs/CREATOR-PLAN.md); this
-repository implements **stage 1** (real-font vertical slice) and **stage 2** (interactive editing).
+repository implements **stage 1** (real-font vertical slice), **stage 2** (interactive editing)
+and **stage 3** (the full 114-form library).
 
 ## Setup
 
@@ -11,7 +12,7 @@ Python 3.10+ (tested with 3.12.3).
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -e '.[dev]'
-.venv/bin/pytest            # 51 tests (editor tests run offscreen)
+.venv/bin/pytest            # 60 tests (editor tests run offscreen)
 ```
 
 Tested dependency versions: fontTools 4.69.1, ufoLib2 0.19.1, skia-pathops 0.9.2,
@@ -76,6 +77,35 @@ cjtype form-export build/p R00 -o kou.svg                # viewBox = placement b
 cjtype form-import build/p R00 kou.svg                   # filled shapes; strokes refused
 ```
 
+## Form library (stage 3)
+
+Every new project contains all 24 letter roots (`A00`–`Y00`, no X) and the 90 auxiliary
+forms (`A01`–`Y04`) with original, editable starter outlines.
+
+```sh
+cjtype forms build/p                 # ID, character, Unicode + confidence, review status, counts
+cjtype forms build/p 戈              # filter by ID, key, character, letter name or example
+cjtype contact-sheet build/p -o sheet.png      # labelled sheet of all 114 (.svg without Qt)
+cjtype review build/p F02 reviewed --note "matches manual section 4 print"
+cjtype library build/p --install     # add missing forms to a project made before stage 3
+```
+
+- **Catalog:** `src/cjtype/data/catalog.json`, built by `tools/build_catalog.py` from the
+  manual (`sources/ocj5/02.TXT` section 4) and `docs/cangjie5-auxiliary-unicode.md`.
+- **Per-form evidence:** the manual's line, its glyph cell, definition, examples and
+  numbered note, plus the illustration link. Ten manual cells hold kana code points
+  (た, だ, な, づ, で, ば, そ, ぞ, ぢ, っ) that the manual's own font used to draw these
+  forms; they are recorded as stand-ins, not as the forms' characters.
+- **Artwork:** `src/cjtype/artwork.py`, brush skeletons on a 0–100 grid inside each
+  form's placement box. The box kinds are full, narrow left, narrow centre, flat top, flat
+  bottom, wide and small; they also seed layouts (narrow-left forms take a third of ⿰).
+- **Unicode:** forms keep distinct IDs even when they share a character: E02 and E03 are
+  both 氺, and 人 is both O00 and O02. A character used as an alias in a layout
+  expression is refused if ambiguous; use the ID. Unresolved Unicode never blocks drawing.
+- **Review:** every form starts as `pending`; `reviewed` and `needs-redraw` are recorded
+  per form with a note. Reports count catalogued, drawn, visually reviewed and
+  Unicode-matched forms separately.
+
 The legacy prototype still works unchanged: `python3 legacy/fontmaker.py EII > eii.svg`.
 
 ## Layout
@@ -125,6 +155,12 @@ validation of missing references, duplicate instance IDs, cycles and Unicode col
 TTF export with `.notdef`, format 4 and 12 cmaps (supplementary plane), counters (口),
 rendering from the exported binary without fallback.
 
+**Stage 3 (tested):** catalogued 114 · drawn 114 · visually reviewed against the
+printed manual 0 · Unicode match 79, candidate 18, IDS substitute 1, unresolved 16. All 114
+render on the contact sheet with nonempty, closed artwork inside the em, are listed and
+openable in the editor's palette, and can be used in compositions by ID, including the
+16 forms with no Unicode identification.
+
 **Stage 2 (tested, including through the editor UI with simulated input):** move 氵 in
 淺; shorten the lower 戈 locally, which copies 戔 and that 戈 for 淺 only; undo and redo;
 save and reopen. The upper 戈, the shared 戔, 棧 and 沐 keep their outlines. Shared
@@ -135,13 +171,17 @@ identity and keeps counters; stroked SVGs, text and images are refused with guid
 Formats: output static TrueType `.ttf` only; SVG for form outlines. No font import yet
 (stage 4).
 
-Not yet: full 114-form library (stage 3); extending existing fonts and overlaying their
+Not yet: visual review of the 114 drawings against the printed manual (a human step);
+extending existing fonts and overlaying their
 glyphs (stage 4); enclosures and the full manual index (stage 5); typeface-wide impact
 review and packaging (stage 6). Undo history lasts for the editing session; saved
 revisions are the long-term record.
 
 Known limitations:
-- The starter artwork is rough and mechanically generated from brush skeletons.
+- The starter artwork is rough and mechanically generated from brush skeletons. It was
+  checked by eye against system-font glyphs for the Unicode identifications, not against
+  the printed manual. The 16 unresolved forms are drawn from the manual's examples and
+  definitions and are the least certain.
 - Non-uniform scaling thins the horizontal strokes of the squashed 戈 in 戔; fix it by
   hand with local edits.
 - Points moved by dragging get fractional coordinates; export rounds them.

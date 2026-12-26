@@ -1,0 +1,2853 @@
+{
+ "source": [
+  "sources/ocj5/02.TXT",
+  "docs/cangjie5-auxiliary-unicode.md"
+ ],
+ "forms": [
+  {
+   "id": "A00",
+   "key": "A",
+   "role": "root",
+   "char": "日",
+   "name": "",
+   "examples": [
+    "明",
+    "景",
+    "者"
+   ],
+   "unicode_ref": {
+    "scalar": "U+65E5",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 96"
+   },
+   "definition": "",
+   "manual": {
+    "line": 96,
+    "glyph_cell": "",
+    "examples": "明、景、者"
+   }
+  },
+  {
+   "id": "B00",
+   "key": "B",
+   "role": "root",
+   "char": "月",
+   "name": "",
+   "examples": [
+    "朋",
+    "期",
+    "旓"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6708",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 100"
+   },
+   "definition": "",
+   "manual": {
+    "line": 100,
+    "glyph_cell": "",
+    "examples": "朋、期、旓"
+   }
+  },
+  {
+   "id": "C00",
+   "key": "C",
+   "role": "root",
+   "char": "金",
+   "name": "",
+   "examples": [
+    "鎳",
+    "淦"
+   ],
+   "unicode_ref": {
+    "scalar": "U+91D1",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 114"
+   },
+   "definition": "",
+   "manual": {
+    "line": 114,
+    "glyph_cell": "",
+    "examples": "鎳、??、淦"
+   }
+  },
+  {
+   "id": "D00",
+   "key": "D",
+   "role": "root",
+   "char": "木",
+   "name": "",
+   "examples": [
+    "林",
+    "本",
+    "果"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6728",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 125"
+   },
+   "definition": "",
+   "manual": {
+    "line": 125,
+    "glyph_cell": "",
+    "examples": "林、本、果"
+   }
+  },
+  {
+   "id": "E00",
+   "key": "E",
+   "role": "root",
+   "char": "水",
+   "name": "",
+   "examples": [
+    "冰",
+    "漦",
+    "汆"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6C34",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 131"
+   },
+   "definition": "",
+   "manual": {
+    "line": 131,
+    "glyph_cell": "",
+    "examples": "冰、漦、汆"
+   }
+  },
+  {
+   "id": "F00",
+   "key": "F",
+   "role": "root",
+   "char": "火",
+   "name": "",
+   "examples": [
+    "燒",
+    "焱",
+    "秋"
+   ],
+   "unicode_ref": {
+    "scalar": "U+706B",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 141"
+   },
+   "definition": "",
+   "manual": {
+    "line": 141,
+    "glyph_cell": "",
+    "examples": "燒、焱、秋"
+   }
+  },
+  {
+   "id": "G00",
+   "key": "G",
+   "role": "root",
+   "char": "土",
+   "name": "",
+   "examples": [
+    "王",
+    "塊",
+    "嗇"
+   ],
+   "unicode_ref": {
+    "scalar": "U+571F",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 153"
+   },
+   "definition": "",
+   "manual": {
+    "line": 153,
+    "glyph_cell": "",
+    "examples": "王、塊、嗇"
+   }
+  },
+  {
+   "id": "H00",
+   "key": "H",
+   "role": "root",
+   "char": "竹",
+   "name": "斜",
+   "examples": [
+    "答",
+    "筱",
+    "箛"
+   ],
+   "unicode_ref": {
+    "scalar": "U+7AF9",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 160"
+   },
+   "definition": "“斜”的代表字母",
+   "manual": {
+    "line": 160,
+    "glyph_cell": "",
+    "examples": "答、筱、箛",
+    "note": {
+     "number": 7,
+     "text": "“斜”及以下的“點、交、叉、縱、橫、鉤”與“側、並、仰、紐、方”均為字母定義及讀音，在取碼時以“竹、戈、十、大、中、一、弓”與“尸、廿、山、女、田”為代表。以往的字母表上定義和讀音是寫在括號內，結果有人把代表字逕視做字母定義了。這次我們換一個方法說明，希望有助於讀者的瞭解。"
+    }
+   }
+  },
+  {
+   "id": "I00",
+   "key": "I",
+   "role": "root",
+   "char": "戈",
+   "name": "點",
+   "examples": [
+    "找",
+    "戊"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6208",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 166"
+   },
+   "definition": "“點”的代表字母",
+   "manual": {
+    "line": 166,
+    "glyph_cell": "",
+    "examples": "找、戊、??"
+   }
+  },
+  {
+   "id": "J00",
+   "key": "J",
+   "role": "root",
+   "char": "十",
+   "name": "交",
+   "examples": [
+    "協",
+    "車",
+    "哉"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5341",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 174"
+   },
+   "definition": "橫與直筆畫直角正交",
+   "manual": {
+    "line": 174,
+    "glyph_cell": "",
+    "examples": "協、車、哉",
+    "note": {
+     "number": 8,
+     "text": "“十”與“??”： 為了保持字形的均衡，“十”在左邊時常寫做“??”形，如“辛”字，在左邊的“辣”與右邊的“梓”寫法就有差別。為了統一取碼，均視做“十”。 大體上說來，凡原從“十”或正下方有字形的，取“十”，如“辦”、“古”、“毋”；右下方有字形的，取“??”，如“有”、“左”等字。"
+    }
+   }
+  },
+  {
+   "id": "K00",
+   "key": "K",
+   "role": "root",
+   "char": "大",
+   "name": "叉",
+   "examples": [
+    "天",
+    "奓",
+    "娭"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5927",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 178"
+   },
+   "definition": "“叉”的代表字母",
+   "manual": {
+    "line": 178,
+    "glyph_cell": "",
+    "examples": "天、奓、娭"
+   }
+  },
+  {
+   "id": "L00",
+   "key": "L",
+   "role": "root",
+   "char": "中",
+   "name": "縱",
+   "examples": [
+    "虫",
+    "史",
+    "忠"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E2D",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 186"
+   },
+   "definition": "“縱”的代表字母",
+   "manual": {
+    "line": 186,
+    "glyph_cell": "",
+    "examples": "虫、史、忠"
+   }
+  },
+  {
+   "id": "M00",
+   "key": "M",
+   "role": "root",
+   "char": "一",
+   "name": "橫",
+   "examples": [
+    "二",
+    "丐",
+    "氐"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E00",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 197"
+   },
+   "definition": "“橫”的定義形",
+   "manual": {
+    "line": 197,
+    "glyph_cell": "",
+    "examples": "二、丐、氐"
+   }
+  },
+  {
+   "id": "N00",
+   "key": "N",
+   "role": "root",
+   "char": "弓",
+   "name": "鉤",
+   "examples": [
+    "粥",
+    "強",
+    "弗"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5F13",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 207"
+   },
+   "definition": "“鉤”的代表字母",
+   "manual": {
+    "line": 207,
+    "glyph_cell": "",
+    "examples": "粥、強、弗"
+   }
+  },
+  {
+   "id": "O00",
+   "key": "O",
+   "role": "root",
+   "char": "人",
+   "name": "",
+   "examples": [
+    "肉",
+    "來",
+    "俎"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4EBA",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 221"
+   },
+   "definition": "",
+   "manual": {
+    "line": 221,
+    "glyph_cell": "",
+    "examples": "肉、來、俎"
+   }
+  },
+  {
+   "id": "P00",
+   "key": "P",
+   "role": "root",
+   "char": "心",
+   "name": "",
+   "examples": [
+    "志",
+    "惢",
+    "悶"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5FC3",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 240"
+   },
+   "definition": "",
+   "manual": {
+    "line": 240,
+    "glyph_cell": "",
+    "examples": "志、惢、悶"
+   }
+  },
+  {
+   "id": "Q00",
+   "key": "Q",
+   "role": "root",
+   "char": "手",
+   "name": "",
+   "examples": [
+    "掱",
+    "拿",
+    "搿"
+   ],
+   "unicode_ref": {
+    "scalar": "U+624B",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 256"
+   },
+   "definition": "",
+   "manual": {
+    "line": 256,
+    "glyph_cell": "",
+    "examples": "掱、拿、搿"
+   }
+  },
+  {
+   "id": "R00",
+   "key": "R",
+   "role": "root",
+   "char": "口",
+   "name": "",
+   "examples": [
+    "品",
+    "盒",
+    "跌"
+   ],
+   "unicode_ref": {
+    "scalar": "U+53E3",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 269"
+   },
+   "definition": "",
+   "manual": {
+    "line": 269,
+    "glyph_cell": "",
+    "examples": "品、盒、跌"
+   }
+  },
+  {
+   "id": "S00",
+   "key": "S",
+   "role": "root",
+   "char": "尸",
+   "name": "側",
+   "examples": [
+    "尼",
+    "扁"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5C38",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 271"
+   },
+   "definition": "“側”的代表字母",
+   "manual": {
+    "line": 271,
+    "glyph_cell": "",
+    "examples": "尼、扁、??"
+   }
+  },
+  {
+   "id": "T00",
+   "key": "T",
+   "role": "root",
+   "char": "廿",
+   "name": "並",
+   "examples": [
+    "燕",
+    "甘",
+    "度"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5EFF",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 283"
+   },
+   "definition": "“並”的代表字母",
+   "manual": {
+    "line": 283,
+    "glyph_cell": "",
+    "examples": "燕、甘、度"
+   }
+  },
+  {
+   "id": "U00",
+   "key": "U",
+   "role": "root",
+   "char": "山",
+   "name": "仰",
+   "examples": [
+    "崑",
+    "巒",
+    "仙"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5C71",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 302"
+   },
+   "definition": "“仰”的代表字母",
+   "manual": {
+    "line": 302,
+    "glyph_cell": "",
+    "examples": "崑、巒、仙"
+   }
+  },
+  {
+   "id": "V00",
+   "key": "V",
+   "role": "root",
+   "char": "女",
+   "name": "紐",
+   "examples": [
+    "好",
+    "恕",
+    "娶"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5973",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 312"
+   },
+   "definition": "“紐”的代表字母",
+   "manual": {
+    "line": 312,
+    "glyph_cell": "",
+    "examples": "好、恕、娶"
+   }
+  },
+  {
+   "id": "W00",
+   "key": "W",
+   "role": "root",
+   "char": "田",
+   "name": "方",
+   "examples": [
+    "畾",
+    "甲"
+   ],
+   "unicode_ref": {
+    "scalar": "U+7530",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 326"
+   },
+   "definition": "“方”的代表字母",
+   "manual": {
+    "line": 326,
+    "glyph_cell": "",
+    "examples": "畾、甲、??"
+   }
+  },
+  {
+   "id": "Y00",
+   "key": "Y",
+   "role": "root",
+   "char": "卜",
+   "name": "",
+   "examples": [
+    "仆",
+    "卞",
+    "忑"
+   ],
+   "unicode_ref": {
+    "scalar": "U+535C",
+    "confidence": "match",
+    "source": "sources/ocj5/02.TXT line 335"
+   },
+   "definition": "",
+   "manual": {
+    "line": 335,
+    "glyph_cell": "",
+    "examples": "仆、卞、忑"
+   }
+  },
+  {
+   "id": "A01",
+   "key": "A",
+   "role": "auxiliary",
+   "char": "曰",
+   "name": "",
+   "examples": [
+    "巴",
+    "免"
+   ],
+   "unicode_ref": {
+    "scalar": "U+66F0",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“日”的橫形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-a3.svg",
+   "manual": {
+    "line": 98,
+    "glyph_cell": "??",
+    "examples": "巴、免、??",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "B01",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "⺼",
+   "name": "",
+   "examples": [
+    "望",
+    "祭",
+    "炙"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2EBC",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "斜月形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b12.svg",
+   "manual": {
+    "line": 102,
+    "glyph_cell": "??",
+    "examples": "望、祭、炙",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "B02",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "爫",
+   "name": "",
+   "examples": [
+    "受",
+    "采",
+    "奚"
+   ],
+   "unicode_ref": {
+    "scalar": "U+722B",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "??的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b16.svg",
+   "manual": {
+    "line": 104,
+    "glyph_cell": "??",
+    "examples": "受、采、奚",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "B03",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "目",
+   "name": "",
+   "examples": [
+    "目",
+    "助",
+    "觀"
+   ],
+   "unicode_ref": {
+    "scalar": "U+76EE",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“月”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b0.svg",
+   "manual": {
+    "line": 106,
+    "glyph_cell": "??",
+    "examples": "目、助、觀",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "B04",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "冂",
+   "name": "",
+   "examples": [
+    "奧",
+    "換",
+    "典"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5182",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“月”的外形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b9.svg",
+   "manual": {
+    "line": 108,
+    "glyph_cell": "??",
+    "examples": "奧、換、典",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "B05",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "⺆",
+   "name": "",
+   "examples": [
+    "周",
+    "冊",
+    "冇"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E86",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“月”的外形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b7.svg",
+   "manual": {
+    "line": 110,
+    "glyph_cell": "た",
+    "examples": "周、冊、冇",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "B06",
+   "key": "B",
+   "role": "auxiliary",
+   "char": "冖",
+   "name": "",
+   "examples": [
+    "旁",
+    "罕",
+    "夢"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5196",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-b11.svg",
+   "manual": {
+    "line": 112,
+    "glyph_cell": "だ",
+    "examples": "旁、罕、夢",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "C01",
+   "key": "C",
+   "role": "auxiliary",
+   "char": "丷",
+   "name": "",
+   "examples": [
+    "丫",
+    "弟"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E37",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“金”的部份形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-c2.svg",
+   "manual": {
+    "line": 116,
+    "glyph_cell": "??",
+    "examples": "丫、??、弟",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "C02",
+   "key": "C",
+   "role": "auxiliary",
+   "char": "八",
+   "name": "",
+   "examples": [
+    "只",
+    "巷",
+    "分"
+   ],
+   "unicode_ref": {
+    "scalar": "U+516B",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的倒形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-c3.svg",
+   "manual": {
+    "line": 118,
+    "glyph_cell": "八",
+    "examples": "只、巷、分",
+    "note": {
+     "number": 1,
+     "text": "“八”與“??”： 兩字形常通用，所以都歸為“金”。"
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "key": "C",
+   "role": "auxiliary",
+   "char": "儿",
+   "name": "",
+   "examples": [
+    "匹",
+    "西",
+    "四"
+   ],
+   "unicode_ref": {
+    "scalar": "U+513F",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“八”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-c6.svg",
+   "manual": {
+    "line": 120,
+    "glyph_cell": "??",
+    "examples": "匹、西、四",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 2,
+     "text": "“儿”與“??”： 兩字形不同，尾巴有鉤的取“儿”不取“??”。通常在字形中間者，多為“??”，如“酋”、“匹”等；在字形下部者，多為“儿”形(斜仰  ???? HU）如“兄”、“統”等字。 另一個分辨的原則是，凡是字形可寫做“八”或“??”者，屬“金”的輔助字形，如“甚”亦可寫做“??”。"
+    }
+   }
+  },
+  {
+   "id": "D01",
+   "key": "D",
+   "role": "auxiliary",
+   "char": "𬺰",
+   "name": "",
+   "examples": [
+    "寸",
+    "子",
+    "爭"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2CEB0",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“木”的主形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-d3.svg",
+   "manual": {
+    "line": 127,
+    "glyph_cell": "??",
+    "examples": "寸、子、爭",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "D02",
+   "key": "D",
+   "role": "auxiliary",
+   "char": "𫝀",
+   "name": "",
+   "examples": [
+    "五",
+    "也",
+    "偉"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2B740",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的橫形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-d5.svg",
+   "manual": {
+    "line": 129,
+    "glyph_cell": "??",
+    "examples": "五、也、偉",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 3,
+     "text": "“??”： 初學者往往會忘記這一個輔助字形，記住它的範例：“快”、“偉”。"
+    }
+   }
+  },
+  {
+   "id": "E01",
+   "key": "E",
+   "role": "auxiliary",
+   "char": "氵",
+   "name": "",
+   "examples": [
+    "潮",
+    "染",
+    "蕩"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6C35",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“水”在偏旁形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-e2.svg",
+   "manual": {
+    "line": 133,
+    "glyph_cell": "??",
+    "examples": "潮、染、蕩",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "E02",
+   "key": "E",
+   "role": "auxiliary",
+   "char": "氺",
+   "name": "",
+   "examples": [
+    "暴",
+    "求",
+    "康"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6C3A",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“水”的異形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-e7.svg",
+   "manual": {
+    "line": 135,
+    "glyph_cell": "??",
+    "examples": "暴、求、康",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "E03",
+   "key": "E",
+   "role": "auxiliary",
+   "char": "氺",
+   "name": "",
+   "examples": [
+    "屬",
+    "犀",
+    "皋"
+   ],
+   "unicode_ref": {
+    "scalar": "U+6C3A",
+    "confidence": "ids-substitute",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjr5m-e1.svg",
+   "manual": {
+    "line": 137,
+    "glyph_cell": "??",
+    "examples": "屬、犀、皋",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 4,
+     "text": "“??”： 此為第五代新加的輔助字形，目的為使“屬”、“皋”一類字形較容易取碼。"
+    }
+   }
+  },
+  {
+   "id": "E04",
+   "key": "E",
+   "role": "auxiliary",
+   "char": "又",
+   "name": "",
+   "examples": [
+    "叉",
+    "及",
+    "隆"
+   ],
+   "unicode_ref": {
+    "scalar": "U+53C8",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“水”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-e3.svg",
+   "manual": {
+    "line": 139,
+    "glyph_cell": "又",
+    "examples": "叉、及、隆",
+    "note": {
+     "number": 5,
+     "text": "“又”： “又”與“水”的關係較疏遠，“水”左右相交疊即是“又”。"
+    }
+   }
+  },
+  {
+   "id": "F01",
+   "key": "F",
+   "role": "auxiliary",
+   "char": "灬",
+   "name": "",
+   "examples": [
+    "燾",
+    "煞",
+    "盡"
+   ],
+   "unicode_ref": {
+    "scalar": "U+706C",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“火”在字尾形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-f2.svg",
+   "manual": {
+    "line": 143,
+    "glyph_cell": "??",
+    "examples": "燾、煞、盡",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "F02",
+   "key": "F",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "戀"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“火”在字尾形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-f3.svg",
+   "manual": {
+    "line": 145,
+    "glyph_cell": "??",
+    "examples": "??、戀",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "F03",
+   "key": "F",
+   "role": "auxiliary",
+   "char": "⺌",
+   "name": "",
+   "examples": [
+    "平",
+    "當",
+    "判"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E8C",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“火”的上半形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-f4.svg",
+   "manual": {
+    "line": 147,
+    "glyph_cell": "??",
+    "examples": "平、當、判",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "F04",
+   "key": "F",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "不",
+    "爾",
+    "祈"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-f8.svg",
+   "manual": {
+    "line": 149,
+    "glyph_cell": "??",
+    "examples": "不、爾、祈",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "F05",
+   "key": "F",
+   "role": "auxiliary",
+   "char": "小",
+   "name": "",
+   "examples": [
+    "尖",
+    "京",
+    "省"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5C0F",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-f5.svg",
+   "manual": {
+    "line": 151,
+    "glyph_cell": "小",
+    "examples": "尖、京、省"
+   }
+  },
+  {
+   "id": "G01",
+   "key": "G",
+   "role": "auxiliary",
+   "char": "士",
+   "name": "",
+   "examples": [
+    "吉",
+    "款",
+    "毐"
+   ],
+   "unicode_ref": {
+    "scalar": "U+58EB",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“土”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-g2.svg",
+   "manual": {
+    "line": 155,
+    "glyph_cell": "士",
+    "examples": "吉、款、毐",
+    "note": {
+     "number": 6,
+     "text": "“士”： 中文字從“士”或從“土”很難分清，所以把“士”歸做“土”的輔助字形。"
+    }
+   }
+  },
+  {
+   "id": "H01",
+   "key": "H",
+   "role": "auxiliary",
+   "char": "㇒",
+   "name": "",
+   "examples": [
+    "升",
+    "冗",
+    "參"
+   ],
+   "unicode_ref": {
+    "scalar": "U+31D2",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "從右上到左下的斜形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-h2.svg",
+   "manual": {
+    "line": 162,
+    "glyph_cell": "??",
+    "examples": "升、冗、參",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "H02",
+   "key": "H",
+   "role": "auxiliary",
+   "char": "𠂆",
+   "name": "",
+   "examples": [
+    "反",
+    "后",
+    "脈"
+   ],
+   "unicode_ref": {
+    "scalar": "U+20086",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-h6.svg",
+   "manual": {
+    "line": 164,
+    "glyph_cell": "??",
+    "examples": "反、后、脈",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "I01",
+   "key": "I",
+   "role": "auxiliary",
+   "char": "丶",
+   "name": "",
+   "examples": [
+    "丸",
+    "沖",
+    "朗"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E36",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“點”的定義形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-i1.svg",
+   "manual": {
+    "line": 168,
+    "glyph_cell": "、",
+    "examples": "丸、沖、朗"
+   }
+  },
+  {
+   "id": "I02",
+   "key": "I",
+   "role": "auxiliary",
+   "char": "广",
+   "name": "",
+   "examples": [
+    "麃",
+    "應",
+    "俯"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5E7F",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“、”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-i2.svg",
+   "manual": {
+    "line": 170,
+    "glyph_cell": "な",
+    "examples": "麃、應、俯",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "I03",
+   "key": "I",
+   "role": "auxiliary",
+   "char": "厶",
+   "name": "",
+   "examples": [
+    "允",
+    "糸",
+    "宏"
+   ],
+   "unicode_ref": {
+    "scalar": "U+53B6",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“、”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-i3.svg",
+   "manual": {
+    "line": 172,
+    "glyph_cell": "づ",
+    "examples": "允、糸、宏",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "J01",
+   "key": "J",
+   "role": "auxiliary",
+   "char": "宀",
+   "name": "",
+   "examples": [
+    "守",
+    "窒",
+    "挖"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5B80",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“十”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-j2.svg",
+   "manual": {
+    "line": 176,
+    "glyph_cell": "で",
+    "examples": "守、窒、挖",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form",
+    "note": {
+     "number": 9,
+     "text": "“で”與“だ”： 有伸出筆畫的“で”，為“十”的輔助字形，如“寇”、“??”、“寶”；無筆畫伸出的“だ”，為“月”的輔助形，如：“??”、“??”、“??”。"
+    }
+   }
+  },
+  {
+   "id": "K01",
+   "key": "K",
+   "role": "auxiliary",
+   "char": "乂",
+   "name": "",
+   "examples": [
+    "爻",
+    "狂",
+    "爾"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E42",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "交叉的斜、捺筆畫",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-k4.svg",
+   "manual": {
+    "line": 180,
+    "glyph_cell": "乂",
+    "examples": "爻、狂、爾"
+   }
+  },
+  {
+   "id": "K02",
+   "key": "K",
+   "role": "auxiliary",
+   "char": "𠂇",
+   "name": "",
+   "examples": [
+    "友",
+    "九",
+    "旡"
+   ],
+   "unicode_ref": {
+    "scalar": "U+20087",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“大”的部份形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-k2.svg",
+   "manual": {
+    "line": 182,
+    "glyph_cell": "??",
+    "examples": "友、九、旡",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "K03",
+   "key": "K",
+   "role": "auxiliary",
+   "char": "疒",
+   "name": "",
+   "examples": [
+    "疲",
+    "痳",
+    "病"
+   ],
+   "unicode_ref": {
+    "scalar": "U+7592",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-k3.svg",
+   "manual": {
+    "line": 184,
+    "glyph_cell": "ば",
+    "examples": "疲、痳、病",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "L01",
+   "key": "L",
+   "role": "auxiliary",
+   "char": "丨",
+   "name": "",
+   "examples": [
+    "川",
+    "巾",
+    "非"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E28",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "由上到下的直筆畫",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-l1.svg",
+   "manual": {
+    "line": 188,
+    "glyph_cell": "??",
+    "examples": "川、巾、非",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 10,
+     "text": "“??”與“??”： “??”（縱）與“??”（斜）定義不同，取“??”形者有： 10-1由上到下的直筆畫，如“巾”、“到”。 10-2為了字形均衡而向左撇的“縱”筆畫，如“儿”、“兆”、“冘”等。 10-3字形可為“??”或“ぜ”者，如“非”亦可書為“????；“??”亦可書為“????。 “??”則為： 10-4右上到左下的短斜，??“升”、“參”??。 10-5有其它筆畫與之相連的直斜，如“侃”、“乃”、“几”????????????????等字。"
+    }
+   }
+  },
+  {
+   "id": "L02",
+   "key": "L",
+   "role": "auxiliary",
+   "char": "衤",
+   "name": "",
+   "examples": [
+    "衫",
+    "衲"
+   ],
+   "unicode_ref": {
+    "scalar": "U+8864",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-l6.svg",
+   "manual": {
+    "line": 190,
+    "glyph_cell": "??",
+    "examples": "衫、衲、??",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "L03",
+   "key": "L",
+   "role": "auxiliary",
+   "char": "肀",
+   "name": "",
+   "examples": [
+    "秉",
+    "事"
+   ],
+   "unicode_ref": {
+    "scalar": "U+8080",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-l3.svg",
+   "manual": {
+    "line": 195,
+    "glyph_cell": "??",
+    "examples": "び、秉、事",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "M01",
+   "key": "M",
+   "role": "auxiliary",
+   "char": "㇀",
+   "name": "",
+   "examples": [
+    "刁",
+    "勻",
+    "羽"
+   ],
+   "unicode_ref": {
+    "scalar": "U+31C0",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“一”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-m1.svg",
+   "manual": {
+    "line": 199,
+    "glyph_cell": "??",
+    "examples": "刁、勻、羽",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 11,
+     "text": "“??”： 此輔助字形即是由左下到右上的“提”。"
+    }
+   }
+  },
+  {
+   "id": "M02",
+   "key": "M",
+   "role": "auxiliary",
+   "char": "厂",
+   "name": "",
+   "examples": [
+    "危",
+    "歷",
+    "原"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5382",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“一”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-m2.svg",
+   "manual": {
+    "line": 201,
+    "glyph_cell": "厂",
+    "examples": "危、歷、原",
+    "note": {
+     "number": 12,
+     "text": "“厂”與“??”： “厂”第一筆畫為“一”，故為“一”的變形，如：“??”、“原”等。“??”起始筆畫為“??”，故為其變形，如：“斤”、“派”、“房”等。"
+    }
+   }
+  },
+  {
+   "id": "M03",
+   "key": "M",
+   "role": "auxiliary",
+   "char": "丆",
+   "name": "",
+   "examples": [
+    "石",
+    "表",
+    "床"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E06",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“厂”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-m3.svg",
+   "manual": {
+    "line": 203,
+    "glyph_cell": "??",
+    "examples": "石、表、床",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 13,
+     "text": "“??”： 初學者常將“??”分解成“一”、“??”，記住凡是“一”與“??”相連的字，須??此輔助字形。"
+    }
+   }
+  },
+  {
+   "id": "M04",
+   "key": "M",
+   "role": "auxiliary",
+   "char": "工",
+   "name": "",
+   "examples": [
+    "功",
+    "哥",
+    "丘"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5DE5",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“一”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-m4.svg",
+   "manual": {
+    "line": 205,
+    "glyph_cell": "工",
+    "examples": "功、哥、丘"
+   }
+  },
+  {
+   "id": "N01",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "亅",
+   "name": "",
+   "examples": [
+    "了",
+    "利",
+    "俞"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E85",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "由上到下的直鉤",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n1.svg",
+   "manual": {
+    "line": 209,
+    "glyph_cell": "そ",
+    "examples": "了、利、俞",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form",
+    "note": {
+     "number": 14,
+     "text": "“そ”與“??”： “そ”取“弓”的尾形，故屬之，如“利”、“矛”、“荷”等字。“??”取“木”的主形，出頭的直與“一”正交，如：“寸”、“材”等。"
+    }
+   }
+  },
+  {
+   "id": "N02",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "乛",
+   "name": "",
+   "examples": [
+    "予",
+    "疋",
+    "耶"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E5B",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“そ”的橫形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n2.svg",
+   "manual": {
+    "line": 211,
+    "glyph_cell": "??",
+    "examples": "予、疋、耶",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "N03",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "乙",
+   "name": "",
+   "examples": [
+    "乞",
+    "潭"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E59",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n7.svg",
+   "manual": {
+    "line": 213,
+    "glyph_cell": "乙",
+    "examples": "乞、??、潭"
+   }
+  },
+  {
+   "id": "N04",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "⺄",
+   "name": "",
+   "examples": [
+    "虱",
+    "朵",
+    "九"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E84",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“乙”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n8.svg",
+   "manual": {
+    "line": 215,
+    "glyph_cell": "??",
+    "examples": "虱、朵、九",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "N05",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "𠂊",
+   "name": "",
+   "examples": [
+    "久",
+    "夕",
+    "夜"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2008A",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n5.svg",
+   "manual": {
+    "line": 217,
+    "glyph_cell": "??",
+    "examples": "久、夕、夜",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "N06",
+   "key": "N",
+   "role": "auxiliary",
+   "char": "⺈",
+   "name": "",
+   "examples": [
+    "欠",
+    "你",
+    "欺"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E88",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-n4.svg",
+   "manual": {
+    "line": 219,
+    "glyph_cell": "??",
+    "examples": "欠、你、欺",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O01",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "亻",
+   "name": "",
+   "examples": [
+    "仍",
+    "滌",
+    "確"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4EBB",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“人”在偏旁形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o7.svg",
+   "manual": {
+    "line": 223,
+    "glyph_cell": "??",
+    "examples": "仍、滌、確",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O02",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "人",
+   "name": "",
+   "examples": [
+    "會",
+    "谷",
+    "界"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4EBA",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“人”在字頭形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o0.svg",
+   "manual": {
+    "line": 225,
+    "glyph_cell": "??",
+    "examples": "會、谷、界",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O03",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "𠂉",
+   "name": "",
+   "examples": [
+    "氣",
+    "矢"
+   ],
+   "unicode_ref": {
+    "scalar": "U+20089",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“人”在字頭形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o6.svg",
+   "manual": {
+    "line": 230,
+    "glyph_cell": "??",
+    "examples": "氣、??、矢",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O04",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "邱",
+    "乒"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o8.svg",
+   "manual": {
+    "line": 232,
+    "glyph_cell": "??",
+    "examples": "邱、乒、??",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O05",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "入",
+   "name": "",
+   "examples": [
+    "內",
+    "俞",
+    "兩"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5165",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“人”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o2.svg",
+   "manual": {
+    "line": 234,
+    "glyph_cell": "入",
+    "examples": "內、俞、兩",
+    "note": {
+     "number": 15,
+     "text": "“入”： 字形從“人”或從“入”不容易分清楚，所以將“入”歸為“人”的輔助字形。"
+    }
+   }
+  },
+  {
+   "id": "O06",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "㇏",
+   "name": "",
+   "examples": [
+    "久",
+    "爪",
+    "登"
+   ],
+   "unicode_ref": {
+    "scalar": "U+31CF",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“人”的部份形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o11.svg",
+   "manual": {
+    "line": 236,
+    "glyph_cell": "??",
+    "examples": "久、爪、登",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "O07",
+   "key": "O",
+   "role": "auxiliary",
+   "char": "𡿨",
+   "name": "",
+   "examples": [
+    "兆",
+    "豕",
+    "聚"
+   ],
+   "unicode_ref": {
+    "scalar": "U+21FE8",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-o9.svg",
+   "manual": {
+    "line": 238,
+    "glyph_cell": "??",
+    "examples": "兆、豕、聚",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "P01",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "忄",
+   "name": "",
+   "examples": [
+    "憐",
+    "怡",
+    "忖"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5FC4",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“心”在偏旁形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p1.svg",
+   "manual": {
+    "line": 242,
+    "glyph_cell": "??",
+    "examples": "憐、怡、忖",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "P02",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "⺗",
+   "name": "",
+   "examples": [
+    "恭",
+    "忝",
+    "慕"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E97",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“心”在字尾形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p2.svg",
+   "manual": {
+    "line": 244,
+    "glyph_cell": "??",
+    "examples": "恭、忝、慕",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "P03",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "匕",
+   "name": "",
+   "examples": [
+    "比",
+    "旨",
+    "貨"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5315",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“心”的部份形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p4.svg",
+   "manual": {
+    "line": 246,
+    "glyph_cell": "匕",
+    "examples": "比、旨、貨"
+   }
+  },
+  {
+   "id": "P04",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "七",
+   "name": "",
+   "examples": [
+    "虎",
+    "屯",
+    "世"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E03",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“匕”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p10.svg",
+   "manual": {
+    "line": 248,
+    "glyph_cell": "七",
+    "examples": "虎、屯、世"
+   }
+  },
+  {
+   "id": "P05",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "民",
+    "武",
+    "代"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“匕”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p13.svg",
+   "manual": {
+    "line": 250,
+    "glyph_cell": "??",
+    "examples": "民、武、代",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "P06",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "曳"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p14.svg",
+   "manual": {
+    "line": 252,
+    "glyph_cell": "??",
+    "examples": "曳",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "P07",
+   "key": "P",
+   "role": "auxiliary",
+   "char": "勹",
+   "name": "",
+   "examples": [
+    "勿",
+    "曷",
+    "包"
+   ],
+   "unicode_ref": {
+    "scalar": "U+52F9",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“匕”的倒形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-p15.svg",
+   "manual": {
+    "line": 254,
+    "glyph_cell": "ぢ",
+    "examples": "勿、曷、包",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "Q01",
+   "key": "Q",
+   "role": "auxiliary",
+   "char": "扌",
+   "name": "",
+   "examples": [
+    "握",
+    "我",
+    "蘀"
+   ],
+   "unicode_ref": {
+    "scalar": "U+624C",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“手”在偏旁形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-q1.svg",
+   "manual": {
+    "line": 258,
+    "glyph_cell": "??",
+    "examples": "握、我、蘀",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "Q02",
+   "key": "Q",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "丰",
+    "青",
+    "耒"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“手”的主形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-q2.svg",
+   "manual": {
+    "line": 260,
+    "glyph_cell": "??",
+    "examples": "丰、青、耒",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "Q03",
+   "key": "Q",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "看",
+    "夫",
+    "那"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-q5.svg",
+   "manual": {
+    "line": 265,
+    "glyph_cell": "??",
+    "examples": "看、夫、那",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "Q04",
+   "key": "Q",
+   "role": "auxiliary",
+   "char": "㐄",
+   "name": "",
+   "examples": [
+    "年",
+    "桀"
+   ],
+   "unicode_ref": {
+    "scalar": "U+3404",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-q7.svg",
+   "manual": {
+    "line": 267,
+    "glyph_cell": "??",
+    "examples": "??、年、桀",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "S01",
+   "key": "S",
+   "role": "auxiliary",
+   "char": "彐",
+   "name": "",
+   "examples": [
+    "己",
+    "帚",
+    "凸"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5F50",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "向左開口的半封閉形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-s2.svg",
+   "manual": {
+    "line": 273,
+    "glyph_cell": "??",
+    "examples": "己、帚、凸",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "S02",
+   "key": "S",
+   "role": "auxiliary",
+   "char": "匚",
+   "name": "",
+   "examples": [
+    "虐",
+    "凹",
+    "區"
+   ],
+   "unicode_ref": {
+    "scalar": "U+531A",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "向右開口的半封閉形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-s6.svg",
+   "manual": {
+    "line": 275,
+    "glyph_cell": "っ",
+    "examples": "虐、凹、區",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "S03",
+   "key": "S",
+   "role": "auxiliary",
+   "char": "𠃌",
+   "name": "",
+   "examples": [
+    "刀",
+    "司",
+    "局"
+   ],
+   "unicode_ref": {
+    "scalar": "U+200CC",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-s3.svg",
+   "manual": {
+    "line": 277,
+    "glyph_cell": "??",
+    "examples": "刀、司、局",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 16,
+     "text": "“??”與“ぢ”： “??”同“尸”，起筆均為“一”，故屬之，如“司”、“刃”、“力”等。“ぢ”與“心”，起筆均為“??”，故為“心”的輔助字形，如：“匐”、“包”、“劬”等字。"
+    }
+   }
+  },
+  {
+   "id": "S04",
+   "key": "S",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "非",
+    "面",
+    "乍"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“っ”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjr5m-s1.svg",
+   "manual": {
+    "line": 279,
+    "glyph_cell": "??",
+    "examples": "非、面、乍",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 17,
+     "text": "“??”： 此為新增加的輔助字形，可以簡化像“面”、“非”、“乍”這一類字的取碼。"
+    }
+   }
+  },
+  {
+   "id": "S05",
+   "key": "S",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "耳",
+    "髟",
+    "鬚"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-s9.svg",
+   "manual": {
+    "line": 281,
+    "glyph_cell": "??",
+    "examples": "耳、髟、鬚",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "T01",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "卄",
+   "name": "",
+   "examples": [
+    "華",
+    "曲"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5344",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "兩側對稱形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t3.svg",
+   "manual": {
+    "line": 285,
+    "glyph_cell": "廾",
+    "examples": "華、曲、??"
+   }
+  },
+  {
+   "id": "T02",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "羋"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "兩側對稱形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t4.svg",
+   "manual": {
+    "line": 287,
+    "glyph_cell": "??",
+    "examples": "羋",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "T03",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "並",
+    "業",
+    "皿"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t12.svg",
+   "manual": {
+    "line": 289,
+    "glyph_cell": "??",
+    "examples": "並、業、皿",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "T04",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "龷",
+   "name": "",
+   "examples": [
+    "典",
+    "其",
+    "黃"
+   ],
+   "unicode_ref": {
+    "scalar": "U+9FB7",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“廾”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t1.svg",
+   "manual": {
+    "line": 291,
+    "glyph_cell": "??",
+    "examples": "典、其、黃",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "T05",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "廾",
+   "name": "",
+   "examples": [
+    "卉",
+    "髒",
+    "卅"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5EFE",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“廾”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t8.svg",
+   "manual": {
+    "line": 293,
+    "glyph_cell": "廾",
+    "examples": "卉、髒、卅"
+   }
+  },
+  {
+   "id": "T06",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "丱",
+   "name": "",
+   "examples": [
+    "虛",
+    "聯",
+    "關"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E31",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“廾”的古體字",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t10.svg",
+   "manual": {
+    "line": 295,
+    "glyph_cell": "??",
+    "examples": "虛、聯、關",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "T07",
+   "key": "T",
+   "role": "auxiliary",
+   "char": "䒑",
+   "name": "",
+   "examples": [
+    "遂",
+    "尊",
+    "兼"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4491",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“廾”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-t13.svg",
+   "manual": {
+    "line": 300,
+    "glyph_cell": "??",
+    "examples": "遂、尊、兼",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "U01",
+   "key": "U",
+   "role": "auxiliary",
+   "char": "凵",
+   "name": "",
+   "examples": [
+    "齒",
+    "頓",
+    "凶"
+   ],
+   "unicode_ref": {
+    "scalar": "U+51F5",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "向上開口的半封閉形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-u1.svg",
+   "manual": {
+    "line": 304,
+    "glyph_cell": "凵",
+    "examples": "齒、頓、凶"
+   }
+  },
+  {
+   "id": "U02",
+   "key": "U",
+   "role": "auxiliary",
+   "char": "乚",
+   "name": "",
+   "examples": [
+    "先",
+    "氾"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4E5A",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“凵”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-u2.svg",
+   "manual": {
+    "line": 306,
+    "glyph_cell": "??",
+    "examples": "先、氾、??",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 18,
+     "text": "“??”與“??”與“??”： 凡字形在右為“??”，在字首為“??”者，均視為“??”，如“己”與“????, “洸”與“輝”等，均取“??”。 若字形在左或右，不改變其“??”者，屬之。如：“民”和“暋”、“卬“和“仰”。 字形中無往上鉤的“??”屬“??”的變形，如“床”、“曷”、“收”等。"
+    }
+   }
+  },
+  {
+   "id": "U03",
+   "key": "U",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "ㄓ"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“山”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-u5.svg",
+   "manual": {
+    "line": 308,
+    "glyph_cell": "??",
+    "examples": "??、ㄓ",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "U04",
+   "key": "U",
+   "role": "auxiliary",
+   "char": "屮",
+   "name": "",
+   "examples": [
+    "逆",
+    "芻",
+    "朔"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5C6E",
+    "confidence": "candidate",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“山”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-u3.svg",
+   "manual": {
+    "line": 310,
+    "glyph_cell": "??",
+    "examples": "逆、芻、朔",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "V01",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "巛",
+   "name": "",
+   "examples": [
+    "邕",
+    "郻"
+   ],
+   "unicode_ref": {
+    "scalar": "U+5DDB",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "曲紐的形狀",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v2.svg",
+   "manual": {
+    "line": 314,
+    "glyph_cell": "??",
+    "examples": "邕、ど、郻",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 19,
+     "text": "“??”與“??”： 凡用在“豕”形尾碼的，用輔助字形“??”，如      “家”、“蕤”、“兆”，筆畫相連的“??”，用於      “巡”、“粼”、“邕“等字。"
+    }
+   }
+  },
+  {
+   "id": "V02",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "衣",
+    "艮",
+    "衷"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v10.svg",
+   "manual": {
+    "line": 316,
+    "glyph_cell": "??",
+    "examples": "衣、艮、衷",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "V03",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "兮",
+    "彘"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v4.svg",
+   "manual": {
+    "line": 318,
+    "glyph_cell": "??",
+    "examples": "兮、彘、??",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "V04",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "𠃊",
+   "name": "",
+   "examples": [
+    "鼎",
+    "收",
+    "曷"
+   ],
+   "unicode_ref": {
+    "scalar": "U+200CA",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v5.svg",
+   "manual": {
+    "line": 320,
+    "glyph_cell": "??",
+    "examples": "鼎、收、曷",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "V05",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "𠄌",
+   "name": "",
+   "examples": [
+    "以",
+    "氏",
+    "民"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2010C",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v7.svg",
+   "manual": {
+    "line": 322,
+    "glyph_cell": "??",
+    "examples": "以、氏、民",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "V06",
+   "key": "V",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "鼠",
+    "獵"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-v9.svg",
+   "manual": {
+    "line": 324,
+    "glyph_cell": "??",
+    "examples": "鼠、獵",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "W01",
+   "key": "W",
+   "role": "auxiliary",
+   "char": "囗",
+   "name": "",
+   "examples": [
+    "國",
+    "罝",
+    "黑"
+   ],
+   "unicode_ref": {
+    "scalar": "U+56D7",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "方正的封閉形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-w1.svg",
+   "manual": {
+    "line": 328,
+    "glyph_cell": "囗",
+    "examples": "國、罝、黑",
+    "note": {
+     "number": 20,
+     "text": "“囗”與“口”： “囗”（方）與“口”不同，凡囗內尚有其它筆畫的字取“囗”（方），其內無筆畫的取“口”。"
+    }
+   }
+  },
+  {
+   "id": "W02",
+   "key": "W",
+   "role": "auxiliary",
+   "char": "",
+   "name": "",
+   "examples": [
+    "母",
+    "毋",
+    "梅"
+   ],
+   "unicode_ref": {
+    "scalar": null,
+    "confidence": "unresolved",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“囗”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-w3.svg",
+   "manual": {
+    "line": 330,
+    "glyph_cell": "??",
+    "examples": "母、毋、梅",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "Y01",
+   "key": "Y",
+   "role": "auxiliary",
+   "char": "⺊",
+   "name": "",
+   "examples": [
+    "上",
+    "輩",
+    "走"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E8A",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“卜”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-y0.svg",
+   "manual": {
+    "line": 337,
+    "glyph_cell": "??",
+    "examples": "上、輩、走",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  },
+  {
+   "id": "Y02",
+   "key": "Y",
+   "role": "auxiliary",
+   "char": "亠",
+   "name": "",
+   "examples": [
+    "言",
+    "丹",
+    "航"
+   ],
+   "unicode_ref": {
+    "scalar": "U+4EA0",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的橫形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-y2.svg",
+   "manual": {
+    "line": 339,
+    "glyph_cell": "ぞ",
+    "examples": "言、丹、航",
+    "glyph_cell_note": "kana code point used by the manual's font as a stand-in for this form"
+   }
+  },
+  {
+   "id": "Y03",
+   "key": "Y",
+   "role": "auxiliary",
+   "char": "⺀",
+   "name": "",
+   "examples": [
+    "雨",
+    "冬",
+    "鼠"
+   ],
+   "unicode_ref": {
+    "scalar": "U+2E80",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“ぞ”的變形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-y6.svg",
+   "manual": {
+    "line": 341,
+    "glyph_cell": "??",
+    "examples": "雨、冬、鼠",
+    "glyph_cell_note": "damaged in the local text (?? cell)",
+    "note": {
+     "number": 21,
+     "text": "“??”與“ち”： “??”多用於字尾，如“冬”、“寒”、“??”等。“ち”則為偏旁，取碼時必須分解成“、 ”、“??”（點橫 IM ），如：“冷”、“冽”。"
+    }
+   }
+  },
+  {
+   "id": "Y04",
+   "key": "Y",
+   "role": "auxiliary",
+   "char": "辶",
+   "name": "",
+   "examples": [
+    "連",
+    "槌",
+    "速"
+   ],
+   "unicode_ref": {
+    "scalar": "U+8FB6",
+    "confidence": "match",
+    "source": "docs/cangjie5-auxiliary-unicode.md"
+   },
+   "definition": "“??”的衍生形",
+   "illustration": "https://commons.wikimedia.org/wiki/File:Cjrm-y7.svg",
+   "manual": {
+    "line": 343,
+    "glyph_cell": "??",
+    "examples": "連、槌、速",
+    "glyph_cell_note": "damaged in the local text (?? cell)"
+   }
+  }
+ ]
+}
