@@ -15,7 +15,8 @@ dependencies = [
 
 [project.optional-dependencies]
 raster = ["pillow>=10"]
-dev = ["pytest>=8", "pillow>=10"]
+gui = ["PySide6-Essentials>=6.6"]
+dev = ["pytest>=8", "pillow>=10", "PySide6-Essentials>=6.6"]
 
 [project.scripts]
 cjtype = "cjtype.cli:main"

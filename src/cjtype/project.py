@@ -344,24 +344,6 @@ class Project:
                 return m.glyph_by_name(g.name).id
         raise ProjectError(f"No glyph is assigned {format_scalar(scalar)}; compose it first")
 
-    def place(self, glyph_query: str, instance_id: str, translate=(0.0, 0.0), scale=None,
-              matrix=None) -> list[float]:
-        """Change one instance's transform in its owning glyph (placement scope)."""
-        glyph = self.font[self.manifest.glyphs[self.glyph_id_for(glyph_query)].name]
-        comp = next((c for c in glyph.components if c.identifier == instance_id), None)
-        if comp is None:
-            ids = ", ".join(c.identifier for c in glyph.components) or "none"
-            raise ProjectError(f"{glyph.name} has no instance {instance_id} (has: {ids})")
-        t = Transform(*matrix) if matrix else Transform(*comp.transformation)
-        if scale:
-            # Scale about the instance's own placement-box centre.
-            box = self.box_of(self.manifest.glyph_by_name(comp.baseGlyph).id)
-            cx, cy = t.transformPoint(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2))
-            t = Transform().translate(cx, cy).scale(*scale).translate(-cx, -cy).transform(t)
-        t = Transform().translate(*translate).transform(t)
-        comp.transformation = t
-        return transform_to_list(t)
-
     # ---------- inspection ----------
 
     def users_of(self, name: str) -> list[str]:

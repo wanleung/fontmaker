@@ -9,7 +9,7 @@ from fontTools.misc.transform import Transform
 from fontTools.ttLib import TTFont
 from ufoLib2.objects import Component
 
-from cjtype import engine
+from cjtype import edits, engine
 from cjtype.cli import main
 from cjtype.export import ExportError, export_ttf
 from cjtype.geometry import fit_transform
@@ -123,7 +123,8 @@ def test_manual_recipe_cannot_steal_assigned_scalar(project):
 
 def test_save_reopen_recovers_tree_and_edits(project):
     composed(project, "EII")
-    project.place("淺", "uni6DFA.1", translate=(-12, 0))
+    with edits.History(project).edit("move") as tx:
+        edits.translate_instance(project, tx, "uni6DFA", ["uni6DFA.1"], -12, 0)
     project.save()
     before = project.tree("淺")
     reopened = Project.open(project.root)
@@ -138,7 +139,8 @@ def test_save_reopen_recovers_tree_and_edits(project):
 def test_interrupted_save_leaves_last_good_revision(project, monkeypatch):
     composed(project, "EII")
     good = project.revision
-    project.place("淺", "uni6DFA.1", translate=(50, 0))
+    with edits.History(project).edit("move") as tx:
+        edits.translate_instance(project, tx, "uni6DFA", ["uni6DFA.1"], 50, 0)
     import cjtype.project as mod
     real = mod._write_text
 

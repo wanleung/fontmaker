@@ -62,10 +62,11 @@ class Form:
 class GlyphRecord:
     id: str
     name: str  # UFO glyph name
-    origin: str  # drawn | composed | imported
+    origin: str  # drawn | composed | imported | local
     char: str = ""  # alias for compounds, e.g. 戔
     box: list[float] | None = None  # placement box when used as a component
     recipe: str | None = None
+    variant_of: str | None = None  # glyph ID this local copy was made from
 
 
 @dataclass

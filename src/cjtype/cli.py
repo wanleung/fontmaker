@@ -6,6 +6,8 @@ import json
 import sys
 from pathlib import Path
 
+from . import edits, engine, svgio
+from .edits import EditError
 from .export import ExportError, export_ttf, inspect_font
 from .model import parse_scalar
 from .project import Project, ProjectError
@@ -69,17 +71,124 @@ def cmd_tree(a):
         print("\n".join(p.tree(q)))
 
 
-def cmd_place(a):
+def _root(p, query):
+    return p.manifest.glyphs[p.glyph_id_for(query)].name
+
+
+def _report_scope(p, root, path, scope, outline):
+    chars = edits.impact(p, root, path, scope, outline)
+    print(f"{edits.describe(p, root, path)}  scope={scope}  affects: {' '.join(chars) or '(no encoded glyph)'}")
+
+
+def _run_edit(a, label, fn, outline=False):
+    """Open, apply one undoable edit, validate, save. Same operations as the editor."""
     p = Project.open(a.project)
-    matrix = a.matrix
-    t = p.place(a.glyph, a.instance, translate=(a.dx, a.dy),
-                scale=(a.sx, a.sy) if a.sx is not None or a.sy is not None else None,
-                matrix=matrix)
-    users = p.users_of(p.manifest.glyphs[p.glyph_id_for(a.glyph)].name)
+    root, path = _root(p, a.glyph), edits.parse_path(getattr(a, "path", None))
+    _report_scope(p, root, path, a.scope, outline)
+    history = edits.History(p)
+    with history.edit(label) as tx:
+        result = fn(p, tx, root, path)
     rev = p.save()
-    print(f"{a.instance} = {t}  (saved {rev})")
-    if users:
-        print(f"note: this glyph is shared; the change also appears in {', '.join(users)}")
+    return p, root, path, result, rev
+
+
+def cmd_place(a):
+    def fn(p, tx, root, path):
+        if a.matrix:
+            edits.set_transform(p, tx, root, path, a.matrix, a.scope)
+        if a.sx is not None:
+            edits.scale_instance(p, tx, root, path, a.sx, a.sy, a.scope)
+        if a.dx or a.dy:
+            edits.translate_instance(p, tx, root, path, a.dx, a.dy, a.scope)
+    p, root, path, _, rev = _run_edit(a, "place", fn)
+    t = edits.chain(p, root, path)[-1][1].transformation
+    print(f"{'/'.join(path)} = {[round(v, 3) for v in t]}  → {edits.describe(p, root, path)}  (saved {rev})")
+
+
+def cmd_paths(a):
+    p = Project.open(a.project)
+    root = _root(p, a.glyph)
+    for path in edits.instance_paths(p, root):
+        leaf = edits.leaf_name(p, root, path)
+        n = edits.ref_count(p.font, leaf)
+        print(f"{'/'.join(path):32} {edits.describe(p, root, path)}  refs={n}")
+
+
+def cmd_points(a):
+    p = Project.open(a.project)
+    root, path = _root(p, a.glyph), edits.parse_path(a.path)
+    leaf = edits.leaf_name(p, root, path)
+    t = edits.composed(p, root, path)
+    print(f"{edits.describe(p, root, path)}: outline of {leaf}")
+    for ci, contour in enumerate(p.font[leaf].contours):
+        for pi, pt in enumerate(contour.points):
+            rx, ry = t.transformPoint((pt.x, pt.y))
+            kind = pt.type or "offcurve"
+            print(f"  {ci}:{pi:<3} {kind:8} glyph=({pt.x:g}, {pt.y:g})  in {root}=({rx:.0f}, {ry:.0f})")
+
+
+def cmd_move_points(a):
+    pts = [tuple(int(v) for v in item.split(":")) for item in a.points.split(",")]
+    _, _, _, name, rev = _run_edit(
+        a, "move points",
+        lambda p, tx, root, path: edits.move_points(p, tx, root, path, pts, a.dx, a.dy, a.scope),
+        outline=True)
+    print(f"edited outline of {name}  (saved {rev})")
+
+
+def cmd_localize(a):
+    def fn(p, tx, root, path):
+        return edits.localize(p, tx, root, path, include_leaf=a.leaf)
+    a.scope = edits.LOCAL
+    p, root, path, created, rev = _run_edit(a, "make local", fn, outline=a.leaf)
+    print(f"created {', '.join(created) or 'nothing (already local)'}  → {edits.describe(p, root, path)}  (saved {rev})")
+
+
+def cmd_impact(a):
+    p = Project.open(a.project)
+    root, path = _root(p, a.glyph), edits.parse_path(a.path)
+    _report_scope(p, root, path, a.scope, a.outline)
+
+
+def cmd_replace(a):
+    def fn(p, tx, root, path):
+        edits.replace_component(p, tx, root, path, p.manifest.glyphs[p.resolve_ref(a.new)].name, a.scope)
+    p, root, path, _, rev = _run_edit(a, "replace component", fn)
+    print(f"→ {edits.describe(p, root, path)}  (saved {rev})")
+
+
+def cmd_unicode(a):
+    p = Project.open(a.project)
+    name = _root(p, a.glyph)
+    scalar = None if a.scalar.lower() == "none" else parse_scalar(a.scalar)
+    with edits.History(p).edit("assign Unicode") as tx:
+        edits.assign_unicode(p, tx, name, scalar)
+    print(f"{name}: {f'U+{scalar:04X}' if scalar is not None else 'unencoded'}  (saved {p.save()})")
+
+
+def cmd_form_export(a):
+    p = Project.open(a.project)
+    gid = p.glyph_id_for(a.glyph)
+    name = p.manifest.glyphs[gid].name
+    svg = svgio.write_svg(engine.resolve(p.font, name), p.box_of(gid))
+    _write_or_print(svg, a.output)
+
+
+def cmd_form_import(a):
+    text = Path(a.svg).read_text("utf-8")
+
+    def fn(p, tx, root, path):
+        target = edits.leaf_name(p, root, path)
+        gid = p.manifest.glyph_by_name(target).id
+        recording = svgio.read_svg(text, p.box_of(gid), ignore_strokes=a.ignore_strokes)
+        return edits.replace_outline(p, tx, root, path, recording, a.scope)
+    p, _, _, name, rev = _run_edit(a, "import SVG", fn, outline=True)
+    print(f"imported {a.svg} into {name}: {len(p.font[name].contours)} contours  (saved {rev})")
+
+
+def cmd_edit(a):
+    from .editor import run
+    return run(a.project, a.glyph)
 
 
 def cmd_svg(a):
@@ -155,17 +264,94 @@ def build_parser():
     s.add_argument("glyphs", nargs="*")
     s.set_defaults(func=cmd_tree)
 
-    s = sub.add_parser("place", help="adjust one instance's transform in its owning glyph")
+    def scoped(s, default=edits.LOCAL):
+        s.add_argument("--scope", choices=edits.SCOPES, default=default,
+                       help="local: this glyph only (copy-on-write); shared: edit the shared definition")
+
+    path_help = "instance path from `cjtype paths`, e.g. uni6DFA.2/cmp.6214.2"
+
+    s = sub.add_parser("place", help="move/scale/set one instance's transform")
     s.add_argument("project")
-    s.add_argument("glyph", help="owning glyph: character, U+ scalar or glyph ID")
-    s.add_argument("instance", help="instance ID from `cjtype tree`")
-    s.add_argument("--dx", type=float, default=0.0)
+    s.add_argument("glyph", help="root glyph: character, U+ scalar or glyph ID")
+    s.add_argument("path", help=path_help)
+    s.add_argument("--dx", type=float, default=0.0, help="in the root glyph's units")
     s.add_argument("--dy", type=float, default=0.0)
     s.add_argument("--sx", type=float)
     s.add_argument("--sy", type=float)
     s.add_argument("--matrix", type=float, nargs=6, metavar=("XX", "XY", "YX", "YY", "DX", "DY"),
-                   help="replace the transform outright, then apply dx/dy/scale")
+                   help="replace the transform outright, then apply scale and dx/dy")
+    scoped(s)
     s.set_defaults(func=cmd_place)
+
+    s = sub.add_parser("paths", help="list instance paths below a glyph")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.set_defaults(func=cmd_paths)
+
+    s = sub.add_parser("points", help="list outline points of the form at a path")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("path", nargs="?", default="", help=path_help + " (empty: the glyph itself)")
+    s.set_defaults(func=cmd_points)
+
+    s = sub.add_parser("move-points", help="move outline points (handles follow on-curve points)")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("path", help=path_help)
+    s.add_argument("--points", required=True, help="contour:point list, e.g. 1:6,1:7")
+    s.add_argument("--dx", type=float, default=0.0, help="in the root glyph's units")
+    s.add_argument("--dy", type=float, default=0.0)
+    scoped(s)
+    s.set_defaults(func=cmd_move_points)
+
+    s = sub.add_parser("localize", help="copy shared parts on a path so they belong to this glyph only")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("path", help=path_help)
+    s.add_argument("--leaf", action="store_true", help="also copy the selected outline itself")
+    s.set_defaults(func=cmd_localize)
+
+    s = sub.add_parser("impact", help="show which characters an edit would affect")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("path", nargs="?", default="")
+    s.add_argument("--outline", action="store_true", help="an outline edit (default: placement)")
+    scoped(s, default=edits.SHARED)
+    s.set_defaults(func=cmd_impact)
+
+    s = sub.add_parser("replace", help="rebind an instance to another form or component")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("path", help=path_help)
+    s.add_argument("new", help="form ID, glyph ID or alias character")
+    scoped(s)
+    s.set_defaults(func=cmd_replace)
+
+    s = sub.add_parser("unicode", help="assign or clear a glyph's Unicode scalar")
+    s.add_argument("project")
+    s.add_argument("glyph")
+    s.add_argument("scalar", help="U+XXXX, a character, or none")
+    s.set_defaults(func=cmd_unicode)
+
+    s = sub.add_parser("form-export", help="write a form's outline as SVG (viewBox = placement box)")
+    s.add_argument("project")
+    s.add_argument("glyph", help="form ID or glyph ID")
+    s.add_argument("-o", "--output")
+    s.set_defaults(func=cmd_form_export)
+
+    s = sub.add_parser("form-import", help="replace an outline from SVG (filled shapes only)")
+    s.add_argument("project")
+    s.add_argument("glyph", help="form/glyph ID, or a root glyph when --path is given")
+    s.add_argument("svg")
+    s.add_argument("--path", default="", help="import into one occurrence: " + path_help)
+    s.add_argument("--ignore-strokes", action="store_true", help="keep fills, drop strokes")
+    scoped(s, default=edits.SHARED)
+    s.set_defaults(func=cmd_form_import)
+
+    s = sub.add_parser("edit", help="open the interactive editor (needs PySide6)")
+    s.add_argument("project")
+    s.add_argument("glyph", nargs="?")
+    s.set_defaults(func=cmd_edit)
 
     s = sub.add_parser("svg", help="engine preview of one glyph as filled SVG")
     s.add_argument("project")
@@ -194,12 +380,13 @@ def build_parser():
 def main(argv=None):
     args = build_parser().parse_args(argv)
     try:
-        if args.cmd == "place" and args.sx is not None and args.sy is None:
-            args.sy = args.sx
-        if args.cmd == "place" and args.sy is not None and args.sx is None:
-            args.sx = args.sy
+        if args.cmd == "place":
+            if args.sx is not None and args.sy is None:
+                args.sy = args.sx
+            if args.sy is not None and args.sx is None:
+                args.sx = args.sy
         return args.func(args) or 0
-    except (ProjectError, ExportError, ValueError, KeyError) as error:
+    except (ProjectError, ExportError, EditError, svgio.SVGImportError, ValueError, KeyError) as error:
         print(f"cjtype: error: {error}", file=sys.stderr)
         return 1
 

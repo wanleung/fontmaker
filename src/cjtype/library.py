@@ -96,6 +96,10 @@ RECIPES = [
            layout={"op": "⿰", "share": 0.3, "overlap": 0.02, "children": [
                {"ref": "E01"}, {"ref": "cmp.6214"}]},
            provenance="Project recipe: 淺 = ⿰氵戔 (EII), plan worked construction"),
+    Recipe(id="r.68E7.DII", kind="character", glyph="uni68E7", target="U+68E7", codes=["DII"],
+           layout={"op": "⿰", "share": 0.42, "overlap": 0.02, "children": [
+               {"ref": "D00"}, {"ref": "cmp.6214"}]},
+           provenance="Project recipe: 棧 = ⿰木戔 (DII), second user of the shared 戔"),
     Recipe(id="r.6C90.ED", kind="character", glyph="uni6C90", target="U+6C90", codes=["ED"],
            layout={"op": "⿰", "share": 0.3, "overlap": 0.02, "children": [
                {"ref": "E01"}, {"ref": "D00"}]},
@@ -105,4 +109,5 @@ RECIPES = [
 LOOKUP = {
     "EII": [Candidate("淺", "U+6DFA", "r.6DFA.EII", "sources/ocj5/E.TXT line 104")],
     "ED": [Candidate("沐", "U+6C90", "r.6C90.ED", "sources/ocj5/E.TXT line 55")],
+    "DII": [Candidate("棧", "U+68E7", "r.68E7.DII", "sources/ocj5/D.TXT line 122")],
 }

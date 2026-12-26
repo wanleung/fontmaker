@@ -79,3 +79,44 @@ def preview_svg(font, glyph_name: str, advance: float, ascender: float, descende
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {advance:g} {height:g}">'
         f'<path d="{d}" transform="matrix(1 0 0 -1 0 {ascender:g})" fill="currentColor"/></svg>'
     )
+
+
+def dependents(font, names) -> set[str]:
+    """names plus every glyph that uses any of them, directly or nested."""
+    users: dict[str, set[str]] = {}
+    for g in font:
+        for c in g.components:
+            users.setdefault(c.baseGlyph, set()).add(g.name)
+    out, todo = set(), list(names)
+    while todo:
+        name = todo.pop()
+        if name in out:
+            continue
+        out.add(name)
+        todo.extend(users.get(name, ()))
+    return out
+
+
+class PreviewCache:
+    """Resolved outlines per glyph, invalidated for edited glyphs and their users."""
+
+    def __init__(self, font):
+        self.font = font
+        self._cache: dict[str, RecordingPen] = {}
+
+    def get(self, name: str) -> RecordingPen:
+        if name not in self._cache:
+            self._cache[name] = resolve(self.font, name)
+        return self._cache[name]
+
+    def invalidate(self, names) -> set[str]:
+        stale = dependents(self.font, names) | set(names)
+        for name in stale:
+            self._cache.pop(name, None)
+        return stale
+
+    def clear(self):
+        self._cache.clear()
+
+    def __contains__(self, name):
+        return name in self._cache
